@@ -1,66 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="904" height="288" viewBox="0 0 904 288" role="img" aria-label="Intelli APK downloads by version, 690 total downloads">
-<style>text{font-family:Inter,system-ui,sans-serif}.t{font-size:17px;font-weight:700;fill:#e8e6f5}.s{font-size:11px;fill:#9a94b8}.v{font-size:11px;font-weight:600;fill:#b6ff3b}.x{font-size:10px;fill:#9a94b8}</style>
-<rect width="904" height="288" rx="14" fill="#0a0810"/>
-<text x="24" y="30" class="t">690 downloads</text>
-<text x="24" y="48" class="s">APK downloads per version, all builds</text>
-<rect x="24" y="217" width="44" height="27" rx="5" fill="#5b21b6"/>
-<rect x="24" y="217" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="46.0" y="211" text-anchor="middle" class="v">13</text>
-<text x="46.0" y="262" text-anchor="middle" class="x">1.2.0</text>
-<rect x="82" y="189" width="44" height="55" rx="5" fill="#5b21b6"/>
-<rect x="82" y="189" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="104.0" y="183" text-anchor="middle" class="v">27</text>
-<text x="104.0" y="262" text-anchor="middle" class="x">2.0.5</text>
-<rect x="140" y="134" width="44" height="110" rx="5" fill="#5b21b6"/>
-<rect x="140" y="134" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="162.0" y="128" text-anchor="middle" class="v">54</text>
-<text x="162.0" y="262" text-anchor="middle" class="x">2.0.6</text>
-<rect x="198" y="199" width="44" height="45" rx="5" fill="#5b21b6"/>
-<rect x="198" y="199" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="220.0" y="193" text-anchor="middle" class="v">22</text>
-<text x="220.0" y="262" text-anchor="middle" class="x">2.0.7</text>
-<rect x="256" y="213" width="44" height="31" rx="5" fill="#5b21b6"/>
-<rect x="256" y="213" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="278.0" y="207" text-anchor="middle" class="v">15</text>
-<text x="278.0" y="262" text-anchor="middle" class="x">2.0.8</text>
-<rect x="314" y="105" width="44" height="139" rx="5" fill="#5b21b6"/>
-<rect x="314" y="105" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="336.0" y="99" text-anchor="middle" class="v">68</text>
-<text x="336.0" y="262" text-anchor="middle" class="x">2.0.9</text>
-<rect x="372" y="119" width="44" height="125" rx="5" fill="#5b21b6"/>
-<rect x="372" y="119" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="394.0" y="113" text-anchor="middle" class="v">61</text>
-<text x="394.0" y="262" text-anchor="middle" class="x">2.0.10</text>
-<rect x="430" y="129" width="44" height="115" rx="5" fill="#5b21b6"/>
-<rect x="430" y="129" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="452.0" y="123" text-anchor="middle" class="v">56</text>
-<text x="452.0" y="262" text-anchor="middle" class="x">2.0.11</text>
-<rect x="488" y="64" width="44" height="180" rx="5" fill="#5b21b6"/>
-<rect x="488" y="64" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="510.0" y="58" text-anchor="middle" class="v">88</text>
-<text x="510.0" y="262" text-anchor="middle" class="x">2.0.12</text>
-<rect x="546" y="234" width="44" height="10" rx="5" fill="#5b21b6"/>
-<rect x="546" y="234" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="568.0" y="228" text-anchor="middle" class="v">5</text>
-<text x="568.0" y="262" text-anchor="middle" class="x">2.0.13</text>
-<rect x="604" y="207" width="44" height="37" rx="5" fill="#5b21b6"/>
-<rect x="604" y="207" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="626.0" y="201" text-anchor="middle" class="v">18</text>
-<text x="626.0" y="262" text-anchor="middle" class="x">2.0.14</text>
-<rect x="662" y="217" width="44" height="27" rx="5" fill="#5b21b6"/>
-<rect x="662" y="217" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="684.0" y="211" text-anchor="middle" class="v">13</text>
-<text x="684.0" y="262" text-anchor="middle" class="x">2.0.15</text>
-<rect x="720" y="205" width="44" height="39" rx="5" fill="#5b21b6"/>
-<rect x="720" y="205" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="742.0" y="199" text-anchor="middle" class="v">19</text>
-<text x="742.0" y="262" text-anchor="middle" class="x">2.0.16</text>
-<rect x="778" y="115" width="44" height="129" rx="5" fill="#5b21b6"/>
-<rect x="778" y="115" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="800.0" y="109" text-anchor="middle" class="v">63</text>
-<text x="800.0" y="262" text-anchor="middle" class="x">2.0.17</text>
-<rect x="836" y="209" width="44" height="35" rx="5" fill="#5b21b6"/>
-<rect x="836" y="209" width="44" height="4" rx="2" fill="#b6ff3b"/>
-<text x="858.0" y="203" text-anchor="middle" class="v">17</text>
-<text x="858.0" y="262" text-anchor="middle" class="x">2.0.18</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="398" viewBox="0 0 940 398" role="img" aria-label="Antitox Code APK downloads by version, 951 total downloads, 701 APK downloads">
+<defs>
+  <clipPath id="cardClip"><rect width="940" height="398" rx="18"/></clipPath>
+  <linearGradient id="accentTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7C3AED"/><stop offset="52%" stop-color="#A855F7"/><stop offset="100%" stop-color="#B6FF3B"/></linearGradient>
+  <radialGradient id="glowViolet" cx="84%" cy="10%" r="48%"><stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28"/><stop offset="100%" stop-color="#0A0810" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowVenom" cx="12%" cy="94%" r="44%"><stop offset="0%" stop-color="#B6FF3B" stop-opacity="0.11"/><stop offset="100%" stop-color="#0A0810" stop-opacity="0"/></radialGradient>
+  <linearGradient id="barStable" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8B5CF6"/><stop offset="55%" stop-color="#5B21B6"/><stop offset="100%" stop-color="#2E1065" stop-opacity="0.88"/></linearGradient>
+  <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B6FF3B"/><stop offset="38%" stop-color="#22C55E"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+  <linearGradient id="barBeta" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38BDF8"/><stop offset="55%" stop-color="#6366F1"/><stop offset="100%" stop-color="#312E81" stop-opacity="0.9"/></linearGradient>
+  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/><stop offset="100%" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+  <pattern id="betaHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#E0F2FE" stroke-width="1.4" stroke-opacity="0.22"/></pattern>
+  <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.9" fill="#9A94B8" fill-opacity="0.13"/></pattern>
+  <filter id="peakGlow" x="-40%" y="-25%" width="180%" height="150%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<style>text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}.eyebrow{font-size:9.5px;font-weight:700;letter-spacing:1.4px;fill:#9A94B8}.hero{font-size:35px;font-weight:800;fill:#F5F3FF;letter-spacing:-0.8px}.heroSub{font-size:13.5px;font-weight:500;fill:#9A94B8;letter-spacing:0}.sub{font-size:11px;fill:#827BA3}.kpiLbl{font-size:8.5px;font-weight:700;letter-spacing:1.1px;fill:#8C85AA}.kpiVal{font-size:15.5px;font-weight:800}.tick{font-size:9.5px;fill:#6E678C;font-variant-numeric:tabular-nums}.val{font-size:10.5px;font-weight:700;fill:#EDE9FE}.valPeak{font-size:11.5px;font-weight:800;fill:#B6FF3B}.valBeta{font-size:10.5px;font-weight:700;fill:#7DD3FC}.ver{font-size:9.8px;font-weight:600;fill:#9A94B8}.verPeak{font-size:9.8px;font-weight:800;fill:#B6FF3B}.verBeta{font-size:9.8px;font-weight:700;fill:#7DD3FC}.badgeTxt{font-size:7.6px;font-weight:800;letter-spacing:0.6px}.leg{font-size:10px;fill:#9A94B8}.foot{font-size:9.8px;fill:#6E678C}</style>
+<g clip-path="url(#cardClip)">
+  <rect width="940" height="398" fill="#0A0810"/>
+  <rect width="940" height="398" fill="url(#glowViolet)"/>
+  <rect width="940" height="398" fill="url(#glowVenom)"/>
+  <rect x="48.0" y="134" width="872.0" height="174" fill="url(#dotGrid)"/>
+  <rect width="940" height="3" fill="url(#accentTop)"/>
+</g>
+<rect x="0.75" y="0.75" width="938.5" height="396.5" rx="17.25" fill="none" stroke="#2D224E" stroke-width="1.2"/>
+<circle cx="31" cy="27" r="3.4" fill="#B6FF3B"/>
+<text x="41" y="30" class="eyebrow">ANTITOX CODE · FORMERLY INTELLI AI · RELEASE TELEMETRY</text>
+<text x="27" y="69" class="hero">951<tspan class="heroSub" dx="10">total downloads</tspan></text>
+<text x="28" y="88" class="sub">APK downloads across 15 versions · ARM64, Ubuntu Chroot &amp; x86_64 builds</text>
+<rect x="494" y="26" width="122" height="56" rx="11" fill="#141024" fill-opacity="0.9" stroke="#2F2452" stroke-width="1"/>
+<text x="508" y="46" class="kpiLbl">APK DOWNLOADS</text>
+<text x="508" y="68" class="kpiVal" fill="#F5F3FF">701</text>
+<rect x="626" y="26" width="144" height="56" rx="11" fill="#141820" fill-opacity="0.92" stroke="#3F5A2B" stroke-width="1"/>
+<text x="640" y="46" class="kpiLbl" fill="#A3C76B">PEAK RELEASE</text>
+<text x="640" y="68" class="kpiVal" fill="#B6FF3B">v2.0.17 · 147</text>
+<rect x="780" y="26" width="132" height="56" rx="11" fill="#121629" fill-opacity="0.92" stroke="#2C426B" stroke-width="1"/>
+<text x="794" y="46" class="kpiLbl" fill="#7FB4D9">LATEST BETA</text>
+<text x="794" y="68" class="kpiVal" fill="#7DD3FC">v2.0.18 · 50</text>
+<line x1="28" y1="100" x2="912" y2="100" stroke="#1E1734" stroke-width="1"/>
+<line x1="48.0" y1="308.0" x2="920.0" y2="308.0" stroke="#3B2E63" stroke-width="1.2"/>
+<text x="41.0" y="311.5" text-anchor="end" class="tick">0</text>
+<line x1="48.0" y1="264.5" x2="920.0" y2="264.5" stroke="#241B3E" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="41.0" y="268.0" text-anchor="end" class="tick">40</text>
+<line x1="48.0" y1="221.0" x2="920.0" y2="221.0" stroke="#241B3E" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="41.0" y="224.5" text-anchor="end" class="tick">80</text>
+<line x1="48.0" y1="177.5" x2="920.0" y2="177.5" stroke="#241B3E" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="41.0" y="181.0" text-anchor="end" class="tick">120</text>
+<line x1="48.0" y1="134.0" x2="920.0" y2="134.0" stroke="#241B3E" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="41.0" y="137.5" text-anchor="end" class="tick">160</text>
+<path d="M78.0,308.0 L78.0,290.6 C107.0,290.6 107.0,272.1 136.0,272.1 C165.0,272.1 165.0,246.0 194.0,246.0 C223.0,246.0 223.0,277.6 252.0,277.6 C281.0,277.6 281.0,288.4 310.0,288.4 C339.0,288.4 339.0,230.8 368.0,230.8 C397.0,230.8 397.0,238.4 426.0,238.4 C455.0,238.4 455.0,243.8 484.0,243.8 C513.0,243.8 513.0,209.0 542.0,209.0 C571.0,209.0 571.0,299.3 600.0,299.3 C629.0,299.3 629.0,285.2 658.0,285.2 C687.0,285.2 687.0,290.6 716.0,290.6 C745.0,290.6 745.0,284.1 774.0,284.1 C803.0,284.1 803.0,148.1 832.0,148.1 C861.0,148.1 861.0,253.6 890.0,253.6 L890.0,308.0 Z" fill="url(#areaFill)"/>
+<rect x="808.0" y="152.1" width="48" height="155.9" rx="8" fill="#B6FF3B" opacity="0.20" filter="url(#peakGlow)"/>
+<path d="M56.0,308.0 L56.0,296.6 Q56.0,290.6 62.0,290.6 L94.0,290.6 Q100.0,290.6 100.0,296.6 L100.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="62.0" y="290.6" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="78.0" y="283.6" text-anchor="middle" class="val">16</text>
+<text x="78.0" y="326" text-anchor="middle" class="ver">1.2.0</text>
+<path d="M114.0,308.0 L114.0,278.1 Q114.0,272.1 120.0,272.1 L152.0,272.1 Q158.0,272.1 158.0,278.1 L158.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="120.0" y="272.1" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="136.0" y="265.1" text-anchor="middle" class="val">33</text>
+<text x="136.0" y="326" text-anchor="middle" class="ver">2.0.5</text>
+<path d="M172.0,308.0 L172.0,252.0 Q172.0,246.0 178.0,246.0 L210.0,246.0 Q216.0,246.0 216.0,252.0 L216.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="178.0" y="246.0" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="194.0" y="239.0" text-anchor="middle" class="val">57</text>
+<text x="194.0" y="326" text-anchor="middle" class="ver">2.0.6</text>
+<path d="M230.0,308.0 L230.0,283.6 Q230.0,277.6 236.0,277.6 L268.0,277.6 Q274.0,277.6 274.0,283.6 L274.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="236.0" y="277.6" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="252.0" y="270.6" text-anchor="middle" class="val">28</text>
+<text x="252.0" y="326" text-anchor="middle" class="ver">2.0.7</text>
+<path d="M288.0,308.0 L288.0,294.4 Q288.0,288.4 294.0,288.4 L326.0,288.4 Q332.0,288.4 332.0,294.4 L332.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="294.0" y="288.4" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="310.0" y="281.4" text-anchor="middle" class="val">18</text>
+<text x="310.0" y="326" text-anchor="middle" class="ver">2.0.8</text>
+<path d="M346.0,308.0 L346.0,236.8 Q346.0,230.8 352.0,230.8 L384.0,230.8 Q390.0,230.8 390.0,236.8 L390.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="352.0" y="230.8" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="368.0" y="223.8" text-anchor="middle" class="val">71</text>
+<text x="368.0" y="326" text-anchor="middle" class="ver">2.0.9</text>
+<path d="M404.0,308.0 L404.0,244.4 Q404.0,238.4 410.0,238.4 L442.0,238.4 Q448.0,238.4 448.0,244.4 L448.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="410.0" y="238.4" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="426.0" y="231.4" text-anchor="middle" class="val">64</text>
+<text x="426.0" y="326" text-anchor="middle" class="ver">2.0.10</text>
+<path d="M462.0,308.0 L462.0,249.8 Q462.0,243.8 468.0,243.8 L500.0,243.8 Q506.0,243.8 506.0,249.8 L506.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="468.0" y="243.8" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="484.0" y="236.8" text-anchor="middle" class="val">59</text>
+<text x="484.0" y="326" text-anchor="middle" class="ver">2.0.11</text>
+<path d="M520.0,308.0 L520.0,215.0 Q520.0,209.0 526.0,209.0 L558.0,209.0 Q564.0,209.0 564.0,215.0 L564.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="526.0" y="209.0" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="542.0" y="202.0" text-anchor="middle" class="val">91</text>
+<text x="542.0" y="326" text-anchor="middle" class="ver">2.0.12</text>
+<path d="M578.0,308.0 L578.0,305.3 Q578.0,299.3 584.0,299.3 L616.0,299.3 Q622.0,299.3 622.0,305.3 L622.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="584.0" y="299.3" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="600.0" y="292.3" text-anchor="middle" class="val">8</text>
+<text x="600.0" y="326" text-anchor="middle" class="ver">2.0.13</text>
+<path d="M636.0,308.0 L636.0,291.2 Q636.0,285.2 642.0,285.2 L674.0,285.2 Q680.0,285.2 680.0,291.2 L680.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="642.0" y="285.2" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="658.0" y="278.2" text-anchor="middle" class="val">21</text>
+<text x="658.0" y="326" text-anchor="middle" class="ver">2.0.14</text>
+<path d="M694.0,308.0 L694.0,296.6 Q694.0,290.6 700.0,290.6 L732.0,290.6 Q738.0,290.6 738.0,296.6 L738.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="700.0" y="290.6" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="716.0" y="283.6" text-anchor="middle" class="val">16</text>
+<text x="716.0" y="326" text-anchor="middle" class="ver">2.0.15</text>
+<path d="M752.0,308.0 L752.0,290.1 Q752.0,284.1 758.0,284.1 L790.0,284.1 Q796.0,284.1 796.0,290.1 L796.0,308.0 Z" fill="url(#barStable)"/>
+<rect x="758.0" y="284.1" width="32" height="2.6" rx="1.3" fill="#B6FF3B" opacity="0.9"/>
+<text x="774.0" y="277.1" text-anchor="middle" class="val">22</text>
+<text x="774.0" y="326" text-anchor="middle" class="ver">2.0.16</text>
+<path d="M810.0,308.0 L810.0,154.1 Q810.0,148.1 816.0,148.1 L848.0,148.1 Q854.0,148.1 854.0,154.1 L854.0,308.0 Z" fill="url(#barPeak)"/>
+<rect x="814.0" y="148.1" width="36" height="3.2" rx="1.6" fill="#E9FFB3"/>
+<text x="832.0" y="141.1" text-anchor="middle" class="valPeak">147</text>
+<rect x="810.0" y="112.1" width="44" height="14" rx="7" fill="#1C2912" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="0.9"/>
+<text x="832.0" y="121.8" text-anchor="middle" class="badgeTxt" fill="#B6FF3B">★ PEAK</text>
+<text x="832.0" y="326" text-anchor="middle" class="verPeak">2.0.17</text>
+<path d="M868.0,308.0 L868.0,259.6 Q868.0,253.6 874.0,253.6 L906.0,253.6 Q912.0,253.6 912.0,259.6 L912.0,308.0 Z" fill="url(#barBeta)"/>
+<path d="M868.0,308.0 L868.0,259.6 Q868.0,253.6 874.0,253.6 L906.0,253.6 Q912.0,253.6 912.0,259.6 L912.0,308.0 Z" fill="url(#betaHatch)"/>
+<line x1="873.0" y1="255.1" x2="907.0" y2="255.1" stroke="#BAE6FD" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/>
+<text x="890.0" y="246.6" text-anchor="middle" class="valBeta">50</text>
+<text x="890.0" y="326" text-anchor="middle" class="verBeta">2.0.18</text>
+<rect x="874.0" y="332" width="32" height="12" rx="6" fill="#0F2537" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.8"/>
+<text x="890.0" y="340.8" text-anchor="middle" class="badgeTxt" fill="#7DD3FC">BETA</text>
+<path d="M78.0,290.6 C107.0,290.6 107.0,272.1 136.0,272.1 C165.0,272.1 165.0,246.0 194.0,246.0 C223.0,246.0 223.0,277.6 252.0,277.6 C281.0,277.6 281.0,288.4 310.0,288.4 C339.0,288.4 339.0,230.8 368.0,230.8 C397.0,230.8 397.0,238.4 426.0,238.4 C455.0,238.4 455.0,243.8 484.0,243.8 C513.0,243.8 513.0,209.0 542.0,209.0 C571.0,209.0 571.0,299.3 600.0,299.3 C629.0,299.3 629.0,285.2 658.0,285.2 C687.0,285.2 687.0,290.6 716.0,290.6 C745.0,290.6 745.0,284.1 774.0,284.1 C803.0,284.1 803.0,148.1 832.0,148.1 C861.0,148.1 861.0,253.6 890.0,253.6" fill="none" stroke="#B6FF3B" stroke-width="1.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<circle cx="78.0" cy="290.6" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="136.0" cy="272.1" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="194.0" cy="246.0" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="252.0" cy="277.6" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="310.0" cy="288.4" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="368.0" cy="230.8" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="426.0" cy="238.4" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="484.0" cy="243.8" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="542.0" cy="209.0" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="600.0" cy="299.3" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="658.0" cy="285.2" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="716.0" cy="290.6" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="774.0" cy="284.1" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="832.0" cy="148.1" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<circle cx="890.0" cy="253.6" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-opacity="0.7" stroke-width="1.2"/>
+<line x1="28" y1="357" x2="912" y2="357" stroke="#1E1734" stroke-width="1"/>
+<rect x="28" y="372" width="10" height="10" rx="3" fill="#7C3AED"/>
+<text x="43" y="380.5" class="leg">Stable</text>
+<rect x="92" y="372" width="10" height="10" rx="3" fill="#B6FF3B"/>
+<text x="107" y="380.5" class="leg">Peak release</text>
+<rect x="190" y="372" width="10" height="10" rx="3" fill="#38BDF8"/>
+<text x="205" y="380.5" class="leg">Beta / Pre-release</text>
+<line x1="316" y1="377" x2="334" y2="377" stroke="#B6FF3B" stroke-width="2" stroke-opacity="0.65" stroke-linecap="round"/>
+<circle cx="325" cy="377" r="2.2" fill="#0A0810" stroke="#B6FF3B" stroke-width="1.2"/>
+<text x="340" y="380.5" class="leg">Trend</text>
+<text x="912" y="380.5" text-anchor="end" class="foot">Updated 2026-12-28 UTC · SpiderTox Labs · GitHub Releases API</text>
 </svg>
