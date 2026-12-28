@@ -196,18 +196,16 @@ code {
   overflow: hidden;
 }
 
-.ambient-stage-photo img {
+.ambient-stage-photo::before {
+  content: "";
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 60% 35%;
+  background: url("readme/banners/4-agents.svg") 60% 35% / cover no-repeat;
   opacity: 0.16;
   transition: opacity 0.35s ease;
 }
 
-[data-theme="light"] .ambient-stage-photo img {
+[data-theme="light"] .ambient-stage-photo::before {
   opacity: 0.08;
 }
 
@@ -1098,18 +1096,18 @@ code {
   overflow: hidden;
 }
 
-.hero-backdrop img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 62% 38%;
+.hero-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("readme/banners/4-agents.svg") 62% 38% / cover no-repeat;
   transform: scale(1.04);
   filter: blur(8px) saturate(1.14) brightness(0.55);
   opacity: 0.52;
   transition: filter 0.35s ease, opacity 0.35s ease;
 }
 
-[data-theme="light"] .hero-backdrop img {
+[data-theme="light"] .hero-backdrop::before {
   filter: blur(10px) saturate(0.8) brightness(1.05);
   opacity: 0.22;
 }
