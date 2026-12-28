@@ -455,7 +455,7 @@ caches …), Intelli's own files, logs, the apt lists and cache, Intelli's sudo 
 creates the user again (with Ubuntu's usual home files) and runs `apt update` before installing packages.
 
 **To publish it as Intelli's prebuilt Ubuntu:** upload both files to the GitHub release **`chroot-ubuntu-v1`** of
-`spidertox/Intelli`. The setup page's **Intelli Ubuntu (prebuilt)** source then turns on by itself and checks the
+`Spidertox-Labs/Antitox-Code`. The setup page's **Intelli Ubuntu (prebuilt)** source then turns on by itself and checks the
 download against the `.sha256`. Make the image from a fresh install with the packages you want in it, not from your
 daily one.
 

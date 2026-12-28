@@ -60,7 +60,7 @@
           <svg id="themeIconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
           <svg id="themeIconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
-        <a id="rawGithubLink" href="https://github.com/spidertox/AntiTox-Code-website" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        <a id="rawGithubLink" href="https://github.com/Spidertox-Labs/Antitox-Code-website" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           Source .md
         </a>
         <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false">
@@ -148,7 +148,7 @@
         a.classList.toggle('active', a.dataset.doc === key);
       });
       const rawLink = document.getElementById('rawGithubLink');
-      if (rawLink) rawLink.href = `https://github.com/spidertox/AntiTox-Code-website/blob/main/${spec.file}`;
+      if (rawLink) rawLink.href = `https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/${spec.file}`;
 
       function esc(s) {
         return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -164,7 +164,7 @@
         if (/^(https?:\/\/)/i.test(u)) return u;
         const m = u.match(/^(?:docs\/)?([a-z0-9-]+)\.md(#.*)?$/i);
         if (m && DOCS[m[1]]) return `guide.html?doc=${m[1]}${m[2] || ''}`;
-        return `https://github.com/spidertox/AntiTox-Code-website/blob/main/${encodeURIComponent(spec.file)}`;
+        return `https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/${encodeURIComponent(spec.file)}`;
       }
 
       function inlineFormat(raw) {

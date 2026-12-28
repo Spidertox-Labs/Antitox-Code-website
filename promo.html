@@ -130,7 +130,7 @@ addEventListener('message',e=>{
   else if(d.action==='toggle')pause();
   else if(d.action==='goto'&&typeof d.index==='number')go(d.index);
 });
-fetch('https://raw.githubusercontent.com/spidertox/AntiTox-Code/main/version.json',{cache:'no-store'})
+fetch('https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/version.json',{cache:'no-store'})
   .then(r=>r.ok?r.json():null)
   .then(d=>{if(d&&typeof d.version_name==='string'&&d.version_name.trim()){appVersion=d.version_name.trim();if(n===0)v.innerHTML=html(S[0])}})
   .catch(()=>{});

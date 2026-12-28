@@ -652,7 +652,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function getActiveApkInfo() {
     const meta = VARIANT_META[currentVariant] || VARIANT_META.standard;
     const apkName = `Intelli-v${currentReleaseVersion}${meta.suffix}.apk`;
-    const url = `https://github.com/spidertox/AntiTox-Code/releases/download/v${encodeURIComponent(currentReleaseVersion)}/${encodeURIComponent(apkName)}`;
+    const url = `https://github.com/Spidertox-Labs/Antitox-Code/releases/download/v${encodeURIComponent(currentReleaseVersion)}/${encodeURIComponent(apkName)}`;
     return { apkName, url, meta };
   }
 
@@ -805,8 +805,8 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (_) {}
   });
 
-  // Sync version number & changelog directly from spidertox/AntiTox-Code main/version.json
-  fetch('https://raw.githubusercontent.com/spidertox/AntiTox-Code/main/version.json', { cache: 'no-store' })
+  // Sync version number & changelog directly from Spidertox-Labs/Antitox-Code main/version.json
+  fetch('https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/version.json', { cache: 'no-store' })
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (!data || typeof data.version_name !== 'string') return;
@@ -827,7 +827,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ==================== 12. Build Terminal Tabs & Copy Satellite ==================== */
   const BUILD_SNIPPETS = {
     release: `# Clone with termux-am submodule
-git clone --recurse-submodules https://github.com/spidertox/AntiTox-Code.git
+git clone --recurse-submodules https://github.com/Spidertox-Labs/Antitox-Code.git
 cd AntiTox-Code
 
 # Build standard, chroot, or x86_64 APKs
