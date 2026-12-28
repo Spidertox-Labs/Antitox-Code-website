@@ -373,7 +373,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ['Root needed', 'Yes (Magisk / KernelSU / APatch)'],
         ['Packages', 'Ubuntu apt + full glibc'],
         ['Install location', '/data/local/intelli/<name>'],
-        ['APK variant', 'Intelli-vX.Y.Z-chroot.apk']
+        ['APK variant', 'Antitox-Code-vX.Y.Z-chroot.apk']
       ]
     },
     server: {
@@ -603,6 +603,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ==================== 11. Release Variant Picker, Magnetic Slide-to-Download & Live version.json ==================== */
   let currentReleaseVersion = '2.0.17';
+  let currentApkPrefix = 'Intelli-v';
   let currentVariant = 'standard';
 
   const VARIANT_META = {
@@ -651,7 +652,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function getActiveApkInfo() {
     const meta = VARIANT_META[currentVariant] || VARIANT_META.standard;
-    const apkName = `Intelli-v${currentReleaseVersion}${meta.suffix}.apk`;
+    const apkName = `${currentApkPrefix}${currentReleaseVersion}${meta.suffix}.apk`;
     const url = `https://github.com/Spidertox-Labs/Antitox-Code/releases/download/v${encodeURIComponent(currentReleaseVersion)}/${encodeURIComponent(apkName)}`;
     return { apkName, url, meta };
   }
@@ -805,13 +806,30 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (_) {}
   });
 
-  // Sync version number & changelog directly from Spidertox-Labs/Antitox-Code main/version.json
+  // Sync version number & changelog directly from Spidertox-Labs/Antitox-Code main/version.json,
+  // then prefer Antitox-Code-v* assets once the live GitHub release publishes them (no 404 on v2.0.17).
+  function detectApkPrefixForVersion(ver) {
+    return fetch(`https://api.github.com/repos/Spidertox-Labs/Antitox-Code/releases/tags/v${encodeURIComponent(ver)}`, { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((rel) => {
+        const expected = `Antitox-Code-v${ver}.apk`;
+        if (rel && Array.isArray(rel.assets) && rel.assets.some((a) => a && a.name === expected)) {
+          currentApkPrefix = 'Antitox-Code-v';
+        } else {
+          currentApkPrefix = 'Intelli-v';
+        }
+        refreshReleaseLinks();
+      })
+      .catch(() => { /* keep Intelli-v fallback on API errors / rate limits */ });
+  }
+
   fetch('https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/version.json', { cache: 'no-store' })
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (!data || typeof data.version_name !== 'string') return;
       currentReleaseVersion = data.version_name.trim() || currentReleaseVersion;
       refreshReleaseLinks();
+      detectApkPrefixForVersion(currentReleaseVersion);
       if (Array.isArray(data.changelog) && data.changelog.length && changelogList) {
         changelogList.replaceChildren();
         data.changelog.forEach((item) => {
