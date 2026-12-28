@@ -399,7 +399,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ['Discovery', 'mDNS Nearby PCs or host'],
         ['Pairing crypto', '6-digit SPAKE2 + SSH key'],
         ['File transfer', 'Copy/cut between Phone & PC'],
-        ['Desktop side', 'AntiTox-Code-vscode-extension']
+        ['Desktop side', 'Antitox-vscode-extension']
       ]
     }
   };
