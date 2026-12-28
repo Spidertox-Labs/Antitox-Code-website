@@ -2,7 +2,8 @@
 
 Official website and documentation for **AntiTox Code** *(formerly Intelli AI)* by **SpiderTox Labs**.
 
-- **Live Website:** https://spidertox.github.io/AntiTox-Code-website/
+- **Live Website (Cloudflare Pages):** https://antitox-code.pages.dev/
+- **GitHub Pages Mirror:** https://spidertox.github.io/AntiTox-Code-website/
 - **Main App Repository:** https://github.com/spidertox/AntiTox-Code
 - **Releases & APK Downloads:** https://github.com/spidertox/AntiTox-Code/releases
 - **Discord:** https://discord.gg/TvtxRqtPv
