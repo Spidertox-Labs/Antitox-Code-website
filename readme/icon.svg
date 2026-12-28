@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Intelli AI brand mark on deep navy squircle (#0A0C1E) -->
+  <defs>
+    <clipPath id="squircle">
+      <rect x="0" y="0" width="512" height="512" rx="112" ry="112"/>
+    </clipPath>
+    <linearGradient id="tealViolet" x1="88" y1="256" x2="424" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="innerChev" x1="178" y1="230" x2="334" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="296" y1="68" x2="332" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect width="512" height="512" fill="#0A0C1E"/>
+    <circle cx="314" cy="86" r="18" fill="url(#orb)"/>
+    <path fill="url(#tealViolet)" fill-rule="evenodd" d="M256,88 L424,256 L256,424 L88,256 Z M256,144 L144,256 L256,368 L368,256 Z"/>
+    <path fill="url(#innerChev)" d="M256,192 L322,258 L294,286 L256,248 L218,286 L190,258 Z"/>
+  </g>
+</svg>
