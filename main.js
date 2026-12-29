@@ -989,6 +989,8 @@ cd agy_ide_bridge && go test ./...
       const nyClose = document.getElementById('ny27Close');
       const nyPrimary = document.getElementById('ny27PrimaryBtn');
       const nyDownload = document.getElementById('ny27DownloadBtn');
+      const nyReplay = document.getElementById('ny27ReplayBtn');
+      const prevFocus = document.activeElement;
       const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
       let rafId = null;
 
@@ -996,6 +998,7 @@ cd agy_ide_bridge && go test ./...
         if (!nyCanvas || reducedMotion) return;
         const ctx = nyCanvas.getContext('2d');
         if (!ctx) return;
+        if (rafId) window.cancelAnimationFrame(rafId);
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const w = window.innerWidth;
         const h = window.innerHeight;
@@ -1049,15 +1052,20 @@ cd agy_ide_bridge && go test ./...
         }
         nyOverlay.classList.remove('is-open');
         if (rafId) window.cancelAnimationFrame(rafId);
-        window.setTimeout(() => { nyOverlay.hidden = true; }, 260);
+        window.setTimeout(() => {
+          nyOverlay.hidden = true;
+          if (prevFocus && typeof prevFocus.focus === 'function') prevFocus.focus();
+        }, 280);
       };
 
       nyOverlay.hidden = false;
       window.requestAnimationFrame(() => {
         nyOverlay.classList.add('is-open');
+        nyPrimary?.focus?.();
         launchConfetti();
       });
 
+      nyReplay?.addEventListener('click', launchConfetti);
       nyClose?.addEventListener('click', closeModal);
       nyPrimary?.addEventListener('click', closeModal);
       nyDownload?.addEventListener('click', closeModal);

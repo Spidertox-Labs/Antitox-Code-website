@@ -2796,19 +2796,59 @@ footer {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 440px;
-  padding: 30px 28px 24px;
-  border-radius: 24px;
+  max-width: 446px;
+  padding: 32px 28px 22px;
+  border-radius: 26px;
   text-align: center;
   color: #F5F3FF;
-  background: linear-gradient(165deg, #1A1330 0%, #0E0B1A 55%, #0A0812 100%);
-  border: 1px solid rgba(182, 255, 59, 0.28);
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(124, 58, 237, 0.34), 0 0 46px rgba(124, 58, 237, 0.26);
+  background:
+    radial-gradient(circle at 82% 8%, rgba(124, 58, 237, 0.28), transparent 44%),
+    radial-gradient(circle at 18% 92%, rgba(182, 255, 59, 0.12), transparent 42%),
+    linear-gradient(165deg, #1A1330 0%, #0E0B1A 56%, #090710 100%);
+  border: 1px solid rgba(182, 255, 59, 0.30);
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(255, 255, 255, 0.10),
+    0 0 0 1px rgba(124, 58, 237, 0.36),
+    0 0 56px rgba(124, 58, 237, 0.28);
   overflow: hidden;
-  transform: translateY(16px) scale(0.93);
-  transition: transform 0.36s cubic-bezier(0.22, 1.32, 0.36, 1), opacity 0.24s ease;
+  transform: translateY(18px) scale(0.92);
+  opacity: 0;
+  transition: transform 0.42s cubic-bezier(0.22, 1.32, 0.36, 1), opacity 0.26s ease;
 }
-.ny27-overlay.is-open .ny27-modal { transform: translateY(0) scale(1); }
+.ny27-modal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.6px 1.6px at 14% 22%, rgba(255,255,255,0.75), transparent 60%),
+    radial-gradient(1.4px 1.4px at 84% 18%, rgba(182,255,59,0.8), transparent 60%),
+    radial-gradient(1.2px 1.2px at 26% 62%, rgba(196,181,253,0.7), transparent 60%),
+    radial-gradient(1.6px 1.6px at 78% 58%, rgba(125,211,252,0.72), transparent 60%),
+    radial-gradient(1.1px 1.1px at 56% 14%, rgba(255,255,255,0.6), transparent 60%),
+    radial-gradient(1.2px 1.2px at 42% 84%, rgba(182,255,59,0.55), transparent 60%);
+  animation: ny27Twinkle 3.2s ease-in-out infinite alternate;
+}
+@keyframes ny27Twinkle {
+  0% { opacity: 0.32; }
+  100% { opacity: 0.92; }
+}
+.ny27-overlay.is-open .ny27-modal { transform: translateY(0) scale(1); opacity: 1; }
+.ny27-overlay.is-open .ny27-eyebrow { animation: ny27Rise 0.42s 0.06s cubic-bezier(0.22,1,0.36,1) both; }
+.ny27-overlay.is-open .ny27-year { animation: ny27Rise 0.48s 0.11s cubic-bezier(0.22,1,0.36,1) both, ny27Shimmer 4.2s linear infinite; }
+.ny27-overlay.is-open .ny27-modal h2 { animation: ny27Rise 0.44s 0.17s cubic-bezier(0.22,1,0.36,1) both; }
+.ny27-overlay.is-open .ny27-lead { animation: ny27Rise 0.44s 0.22s cubic-bezier(0.22,1,0.36,1) both; }
+.ny27-overlay.is-open .ny27-chips { animation: ny27Rise 0.44s 0.27s cubic-bezier(0.22,1,0.36,1) both; }
+.ny27-overlay.is-open .ny27-cta { animation: ny27Rise 0.44s 0.31s cubic-bezier(0.22,1,0.36,1) both; }
+@keyframes ny27Rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes ny27Shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
 .ny27-rim {
   position: absolute;
   top: 0; left: 0; right: 0;
@@ -2819,9 +2859,9 @@ footer {
   position: absolute;
   top: -64px; left: 50%;
   transform: translateX(-50%);
-  width: 240px; height: 140px;
+  width: 260px; height: 150px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(182, 255, 59, 0.22), rgba(124, 58, 237, 0.22) 46%, transparent 72%);
+  background: radial-gradient(circle, rgba(182, 255, 59, 0.26), rgba(124, 58, 237, 0.24) 46%, transparent 72%);
   pointer-events: none;
 }
 .ny27-close {
@@ -2835,17 +2875,19 @@ footer {
   font-size: 18px;
   line-height: 1;
   cursor: pointer;
+  z-index: 3;
+  transition: transform 0.18s ease, color 0.18s ease, background 0.18s ease;
 }
-.ny27-close:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.14); }
+.ny27-close:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.14); transform: rotate(90deg); }
 .ny27-eyebrow {
   position: relative;
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border-radius: 999px;
   background: rgba(124, 58, 237, 0.24);
-  border: 1px solid rgba(167, 139, 250, 0.36);
+  border: 1px solid rgba(167, 139, 250, 0.40);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -2857,24 +2899,26 @@ footer {
   width: 6px; height: 6px;
   border-radius: 50%;
   background: #B6FF3B;
-  box-shadow: 0 0 8px #B6FF3B;
+  box-shadow: 0 0 10px #B6FF3B;
 }
 .ny27-year {
   position: relative;
-  font-size: 64px;
+  font-size: 68px;
   font-weight: 900;
-  line-height: 0.96;
-  letter-spacing: -0.04em;
-  background: linear-gradient(120deg, #FFFFFF 8%, #C4B5FD 48%, #B6FF3B 92%);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  background: linear-gradient(110deg, #FFFFFF 8%, #C4B5FD 34%, #B6FF3B 54%, #FFFFFF 76%, #B6FF3B 100%);
+  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  filter: drop-shadow(0 8px 26px rgba(182, 255, 59, 0.24));
   margin-bottom: 8px;
 }
 .ny27-modal h2 {
   position: relative;
   margin: 0 0 8px;
-  font-size: 22px;
+  font-size: 22.5px;
   font-weight: 800;
   color: #FFFFFF;
 }
@@ -2882,7 +2926,7 @@ footer {
   position: relative;
   margin: 0 0 16px;
   font-size: 13.5px;
-  line-height: 1.55;
+  line-height: 1.56;
   color: #A49DC4;
 }
 .ny27-lead strong { color: #EDE9FE; }
@@ -2899,41 +2943,75 @@ footer {
   font-weight: 700;
   padding: 5px 10px;
   border-radius: 9px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.13);
   color: #DDD6FE;
 }
-.ny27-chip-venom { background: rgba(182, 255, 59, 0.1); border-color: rgba(182, 255, 59, 0.3); color: #B6FF3B; }
-.ny27-chip-cyan { background: rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.32); color: #7DD3FC; }
+.ny27-chip-venom { background: rgba(182, 255, 59, 0.11); border-color: rgba(182, 255, 59, 0.34); color: #B6FF3B; }
+.ny27-chip-cyan { background: rgba(56, 189, 248, 0.11); border-color: rgba(56, 189, 248, 0.34); color: #7DD3FC; }
 .ny27-cta {
+  position: relative;
+  overflow: hidden;
   width: 100%;
   border: 0;
   border-radius: 14px;
-  padding: 13px 16px;
-  background: linear-gradient(95deg, #B6FF3B 0%, #84F56B 100%);
+  padding: 13.5px 16px;
+  background: linear-gradient(95deg, #B6FF3B 0%, #86F76D 100%);
   color: #0A0810;
-  font-size: 14px;
+  font-size: 14.5px;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 8px 26px rgba(182, 255, 59, 0.28);
+  box-shadow: 0 10px 28px rgba(182, 255, 59, 0.30);
+  transition: transform 0.16s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
-.ny27-cta:hover { filter: brightness(1.04); }
+.ny27-cta::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -120%;
+  width: 55%; height: 100%;
+  background: linear-gradient(105deg, transparent, rgba(255,255,255,0.48), transparent);
+  transform: skewX(-18deg);
+  transition: left 0.55s ease;
+}
+.ny27-cta:hover { transform: translateY(-1px); box-shadow: 0 14px 34px rgba(182, 255, 59, 0.44); filter: brightness(1.03); }
+.ny27-cta:hover::after { left: 145%; }
+.ny27-cta:active { transform: scale(0.98); }
 .ny27-secondary {
   display: block;
   margin-top: 9px;
   width: 100%;
   padding: 10px 12px;
   border-radius: 12px;
-  border: 1px solid rgba(167, 139, 250, 0.28);
-  background: rgba(124, 58, 237, 0.14);
+  border: 1px solid rgba(167, 139, 250, 0.30);
+  background: rgba(124, 58, 237, 0.15);
   color: #DDD6FE;
   font-size: 12.5px;
   font-weight: 600;
   text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
 }
-.ny27-secondary:hover { background: rgba(124, 58, 237, 0.24); }
+.ny27-secondary:hover { background: rgba(124, 58, 237, 0.26); border-color: rgba(196, 181, 253, 0.5); }
 .ny27-foot {
-  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 13px;
   font-size: 10.5px;
   color: #7D759E;
+}
+.ny27-replay {
+  border: 0;
+  background: transparent;
+  color: #A78BFA;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ny27-replay:hover { color: #B6FF3B; }
+@media (prefers-reduced-motion: reduce) {
+  .ny27-modal::before, .ny27-overlay.is-open .ny27-year { animation: none !important; }
 }
