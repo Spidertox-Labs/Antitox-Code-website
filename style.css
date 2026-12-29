@@ -2767,3 +2767,173 @@ footer {
     animation: none;
   }
 }
+
+/* ==================== Happy New Year 2027 Modal (Jan 1-2, 2027) ==================== */
+.ny27-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at 50% 42%, rgba(91, 33, 182, 0.34), rgba(6, 4, 12, 0.82) 68%);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+.ny27-overlay[hidden] { display: none; }
+.ny27-overlay.is-open { opacity: 1; }
+.ny27-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ny27-modal {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  padding: 30px 28px 24px;
+  border-radius: 24px;
+  text-align: center;
+  color: #F5F3FF;
+  background: linear-gradient(165deg, #1A1330 0%, #0E0B1A 55%, #0A0812 100%);
+  border: 1px solid rgba(182, 255, 59, 0.28);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(124, 58, 237, 0.34), 0 0 46px rgba(124, 58, 237, 0.26);
+  overflow: hidden;
+  transform: translateY(16px) scale(0.93);
+  transition: transform 0.36s cubic-bezier(0.22, 1.32, 0.36, 1), opacity 0.24s ease;
+}
+.ny27-overlay.is-open .ny27-modal { transform: translateY(0) scale(1); }
+.ny27-rim {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7C3AED 0%, #C084FC 48%, #B6FF3B 100%);
+}
+.ny27-glow {
+  position: absolute;
+  top: -64px; left: 50%;
+  transform: translateX(-50%);
+  width: 240px; height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(182, 255, 59, 0.22), rgba(124, 58, 237, 0.22) 46%, transparent 72%);
+  pointer-events: none;
+}
+.ny27-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 30px; height: 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: #A49DC4;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.ny27-close:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.14); }
+.ny27-eyebrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.24);
+  border: 1px solid rgba(167, 139, 250, 0.36);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #DDD6FE;
+  margin-bottom: 12px;
+}
+.ny27-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #B6FF3B;
+  box-shadow: 0 0 8px #B6FF3B;
+}
+.ny27-year {
+  position: relative;
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  background: linear-gradient(120deg, #FFFFFF 8%, #C4B5FD 48%, #B6FF3B 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 8px;
+}
+.ny27-modal h2 {
+  position: relative;
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.ny27-lead {
+  position: relative;
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #A49DC4;
+}
+.ny27-lead strong { color: #EDE9FE; }
+.ny27-chips {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.ny27-chip {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #DDD6FE;
+}
+.ny27-chip-venom { background: rgba(182, 255, 59, 0.1); border-color: rgba(182, 255, 59, 0.3); color: #B6FF3B; }
+.ny27-chip-cyan { background: rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.32); color: #7DD3FC; }
+.ny27-cta {
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  padding: 13px 16px;
+  background: linear-gradient(95deg, #B6FF3B 0%, #84F56B 100%);
+  color: #0A0810;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 26px rgba(182, 255, 59, 0.28);
+}
+.ny27-cta:hover { filter: brightness(1.04); }
+.ny27-secondary {
+  display: block;
+  margin-top: 9px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  background: rgba(124, 58, 237, 0.14);
+  color: #DDD6FE;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ny27-secondary:hover { background: rgba(124, 58, 237, 0.24); }
+.ny27-foot {
+  margin-top: 12px;
+  font-size: 10.5px;
+  color: #7D759E;
+}

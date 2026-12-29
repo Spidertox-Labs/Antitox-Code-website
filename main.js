@@ -972,5 +972,102 @@ cd agy_ide_bridge && go test ./...
       }
     });
   }
+
+  /* ==================== 14. Happy New Year 2027 Modal (Jan 1-2, 2027 only) ==================== */
+  const nyOverlay = document.getElementById('ny27Overlay');
+  if (nyOverlay) {
+    const STORAGE_KEY = 'antitox_ny2027_seen';
+    const params = new URLSearchParams(window.location.search);
+    const previewMode = params.get('preview_ny2027') === '1';
+    const now = new Date();
+    const inWindow = now.getFullYear() === 2027 && now.getMonth() === 0 && (now.getDate() === 1 || now.getDate() === 2);
+    let alreadySeen = false;
+    try { alreadySeen = localStorage.getItem(STORAGE_KEY) === '1'; } catch (_) {}
+
+    if (previewMode || (inWindow && !alreadySeen)) {
+      const nyCanvas = document.getElementById('ny27Canvas');
+      const nyClose = document.getElementById('ny27Close');
+      const nyPrimary = document.getElementById('ny27PrimaryBtn');
+      const nyDownload = document.getElementById('ny27DownloadBtn');
+      const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      let rafId = null;
+
+      const launchConfetti = () => {
+        if (!nyCanvas || reducedMotion) return;
+        const ctx = nyCanvas.getContext('2d');
+        if (!ctx) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        nyCanvas.width = Math.floor(w * dpr);
+        nyCanvas.height = Math.floor(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const palette = ['#B6FF3B', '#A855F7', '#7C3AED', '#38BDF8', '#FDE047', '#F5F3FF'];
+        let parts = Array.from({ length: 68 }, (_, i) => {
+          const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.45;
+          const speed = 3.5 + Math.random() * 6;
+          return {
+            x: w * (0.25 + Math.random() * 0.5),
+            y: h * 0.44,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 1.4,
+            g: 0.12 + Math.random() * 0.05,
+            s: 4 + Math.random() * 5,
+            rot: Math.random() * Math.PI * 2,
+            vr: (Math.random() - 0.5) * 0.22,
+            c: palette[i % palette.length],
+            life: 1,
+            decay: 0.0045 + Math.random() * 0.004,
+            circle: i % 3 === 1
+          };
+        });
+        const tick = () => {
+          ctx.clearRect(0, 0, w, h);
+          parts = parts.filter((p) => p.life > 0 && p.y < h + 20);
+          for (const p of parts) {
+            p.vy += p.g; p.x += p.vx; p.y += p.vy; p.vx *= 0.99; p.rot += p.vr; p.life -= p.decay;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.life);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.c;
+            if (p.circle) {
+              ctx.beginPath(); ctx.arc(0, 0, p.s * 0.36, 0, Math.PI * 2); ctx.fill();
+            } else {
+              ctx.fillRect(-p.s / 2, -p.s / 3, p.s, p.s * 0.6);
+            }
+            ctx.restore();
+          }
+          if (parts.length) rafId = window.requestAnimationFrame(tick);
+        };
+        tick();
+      };
+
+      const closeModal = () => {
+        if (!previewMode) {
+          try { localStorage.setItem(STORAGE_KEY, '1'); } catch (_) {}
+        }
+        nyOverlay.classList.remove('is-open');
+        if (rafId) window.cancelAnimationFrame(rafId);
+        window.setTimeout(() => { nyOverlay.hidden = true; }, 260);
+      };
+
+      nyOverlay.hidden = false;
+      window.requestAnimationFrame(() => {
+        nyOverlay.classList.add('is-open');
+        launchConfetti();
+      });
+
+      nyClose?.addEventListener('click', closeModal);
+      nyPrimary?.addEventListener('click', closeModal);
+      nyDownload?.addEventListener('click', closeModal);
+      nyOverlay.addEventListener('click', (e) => {
+        if (e.target === nyOverlay) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !nyOverlay.hidden) closeModal();
+      });
+    }
+  }
 });
 
