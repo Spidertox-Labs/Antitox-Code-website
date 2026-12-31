@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Built-in Browser &amp; Web Preview — AntiTox Code Docs</title>
+  <meta name="description" content="Preview localhost apps inside AntiTox Code with DevTools, desktop mode, tabs, CDP automation, and AI-controlled Browser MCP.">
+  <meta name="keywords" content="Android localhost preview, Browser MCP, DevTools Android, mobile web preview">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/browser-and-web-preview/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/browser-and-web-preview/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Built-in Browser &amp; Web Preview — AntiTox Code Docs">
+  <meta property="og:description" content="Preview localhost apps inside AntiTox Code with DevTools, desktop mode, tabs, CDP automation, and AI-controlled Browser MCP.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Built-in Browser &amp; Web Preview — AntiTox Code Docs">
+  <meta name="twitter:description" content="Preview localhost apps inside AntiTox Code with DevTools, desktop mode, tabs, CDP automation, and AI-controlled Browser MCP.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Built-in Browser & Web Preview",
+      "name": "Built-in Browser & Web Preview — AntiTox Code Docs",
+      "description": "Preview localhost apps inside AntiTox Code with DevTools, desktop mode, tabs, CDP automation, and AI-controlled Browser MCP.",
+      "url": "https://antitox-code.pages.dev/docs/browser-and-web-preview/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/browser-and-web-preview/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Built-in Browser & Web Preview",
+          "item": "https://antitox-code.pages.dev/docs/browser-and-web-preview/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Built-in Browser &amp; Web Preview</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/" class="active">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Built-in Browser &amp; Web Preview</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/06-browser-and-web-preview.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-accessing-the-browser">🌐 1. Accessing the Browser</a></li><li><a href="#2-browser-navigation-address-bar-interactive-controls">🧭 2. Browser Navigation, Address Bar &amp; Interactive Controls</a></li><li><a href="#3-tabs-panel-speed-dial-shortcuts">📑 3. Tabs Panel &amp; Speed Dial Shortcuts</a></li><li><a href="#4-browser-menu-devtools-desktop-mode">⚙️ 4. Browser Menu, DevTools &amp; Desktop Mode</a></li><li><a href="#5-ai-browser-automation-controlled-by-ai">🤖 5. AI Browser Automation (Controlled by AI)</a></li><li><a href="#6-browser-error-cards-diagnostics">⚠️ 6. Browser Error Cards &amp; Diagnostics</a></li><li><a href="#troubleshooting-browser-issues">🛠️ Troubleshooting Browser Issues</a></li></ul></details><h1 id="06-built-in-browser-web-preview">06 — Built-in Browser &amp; Web Preview</h1>
+<p>AntiTox Code includes an integrated web browser designed specifically for testing websites, web apps, and APIs you build with the AI, without needing to switch back and forth to an external browser like Chrome.</p>
+<hr>
+<h2 id="1-accessing-the-browser">🌐 1. Accessing the Browser<a class="docs-anchor" href="#1-accessing-the-browser" aria-label="Link to 🌐 1. Accessing the Browser">#</a></h2>
+<p>To open the browser:</p>
+<ul><li>Tap the <strong>Browser (🌐)</strong> icon on the <strong>Floating App Switcher</strong>.</li><li>Or, when the AI agent starts a local development server (like <code>http://localhost:3000</code>), tap the link or preview button in chat to open the preview instantly.</li></ul>
+<hr>
+<h2 id="2-browser-navigation-address-bar-interactive-controls">🧭 2. Browser Navigation, Address Bar &amp; Interactive Controls<a class="docs-anchor" href="#2-browser-navigation-address-bar-interactive-controls" aria-label="Link to 🧭 2. Browser Navigation, Address Bar &amp; Interactive Controls">#</a></h2>
+<p>The browser interface gives you complete control over web navigation, tab management, and site data:</p>
+<h3 id="address-bar-search">Address Bar &amp; Search<a class="docs-anchor" href="#address-bar-search" aria-label="Link to Address Bar &amp; Search">#</a></h3>
+<ul><li><strong>Empty Field Placeholder</strong>: Displays <code>&quot;Search or type URL&quot;</code>.</li><li><strong>Security &amp; Connection Status</strong>: An icon in the address bar indicates connection safety:<ul><li><strong>Secure connection</strong> (lock icon): Encrypted HTTPS connection.</li><li><strong>Local server</strong> (computer icon): Local development server running on your phone or local network (e.g. <code>localhost</code>, <code>127.0.0.1</code>, <code>192.168.x.x</code>).</li><li><strong>Not secure</strong> (globe icon): Unencrypted plain HTTP connection.</li></ul></li><li><strong>Clear</strong>: When the address bar is focused and contains text, tap the <strong>Clear</strong> (X) button to erase the text instantly.</li><li><strong>Reload / Stop</strong>: When viewing a page, tap <strong>Reload</strong> (refresh icon) to fetch the newest version, or tap <strong>Stop</strong> (X icon) while a page is currently loading to abort the request.</li><li><strong>Search Suggestions &amp; History Overlay</strong>:<ul><li>When typing, suggestions come from two groups: <strong>&quot;Recent Searches&quot;</strong> and <strong>&quot;History Suggestions&quot;</strong>.</li><li>Above suggestions, a search action row offers: <strong>Search Google for &quot;&lt;your text&gt;&quot;</strong>.</li><li>If there is no previous search history, the overlay shows: <em>&quot;No recent search history&quot;</em>.</li><li>Actions on a suggestion row:<ul><li><strong>Tap the row</strong>: Immediately navigates to that query or URL.</li><li><strong>Insert</strong> (arrow-up-left icon): Places the query into the address field for further editing without navigating immediately.</li><li><strong>Delete</strong> (X icon): Removes that individual entry from history.</li><li><strong>Clear All</strong>: Wipes the entire recent search history list.</li></ul></li></ul></li></ul>
+<h3 id="bottom-navigation-bar">Bottom Navigation Bar<a class="docs-anchor" href="#bottom-navigation-bar" aria-label="Link to Bottom Navigation Bar">#</a></h3>
+<ul><li><strong>Back</strong>: Navigate back to the previous webpage in the current tab&#x27;s browsing history.</li><li><strong>Forward</strong>: Navigate forward to the next webpage.</li><li><strong>Home</strong>: Navigate to the new tab home screen with your speed dial shortcuts.</li><li><strong>Tabs (N)</strong>: Displays the number of open tabs. Tapping it opens the <strong>Tabs (N)</strong> management sheet.</li><li><strong>More options</strong>: Tap the three horizontal dots to open the browser menu.</li></ul>
+<hr>
+<h2 id="3-tabs-panel-speed-dial-shortcuts">📑 3. Tabs Panel &amp; Speed Dial Shortcuts<a class="docs-anchor" href="#3-tabs-panel-speed-dial-shortcuts" aria-label="Link to 📑 3. Tabs Panel &amp; Speed Dial Shortcuts">#</a></h2>
+<h3 id="tab-panel-tabs-n">Tab Panel (<code>Tabs (N)</code>):<a class="docs-anchor" href="#tab-panel-tabs-n" aria-label="Link to Tab Panel (Tabs (N)):">#</a></h3>
+<ul><li>Tap the tab counter button (<strong>Tabs (N)</strong>) to view open tabs:<ul><li><strong>Header</strong>: Shows <strong>&quot;Tabs (N)&quot;</strong> with a <strong>Done</strong> button to return to the active tab.</li><li><strong>Close tab</strong>: Tap the <strong>(X)</strong> button on any tab tile to close that specific tab.</li><li><strong>New tab</strong>: Tap the <strong>New tab</strong> button to create and open a new blank tab.</li><li><strong>Delete all</strong>: Tap <strong>Delete all</strong> on the bottom left to wipe every tab.</li><li><strong>Undo Closed Tab</strong>: Closing a single tab displays a temporary snackbar: <strong>&quot;Tab closed&quot;</strong> with an <strong>&quot;Undo&quot;</strong> button to restore it.</li><li><strong>Close All Tabs Confirmation</strong>: Tapping <strong>Delete all</strong> opens the dialog:<ul><li>Title: <strong>Close All Tabs</strong></li><li>Message: <em>&quot;Are you sure you want to close all open tabs and return to chat?&quot;</em></li><li>Buttons: <strong>Close All</strong> (confirms closing everything) and <strong>Cancel</strong>.</li></ul></li></ul></li></ul>
+<h3 id="speed-dial-shortcuts">Speed Dial Shortcuts:<a class="docs-anchor" href="#speed-dial-shortcuts" aria-label="Link to Speed Dial Shortcuts:">#</a></h3>
+<ul><li>On the home screen, your pinned sites are displayed in a clean shortcut grid.</li><li><strong>Add Shortcut</strong>:<ul><li>Tapping <strong>Add shortcut</strong> in the browser menu opens the <strong>Add Shortcut</strong> dialog:<ul><li><strong>Name</strong>: Label field with placeholder <em>&quot;e.g. GitHub&quot;</em>.</li><li><strong>URL</strong>: Web address field with placeholder <em>&quot;https://github.com&quot;</em>.</li><li>Buttons: <strong>Add</strong> and <strong>Cancel</strong>.</li></ul></li></ul></li><li><strong>Remove Shortcut</strong>:<ul><li>Long-pressing any shortcut on the home screen opens the <strong>Remove Shortcut</strong> dialog:<ul><li>Message: <em>&quot;Remove &#x27;&lt;title&gt;&#x27; from your home shortcuts?&quot;</em></li><li>Buttons: <strong>Remove</strong> and <strong>Cancel</strong>.</li></ul></li></ul></li></ul>
+<hr>
+<h2 id="4-browser-menu-devtools-desktop-mode">⚙️ 4. Browser Menu, DevTools &amp; Desktop Mode<a class="docs-anchor" href="#4-browser-menu-devtools-desktop-mode" aria-label="Link to ⚙️ 4. Browser Menu, DevTools &amp; Desktop Mode">#</a></h2>
+<p>Tapping <strong>More options</strong> (three dots) opens the browser menu:</p>
+<h3 id="quick-action-tiles">Quick Action Tiles:<a class="docs-anchor" href="#quick-action-tiles" aria-label="Link to Quick Action Tiles:">#</a></h3>
+<ul><li><strong>New tab</strong>: Creates a new browsing tab.</li><li><strong>Reload</strong>: Refreshes the active webpage.</li><li><strong>Desktop</strong>: Toggles between mobile user-agent rendering and desktop-site mode (highlights as active when enabled).</li><li><strong>DevTools</strong>: Toggles the <strong>Eruda</strong> mobile developer console inside the page (highlights as active when enabled).<ul><li>Tapping <strong>DevTools</strong> injects and displays the complete Eruda developer panel, giving you:<ul><li><strong>Console</strong>: Inspect JavaScript runtime errors, warnings, and network logs.</li><li><strong>Elements</strong>: Inspect HTML elements, live CSS rules, and computed styles.</li><li><strong>Network</strong>: Monitor HTTP request timings, headers, payloads, and API responses.</li><li><strong>Resources</strong>: View and edit LocalStorage, SessionStorage, and cookies.</li></ul></li></ul></li></ul>
+<h3 id="menu-rows">Menu Rows:<a class="docs-anchor" href="#menu-rows" aria-label="Link to Menu Rows:">#</a></h3>
+<ul><li><strong>Add shortcut</strong>: Opens the <strong>Add Shortcut</strong> dialog to pin the current page to your home screen shortcuts.</li><li><strong>Clear tab cache</strong>: <em>&quot;Reload this site&#x27;s files fresh&quot;</em> — Flushes local cache files for the active tab without signing you out, and displays the toast <em>&quot;Tab cache cleared&quot;</em>.</li><li><strong>Clear browsing data</strong>: <em>&quot;Cookies, logins, history and all tabs&quot;</em> — Opens the confirmation dialog:<ul><li>Title: <strong>Clear browsing data?</strong></li><li>Message: <em>&quot;This deletes all cookies, site data (local storage, IndexedDB, service workers), cache, saved site logins, site permissions, history and closes every tab. You will be signed out of all websites, including Google accounts. Speed dial shortcuts are kept. This cannot be undone.&quot;</em></li><li>Buttons: <strong>Clear all</strong> (confirms wipe and shows the toast <em>&quot;Browsing data cleared&quot;</em>) and <strong>Cancel</strong>.</li></ul></li><li><strong>Close browser</strong>: Closes the browser interface and returns to your previous workspace.</li></ul>
+<hr>
+<h2 id="5-ai-browser-automation-controlled-by-ai">🤖 5. AI Browser Automation (<code>Controlled by AI</code>)<a class="docs-anchor" href="#5-ai-browser-automation-controlled-by-ai" aria-label="Link to 🤖 5. AI Browser Automation (Controlled by AI)">#</a></h2>
+<p>AntiTox Code allows your AI agents to see, interact with, and test web pages directly through the Browser MCP tools:</p>
+<ul><li><strong>Status Overlay Banners</strong>: When an agent takes over the browser, a floating status pill appears at the top:<ul><li><strong>&quot;Controlled by AI&quot;</strong>: Displayed while the agent is connected, alongside an <strong>&quot;Unlock&quot;</strong> button that temporarily releases touch blocking and hands control back to you.</li><li><strong>&quot;AI is working…&quot;</strong>: Displayed while the agent is actively navigating, clicking elements, typing input, or running assertions.</li></ul></li><li><strong>What the Agent Can Do</strong>:<ul><li>Open a web page and take full-page screenshots to inspect layout and styling.</li><li>Click buttons, fill form fields, and test login flows.</li><li>Evaluate JavaScript in the console and read DOM attributes.</li><li>Verify whether a bug fix or feature works as expected without manual testing.</li></ul></li></ul>
+<hr>
+<h2 id="6-browser-error-cards-diagnostics">⚠️ 6. Browser Error Cards &amp; Diagnostics<a class="docs-anchor" href="#6-browser-error-cards-diagnostics" aria-label="Link to ⚠️ 6. Browser Error Cards &amp; Diagnostics">#</a></h2>
+<p>When a page fails to load, AntiTox Code renders a dedicated diagnostic error card:</p>
+<ul><li><strong>&quot;Page Loading Stalled&quot;</strong>:<ul><li>Message: <em>&quot;The page is taking unusually long to respond (timeout &gt; 15s). The local server or remote site might be unresponsive.&quot;</em></li></ul></li><li><strong>&quot;SSL Security Warning&quot;</strong>:<ul><li>Displayed for untrusted, self-signed, or expired SSL certificates.</li><li>Features an <strong>&quot;Unlock&quot;</strong> button to bypass the warning and proceed anyway (dev servers on <code>localhost</code> automatically bypass self-signed SSL).</li></ul></li><li><strong>&quot;Renderer Process Crashed&quot;</strong>:<ul><li>Displayed if the underlying Android WebView renderer terminated unexpectedly; tap <strong>Reload</strong> to restart the page.</li></ul></li><li><strong>&quot;Unable to Load Page&quot;</strong>:<ul><li>Message: <em>&quot;Could not connect to the server or display the requested URL.&quot;</em> or <em>&quot;An unexpected network or connection error occurred.&quot;</em></li></ul></li><li><strong>Diagnostic Logs Drawer</strong>:<ul><li>On any error card with telemetry, tap <strong>&quot;Show Diagnostic Logs (N)&quot;</strong> to expand recent console errors and network failures. Tap <strong>&quot;Hide Diagnostic Logs&quot;</strong> to collapse them.</li><li>Action buttons on error cards include <strong>Reload</strong>, <strong>Search</strong> (searches the URL query on Google), and <strong>Dismiss</strong>.</li></ul></li></ul>
+<hr>
+<h2 id="troubleshooting-browser-issues">🛠️ Troubleshooting Browser Issues<a class="docs-anchor" href="#troubleshooting-browser-issues" aria-label="Link to 🛠️ Troubleshooting Browser Issues">#</a></h2>
+<h3 id="symptom-the-page-says-unable-to-load-page-or-shows-page-loading-stalled-on-localhost">❌ Symptom: The page says &quot;Unable to Load Page&quot; or shows &quot;Page Loading Stalled&quot; on localhost.<a class="docs-anchor" href="#symptom-the-page-says-unable-to-load-page-or-shows-page-loading-stalled-on-localhost" aria-label="Link to ❌ Symptom: The page says &quot;Unable to Load Page&quot; or shows &quot;Page Loading Stalled&quot; on localhost.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether your local development server is running in the terminal.</li><li><strong>How to fix</strong>:<ol><li>Switch to the <strong>Terminal</strong> or <strong>Chat</strong> to verify your web server (e.g. <code>npm run dev</code> or <code>python -m http.server</code>) is actually running.</li><li>Check the port number printed in the terminal (for example, if it says <code>Local: http://localhost:5173/</code>, make sure you typed <code>5173</code> into the browser address bar, not <code>3000</code>).</li></ol></li></ul>
+<h3 id="symptom-the-page-is-showing-an-outdated-version-of-my-code">❌ Symptom: The page is showing an outdated version of my code.<a class="docs-anchor" href="#symptom-the-page-is-showing-an-outdated-version-of-my-code" aria-label="Link to ❌ Symptom: The page is showing an outdated version of my code.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if browser caching is holding onto old assets.</li><li><strong>How to fix</strong>:<ol><li>Open the browser menu (<strong>More options</strong>).</li><li>Tap <strong>Clear tab cache</strong> (<em>&quot;Reload this site&#x27;s files fresh&quot;</em>).</li><li>If outdated cookies or stale state persist, tap <strong>Clear browsing data</strong> and confirm by tapping <strong>Clear all</strong>.</li></ol></li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../terminal-and-shell/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Terminal &amp; Linux Shell</span></a><a class="docs-pager-card next" href="../files-and-notes/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Files &amp; Notes</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-accessing-the-browser">🌐 1. Accessing the Browser</a></li><li><a href="#2-browser-navigation-address-bar-interactive-controls">🧭 2. Browser Navigation, Address Bar &amp; Interactive Controls</a></li><li><a href="#3-tabs-panel-speed-dial-shortcuts">📑 3. Tabs Panel &amp; Speed Dial Shortcuts</a></li><li><a href="#4-browser-menu-devtools-desktop-mode">⚙️ 4. Browser Menu, DevTools &amp; Desktop Mode</a></li><li><a href="#5-ai-browser-automation-controlled-by-ai">🤖 5. AI Browser Automation (Controlled by AI)</a></li><li><a href="#6-browser-error-cards-diagnostics">⚠️ 6. Browser Error Cards &amp; Diagnostics</a></li><li><a href="#troubleshooting-browser-issues">🛠️ Troubleshooting Browser Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

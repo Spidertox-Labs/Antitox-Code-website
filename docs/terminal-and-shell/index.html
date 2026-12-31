@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Terminal &amp; Linux Shell — AntiTox Code Docs</title>
+  <meta name="description" content="Run a full native-speed Linux shell on Android with pkg, apt, tmux sessions, virtual extra keys, pinch zoom, and Termux compatibility — no proot or root.">
+  <meta name="keywords" content="Android Linux terminal, Termux native shell, pkg apt Android, SSH terminal Android">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/terminal-and-shell/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/terminal-and-shell/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Terminal &amp; Linux Shell — AntiTox Code Docs">
+  <meta property="og:description" content="Run a full native-speed Linux shell on Android with pkg, apt, tmux sessions, virtual extra keys, pinch zoom, and Termux compatibility — no proot or root.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Terminal &amp; Linux Shell — AntiTox Code Docs">
+  <meta name="twitter:description" content="Run a full native-speed Linux shell on Android with pkg, apt, tmux sessions, virtual extra keys, pinch zoom, and Termux compatibility — no proot or root.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Terminal & Linux Shell",
+      "name": "Terminal & Linux Shell — AntiTox Code Docs",
+      "description": "Run a full native-speed Linux shell on Android with pkg, apt, tmux sessions, virtual extra keys, pinch zoom, and Termux compatibility — no proot or root.",
+      "url": "https://antitox-code.pages.dev/docs/terminal-and-shell/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/terminal-and-shell/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Terminal & Linux Shell",
+          "item": "https://antitox-code.pages.dev/docs/terminal-and-shell/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Terminal &amp; Linux Shell</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/" class="active">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Terminal &amp; Linux Shell</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/05-terminal-and-shell.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-accessing-the-terminal">⌨️ 1. Accessing the Terminal</a></li><li><a href="#2-virtual-key-rows-modifier-keys">🖥️ 2. Virtual Key Rows &amp; Modifier Keys</a></li><li><a href="#3-managing-sessions-tabs-tmux">📑 3. Managing Sessions &amp; Tabs (tmux)</a></li><li><a href="#4-pinch-zoom-text-sizing">🔍 4. Pinch Zoom &amp; Text Sizing</a></li><li><a href="#5-terminal-settings-reference-settings-terminal-shell">⚙️ 5. Terminal Settings Reference (Settings → Terminal &amp; Shell)</a></li><li><a href="#troubleshooting-terminal-issues">🛠️ Troubleshooting Terminal Issues</a></li></ul></details><h1 id="05-terminal-linux-shell">05 — Terminal &amp; Linux Shell</h1>
+<p>AntiTox Code includes a full Linux command-line terminal directly on your Android phone. It is powered by Termux and an isolated Linux container, providing an authentic shell environment with access to standard Unix utilities, package managers, and programming languages.</p>
+<hr>
+<h2 id="1-accessing-the-terminal">⌨️ 1. Accessing the Terminal<a class="docs-anchor" href="#1-accessing-the-terminal" aria-label="Link to ⌨️ 1. Accessing the Terminal">#</a></h2>
+<p>To open the terminal at any moment:</p>
+<ul><li>Tap the <strong>Terminal (⌨️)</strong> icon on the <strong>Floating App Switcher</strong>.</li><li>Or, if you enabled the standalone launcher icon during setup, tap the <strong>AntiTerm</strong> or <strong>Termux</strong> icon from your Android app drawer or home screen (configured under <strong>Settings → Terminal &amp; Shell</strong>).</li></ul>
+<hr>
+<h2 id="2-virtual-key-rows-modifier-keys">🖥️ 2. Virtual Key Rows &amp; Modifier Keys<a class="docs-anchor" href="#2-virtual-key-rows-modifier-keys" aria-label="Link to 🖥️ 2. Virtual Key Rows &amp; Modifier Keys">#</a></h2>
+<p>Because mobile soft keyboards lack physical control keys, AntiTox Code provides an extra toolbar of dedicated terminal keys directly above your on-screen keyboard, laid out in <strong>exactly two rows</strong>:</p>
+<h3 id="row-1">Row 1:<a class="docs-anchor" href="#row-1" aria-label="Link to Row 1:">#</a></h3>
+<ul><li><strong>ESC</strong>: Sends Escape (exits <code>vim</code> insert mode, closes menus, or interrupts search prompts).</li><li><strong>/</strong> (Slash): Enters a forward slash. <strong>Repeats automatically while held down</strong>.</li><li><strong>-</strong> (Dash / Hyphen): Enters a dash/minus symbol. <strong>Repeats automatically while held down</strong>.</li><li><strong>HOME</strong>: Jumps the cursor to the beginning of the current command line.</li><li><strong>↑</strong> (Up Arrow): Navigates backward through command history. <strong>Repeats automatically while held down</strong>.</li><li><strong>END</strong>: Jumps the cursor to the end of the current command line.</li><li><strong>PGUP</strong>: Scrolls the terminal buffer up one page. <strong>Repeats automatically while held down</strong>.</li></ul>
+<h3 id="row-2">Row 2:<a class="docs-anchor" href="#row-2" aria-label="Link to Row 2:">#</a></h3>
+<ul><li><strong>↹</strong> (Tab): Inserts a tab character or triggers shell autocompletion. <strong>Repeats automatically while held down</strong>.</li><li><strong>CTRL</strong>:<ul><li><strong>Single tap (One-Shot)</strong>: Arms Control for the next single keypress (e.g. tap <code>CTRL</code> then tap <code>C</code> to cancel a running program, or <code>CTRL</code> then <code>L</code> to clear the terminal).</li><li><strong>Long-press (Locked)</strong>: Locks <code>CTRL</code> in an active state until you long-press it a second time.</li></ul></li><li><strong>ALT</strong>:<ul><li><strong>Single tap (One-Shot)</strong>: Arms Alt for the next single keypress.</li><li><strong>Long-press (Locked)</strong>: Locks <code>ALT</code> until long-pressed again.</li></ul></li><li><strong>←</strong> (Left Arrow): Moves the cursor left. <strong>Repeats automatically while held down</strong>.</li><li><strong>↓</strong> (Down Arrow): Moves the cursor forward through command history. <strong>Repeats automatically while held down</strong>.</li><li><strong>→</strong> (Right Arrow): Moves the cursor right. <strong>Repeats automatically while held down</strong>.</li><li><strong>PGDN</strong>: Scrolls the terminal buffer down one page. <strong>Repeats automatically while held down</strong>.</li></ul>
+<hr>
+<h2 id="3-managing-sessions-tabs-tmux">📑 3. Managing Sessions &amp; Tabs (<code>tmux</code>)<a class="docs-anchor" href="#3-managing-sessions-tabs-tmux" aria-label="Link to 📑 3. Managing Sessions &amp; Tabs (tmux)">#</a></h2>
+<p>AntiTox Code manages terminal sessions using <strong>tmux</strong>, ensuring long-running builds, servers, or scripts do not terminate when you switch workspaces or lock your phone.</p>
+<h3 id="the-draggable-floating-tab-pill">The Draggable Floating Tab Pill:<a class="docs-anchor" href="#the-draggable-floating-tab-pill" aria-label="Link to The Draggable Floating Tab Pill:">#</a></h3>
+<p>Instead of a static tab bar, AntiTox Code uses a compact, floating pill anchored at the top right of the terminal screen:</p>
+<ul><li><strong>Dragging</strong>: You can touch and drag the pill anywhere on your screen so it never covers the text you are reading.</li><li><strong>Active Session Indicator</strong>: Displays a status dot (🟢 green for an active running session, 🔴 red for an exited session) and the active session name.</li><li><strong>Header Actions</strong>:<ul><li><strong>Switch Tab</strong> (dropdown arrow): Opens the active sessions list.</li><li><strong>Maximize</strong> / <strong>Minimize / Restore</strong>: Toggles full-screen expansion.</li><li><strong>Retry</strong>: Appears when a session has exited or failed to reconnect.</li><li><strong>Close</strong>: Dismisses the terminal dialog and returns to your previous workspace.</li></ul></li></ul>
+<h3 id="switching-adding-sessions">Switching &amp; Adding Sessions:<a class="docs-anchor" href="#switching-adding-sessions" aria-label="Link to Switching &amp; Adding Sessions:">#</a></h3>
+<p>Tap the <strong>Switch Tab</strong> arrow on the floating pill to open the sessions menu:</p>
+<ul><li>Each open session is listed with its status dot (green or red), session title, and an individual <strong>Close Tab</strong> (X) icon.</li><li>Tap any session row to switch to it instantly.</li><li><strong>New Session</strong>:<ul><li><strong>Tap</strong>: Creates a new default shell session.</li><li><strong>Long-press</strong>: Forces the creation of a Bash shell session (shows toast: <em>&quot;Created Bash session&quot;</em>).</li></ul></li></ul>
+<h3 id="closing-sessions">Closing Sessions:<a class="docs-anchor" href="#closing-sessions" aria-label="Link to Closing Sessions:">#</a></h3>
+<ul><li>Tapping the <strong>Close Tab</strong> (X) button on a session row opens the confirmation dialog:<ul><li><strong>Title</strong>: <strong>Close Tab?</strong></li><li><strong>Message</strong>: <em>&quot;Are you sure you want to close \&quot;&lt;name&gt;\&quot;? Any process running in this session will be terminated.&quot;</em></li><li><strong>Buttons</strong>: Tap <strong>Close Tab</strong> to confirm, or <strong>Cancel</strong> to abort.</li></ul></li><li>Alternatively, typing <code>exit</code> inside the shell and pressing Enter closes that session.</li><li>When the last remaining session is closed, the terminal automatically closes itself.</li><li>When opening the terminal, a spinner with <em>&quot;Restoring active terminal sessions...&quot;</em> appears while previous sessions are re-attached.</li></ul>
+<hr>
+<h2 id="4-pinch-zoom-text-sizing">🔍 4. Pinch Zoom &amp; Text Sizing<a class="docs-anchor" href="#4-pinch-zoom-text-sizing" aria-label="Link to 🔍 4. Pinch Zoom &amp; Text Sizing">#</a></h2>
+<ul><li>You can resize terminal text at any time by performing a <strong>two-finger pinch gesture</strong> directly on the terminal view.</li><li>Pinching smoothly steps font sizes between <strong>16 sp</strong> and <strong>60 sp</strong>.</li><li>The chosen font size is automatically saved to your app preferences and remembered across sessions.</li></ul>
+<hr>
+<h2 id="5-terminal-settings-reference-settings-terminal-shell">⚙️ 5. Terminal Settings Reference (<code>Settings → Terminal &amp; Shell</code>)<a class="docs-anchor" href="#5-terminal-settings-reference-settings-terminal-shell" aria-label="Link to ⚙️ 5. Terminal Settings Reference (Settings → Terminal &amp; Shell)">#</a></h2>
+<p>Under <strong>Settings → Terminal &amp; Shell</strong>, you can configure whether the shell executes locally or remotely, manage the rootfs, and customize appearance:</p>
+<h3 id="a-terminal-execution-mode">A. Terminal Execution Mode:<a class="docs-anchor" href="#a-terminal-execution-mode" aria-label="Link to A. Terminal Execution Mode:">#</a></h3>
+<ul><li><strong>Local Mode</strong> (<em>&quot;Built-in chroot rootfs environment&quot;</em>): Shell commands execute directly on your device.</li><li><strong>Use Terminal via SSH</strong> (<em>&quot;Direct SSH to Termux sshd without local rootfs&quot;</em>):<ul><li>Toggle switch to route the terminal over network SSH.</li><li>Fields: <strong>SSH Host</strong>, <strong>Port</strong> (e.g. <code>8022</code>), <strong>User</strong>, and <strong>Password</strong>.</li><li><strong>Test SSH Connection</strong>: Runs a test handshake and displays status (<em>&quot;✓ SSH connection successful!&quot;</em> or error details).</li><li><strong>Save SSH Settings</strong>: Saves credentials and displays <em>&quot;✓ SSH settings saved successfully!&quot;</em>.</li></ul></li><li><strong>Remote Server Mode</strong>: If Remote Server mode is turned on in <strong>Settings → Servers &amp; Connectivity</strong>, the card title changes to <strong>Terminal on the remote server</strong> (<em>&quot;Runs on your remote server over SSH&quot;</em>), displaying note:</li></ul>
+<blockquote><p><em>&quot;Remote server mode is on: the terminal and shell runs use the SSH login from Settings &gt; Servers (&lt;user&gt;@&lt;host&gt;:&lt;port&gt;). Nothing to set here.&quot;</em></p></blockquote>
+<h3 id="b-embedded-linux-rootfs-local-tools">B. Embedded Linux Rootfs (Local Tools):<a class="docs-anchor" href="#b-embedded-linux-rootfs-local-tools" aria-label="Link to B. Embedded Linux Rootfs (Local Tools):">#</a></h3>
+<ul><li><strong>Status Indicator</strong>:<ul><li><strong>Installed and ready</strong> (badge: <strong>Installed ✓</strong>)</li><li>Or <strong>Not installed (&gt;30MB download)</strong> (badge: <strong>Not Installed</strong>)</li></ul></li><li><strong>Buttons</strong>:<ul><li>If installed: <strong>Delete All &amp; Factory Reset</strong> (prompts with safety dialog to wipe local rootfs).</li><li>If not installed: <strong>Download &amp; Install Local Tools</strong> (opens the full-screen installer).</li></ul></li></ul>
+<h3 id="c-standalone-launcher-icon">C. Standalone Launcher Icon:<a class="docs-anchor" href="#c-standalone-launcher-icon" aria-label="Link to C. Standalone Launcher Icon:">#</a></h3>
+<ul><li><strong>Separate Terminal App Icon</strong>: Toggle to show an independent icon in your Android launcher.</li><li><strong>Launcher Icon &amp; Name Style</strong>:<ul><li><strong>AntiTerm</strong>: Modern icon matching the AntiTox Code aesthetic.</li><li><strong>Termux</strong>: Classic black <code>&gt;_</code> prompt icon and name.</li></ul></li></ul>
+<hr>
+<h2 id="troubleshooting-terminal-issues">🛠️ Troubleshooting Terminal Issues<a class="docs-anchor" href="#troubleshooting-terminal-issues" aria-label="Link to 🛠️ Troubleshooting Terminal Issues">#</a></h2>
+<h3 id="symptom-my-terminal-tab-disappeared-or-reopened-with-my-old-session">❌ Symptom: My terminal tab disappeared or reopened with my old session.<a class="docs-anchor" href="#symptom-my-terminal-tab-disappeared-or-reopened-with-my-old-session" aria-label="Link to ❌ Symptom: My terminal tab disappeared or reopened with my old session.">#</a></h3>
+<ul><li><strong>Explanation</strong>: AntiTox Code uses persistent <strong>tmux</strong> sessions. When you reopen the terminal, it connects to existing background sessions (<em>&quot;Restoring active terminal sessions...&quot;</em>). Your running programs, command history, and shell state are preserved.</li></ul>
+<h3 id="symptom-i-cannot-type-inside-the-terminal">❌ Symptom: I cannot type inside the terminal.<a class="docs-anchor" href="#symptom-i-cannot-type-inside-the-terminal" aria-label="Link to ❌ Symptom: I cannot type inside the terminal.">#</a></h3>
+<ul><li><strong>How to fix</strong>: Tap anywhere on the terminal screen to focus the view and trigger your on-screen keyboard. Use the virtual key rows for terminal-specific keys like <code>CTRL</code>, <code>ALT</code>, <code>ESC</code>, and arrows.</li></ul>
+<h3 id="symptom-the-floating-tab-pill-or-close-button-is-missing">❌ Symptom: The floating tab pill or Close button is missing.<a class="docs-anchor" href="#symptom-the-floating-tab-pill-or-close-button-is-missing" aria-label="Link to ❌ Symptom: The floating tab pill or Close button is missing.">#</a></h3>
+<ul><li><strong>How to fix</strong>: The floating tab pill is draggable and may have been moved toward the edge of your screen. Look around the screen borders and drag it back toward the center or top-right.</li></ul>
+<h3 id="symptom-ssh-test-fails-with-connection-refused">❌ Symptom: SSH test fails with &quot;Connection refused&quot;.<a class="docs-anchor" href="#symptom-ssh-test-fails-with-connection-refused" aria-label="Link to ❌ Symptom: SSH test fails with &quot;Connection refused&quot;.">#</a></h3>
+<ul><li><strong>How to fix</strong>:<ol><li>Verify the remote computer or Termux instance has OpenSSH server running (<code>sshd</code>).</li><li>Check <strong>SSH Host</strong>, <strong>Port</strong> (e.g. <code>8022</code> for Termux or <code>22</code> for standard Linux), <strong>User</strong>, and <strong>Password</strong>.</li><li>Tap <strong>Test SSH Connection</strong> to verify reachability.</li></ol></li></ul>
+<h3 id="symptom-text-is-too-small-or-too-large-to-read-comfortably">❌ Symptom: Text is too small or too large to read comfortably.<a class="docs-anchor" href="#symptom-text-is-too-small-or-too-large-to-read-comfortably" aria-label="Link to ❌ Symptom: Text is too small or too large to read comfortably.">#</a></h3>
+<ul><li><strong>How to fix</strong>: Use a two-finger pinch gesture directly on the terminal screen to zoom in or zoom out between 16 and 60 font size.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../projects-and-ide/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Projects &amp; Code Editor (IDE)</span></a><a class="docs-pager-card next" href="../browser-and-web-preview/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Built-in Browser &amp; Web Preview</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-accessing-the-terminal">⌨️ 1. Accessing the Terminal</a></li><li><a href="#2-virtual-key-rows-modifier-keys">🖥️ 2. Virtual Key Rows &amp; Modifier Keys</a></li><li><a href="#3-managing-sessions-tabs-tmux">📑 3. Managing Sessions &amp; Tabs (tmux)</a></li><li><a href="#4-pinch-zoom-text-sizing">🔍 4. Pinch Zoom &amp; Text Sizing</a></li><li><a href="#5-terminal-settings-reference-settings-terminal-shell">⚙️ 5. Terminal Settings Reference (Settings → Terminal &amp; Shell)</a></li><li><a href="#troubleshooting-terminal-issues">🛠️ Troubleshooting Terminal Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

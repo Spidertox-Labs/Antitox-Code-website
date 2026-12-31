@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Reverse Engineering with REA — AntiTox Code Docs</title>
+  <meta name="description" content="Set up REA in Ubuntu chroot to inspect APKs, Flutter, React Native, and native binaries with AI agents and tool-group controls.">
+  <meta name="keywords" content="REA reverse engineering MCP, APK analysis Android AI, Flutter reverse engineering">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/reverse-engineering-rea/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/reverse-engineering-rea/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Reverse Engineering with REA — AntiTox Code Docs">
+  <meta property="og:description" content="Set up REA in Ubuntu chroot to inspect APKs, Flutter, React Native, and native binaries with AI agents and tool-group controls.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reverse Engineering with REA — AntiTox Code Docs">
+  <meta name="twitter:description" content="Set up REA in Ubuntu chroot to inspect APKs, Flutter, React Native, and native binaries with AI agents and tool-group controls.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Reverse Engineering with REA",
+      "name": "Reverse Engineering with REA — AntiTox Code Docs",
+      "description": "Set up REA in Ubuntu chroot to inspect APKs, Flutter, React Native, and native binaries with AI agents and tool-group controls.",
+      "url": "https://antitox-code.pages.dev/docs/reverse-engineering-rea/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/reverse-engineering-rea/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reverse Engineering with REA",
+          "item": "https://antitox-code.pages.dev/docs/reverse-engineering-rea/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Reverse Engineering with REA</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/" class="active">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Reverse Engineering with REA</span>
+      </nav>
+      <div class="docs-section-kicker">Automation &amp; Tools</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>15 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/16-reverse-engineering-rea.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-where-it-lives">🧭 1. Where it lives</a></li><li><a href="#2-getting-the-setup-files">📥 2. Getting the setup files</a></li><li><a href="#3-installing-the-parts">🧩 3. Installing the parts</a></li><li><a href="#4-tool-groups">🗂️ 4. Tool groups</a></li><li><a href="#5-connecting-rea-to-an-agent">🔌 5. Connecting REA to an agent</a></li><li><a href="#6-checking-that-it-works">✅ 6. Checking that it works</a></li><li><a href="#7-the-rea-skill-plugin-recommended">🎓 7. The REA skill plugin (recommended)</a></li><li><a href="#8-phone-access-optional">📱 8. Phone access (optional)</a></li><li><a href="#9-setting-up-in-the-terminal">⌨️ 9. Setting up in the terminal</a></li><li><a href="#10-removing-rea">🗑️ 10. Removing REA</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></details><h1 id="16-reverse-engineering-with-rea">16 — Reverse Engineering with REA</h1>
+<p><strong>REA</strong> (Reverse Engineer Anything, <a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">github.com/morluto/rea</a>) is an open-source MCP server that lets your AI agents take apart apps and binaries: decompile an Android app&#x27;s Java/Kotlin classes, read its manifest, permissions and resources, identify Flutter builds, decompile React Native (Hermes) code, and inspect native <code>.so</code> libraries. Everything is <strong>static</strong>: REA reads files and never runs the app.</p>
+<p>AntiTox Code runs REA in an <strong>Ubuntu container</strong> (proot-distro) inside the terminal. REA is not tied to one agent: Antigravity, Claude Code and OpenCode all reach it the same way, as an MCP server you add in that agent&#x27;s MCP settings.</p>
+<p>Only analyze apps and files you own or are allowed to analyze.</p>
+<hr>
+<h2 id="quick-start">🚀 Quick start<a class="docs-anchor" href="#quick-start" aria-label="Link to 🚀 Quick start">#</a></h2>
+<ol><li><strong>Settings → REA · Reverse Engineering</strong>: get the setup files, then install the parts under <em>Needed for APK analysis</em>.</li><li><strong>Connect REA to your agent</strong>: in that agent&#x27;s MCP settings, tap the <strong>REA</strong> preset and keep <em>On demand</em> (<a href="#-5-connecting-rea-to-an-agent">section 5</a>). Not sure what to pick in its dialog? See <a href="#-what-should-i-choose">What should I choose?</a></li><li><strong>Install the REA skill plugin</strong>: tap <strong>Install skill</strong> on the REA page, or install <strong>REA</strong> from <strong>Settings → Custom AntiTox Code Plugins → Repositories → <code>Spidertox-Labs/Antitox-Code-plugins</code></strong> (<a href="#-7-the-rea-skill-plugin-recommended">section 7</a>).</li><li><strong>Ask with <code>/plu:rea:rea</code></strong> at the start of your message, for example: <code>/plu:rea:rea find the APK of com.example.app and summarize its permissions</code></li></ol>
+<hr>
+<h2 id="1-where-it-lives">🧭 1. Where it lives<a class="docs-anchor" href="#1-where-it-lives" aria-label="Link to 🧭 1. Where it lives">#</a></h2>
+<p><strong>Settings → REA · Reverse Engineering.</strong> The row shows the state: nothing (not set up), <em>Partly set up</em>, <em>Installing…</em>, or REA&#x27;s version when it is ready.</p>
+<p>The page has numbered steps:</p>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>What it does</th></tr></thead><tbody><tr><td><strong>1. Setup files</strong></td><td>Downloads REA&#x27;s setup scripts. They are <strong>not part of the app</strong>; they come from the AntiTox Code plugins repository when you need them, so the app stays small.</td></tr><tr><td><strong>2. Install</strong></td><td>Installs the parts you pick.</td></tr><tr><td><strong>3. Tool groups</strong></td><td>Chooses which REA tools agents see.</td></tr><tr><td><strong>4. Connect REA to your agent</strong></td><td>Says where to add REA in each agent&#x27;s MCP settings, what the two ways of offering its tools cost, and the plain command for other agents.</td></tr><tr><td><strong>5. Check it works</strong></td><td>Runs REA&#x27;s health check.</td></tr></tbody></table></div>
+<p>Further down: the optional <strong>REA skill</strong>, <strong>Phone access</strong> (adb), <strong>Set up in the terminal</strong> (the same steps as commands), and <strong>Remove</strong>.</p>
+<hr>
+<h2 id="2-getting-the-setup-files">📥 2. Getting the setup files<a class="docs-anchor" href="#2-getting-the-setup-files" aria-label="Link to 📥 2. Getting the setup files">#</a></h2>
+<p>Tap <strong>Get setup files</strong>. The source is shown under the text (<code>Spidertox-Labs/Antitox-Code-plugins@main</code> by default); <strong>Change</strong> lets you point at a fork for testing. When a newer version of the setup files exists, the step shows <strong>Update</strong> and an <strong>Update to vX</strong> button. Updating also refreshes the <code>rea-mcp</code> launcher if it is installed.</p>
+<hr>
+<h2 id="3-installing-the-parts">🧩 3. Installing the parts<a class="docs-anchor" href="#3-installing-the-parts" aria-label="Link to 🧩 3. Installing the parts">#</a></h2>
+<p>Install only what you need. Each part has a checkbox, its size and, when you tap it, a description:</p>
+<div class="table-wrap"><table><thead><tr><th>Part</th><th>Size</th><th>What for</th></tr></thead><tbody><tr><td>Ubuntu container</td><td>≈150 MB</td><td>proot-distro + Ubuntu 24.04; REA runs in it. You can use it for other Linux tools too (<code>proot-distro login ubuntu</code>).</td></tr><tr><td>Base tools</td><td>≈60 MB</td><td>curl, Python, git, unzip in Ubuntu</td></tr><tr><td>Java 21</td><td>≈290 MB</td><td>OpenJDK 21 headless (no desktop libraries); JADX and apktool need it</td></tr><tr><td>Node.js 24</td><td>≈240 MB</td><td>installed with nvm, not apt; REA runs on it</td></tr><tr><td>REA</td><td>≈60 MB</td><td>REA itself (npm <code>rea-agents</code>). Its button says <strong>Update</strong>.</td></tr><tr><td>JADX decompiler</td><td>≈45 MB</td><td>Java/Kotlin source of APK classes and methods</td></tr><tr><td>apktool</td><td>≈16 MB</td><td>manifest, resources, strings (latest official jar)</td></tr><tr><td>MCP launcher</td><td>&lt;1 MB</td><td><code>rea-mcp</code> (what agents start), <code>rea-shell</code>, the tool group filter</td></tr><tr><td>Native code tools <em>(optional)</em></td><td>≈40 MB</td><td>objdump and rizin for <code>.so</code> libraries</td></tr><tr><td>adb <em>(optional)</em></td><td>≈10 MB</td><td>REA&#x27;s phone tools</td></tr><tr><td>React Native (hermes-dec) <em>(optional)</em></td><td>≈40 MB</td><td>decompiles Hermes bytecode</td></tr><tr><td>Debugger (gdb) <em>(optional)</em></td><td>≈70 MB</td><td>debugging in the container</td></tr><tr><td>Firmware (binwalk) <em>(optional)</em></td><td>≈30 MB</td><td>firmware images</td></tr></tbody></table></div>
+<ul><li><strong>Install selected (N)</strong> installs every ticked part one after another. Parts a ticked part needs are added automatically (the text under the list says which). <strong>Select all</strong> / <strong>Clear</strong> change the ticks.</li><li>Each part also has its own <strong>Install</strong> / <strong>Reinstall</strong> button. Reinstall repairs a broken part; on REA it updates REA.</li><li>Everything for APK analysis is about <strong>1 GB</strong> and takes 5–15 minutes depending on your network.</li><li><strong>The screen stays on</strong> while something installs, and AntiTox Code keeps the phone awake. Keep the app open.</li><li><strong>Stop</strong> ends the running part. That is safe: install the part again and it finishes where it stopped.</li></ul>
+<hr>
+<h2 id="4-tool-groups">🗂️ 4. Tool groups<a class="docs-anchor" href="#4-tool-groups" aria-label="Link to 🗂️ 4. Tool groups">#</a></h2>
+<p>REA has more than 200 tools, and every tool an agent sees costs context on <strong>every</strong> request. <strong>Tool groups</strong> decide which tools a REA server shows.</p>
+<p><strong>Settings → REA → Edit tool groups</strong> lists the groups:</p>
+<ul><li>Built-in groups: <em>Basics, Android apps, Flutter, Phone (adb), Native code, JavaScript &amp; React Native, Unity games, Debuggers, Frida, Firmware, Network captures, Apple / iOS, Windows &amp; .NET, Decompiler session</em>.</li><li>Each card shows its tool count and roughly how many tokens it costs.</li><li><strong>⋮</strong> on a card: <em>Edit tools</em>, <em>Rename / describe</em>, <em>Reset to default</em> (built-in groups), <em>Delete</em>.</li><li><strong>New group</strong> creates your own group.</li><li><strong>In no group</strong> lists tools that no group contains: new tools from REA updates show up here. <strong>Add to…</strong> puts one in a group.</li><li><strong>Reset all groups to the defaults</strong> restores the built-in groups and deletes your own.</li></ul>
+<p>Opening a group shows every REA tool with its description, required inputs and size. Tick a tool to add it. Search and the filters <em>All / In group / Not in group / In no group</em> narrow the list; <strong>Add N shown</strong> and <strong>Remove N shown</strong> change every listed tool at once.</p>
+<blockquote><p>Group changes reach an agent when its REA server restarts (restart it in that agent&#x27;s MCP settings, or start a new chat).</p></blockquote>
+<p><strong>Refresh tools</strong> re-reads REA&#x27;s tool list, for example after updating REA.</p>
+<hr>
+<h2 id="5-connecting-rea-to-an-agent">🔌 5. Connecting REA to an agent<a class="docs-anchor" href="#5-connecting-rea-to-an-agent" aria-label="Link to 🔌 5. Connecting REA to an agent">#</a></h2>
+<p>REA is connected where you manage each agent&#x27;s MCP servers, with the same <strong>REA</strong> preset (a tile in <em>Quick presets</em>):</p>
+<div class="table-wrap"><table><thead><tr><th>Agent</th><th>Where</th></tr></thead><tbody><tr><td>Antigravity</td><td>Settings → Antigravity → MCP Servers → <strong>REA</strong></td></tr><tr><td>Claude Code</td><td>Settings → Claude Code → MCP → <strong>REA</strong></td></tr><tr><td>OpenCode</td><td>Settings → OpenCode → MCP servers → <strong>REA</strong></td></tr></tbody></table></div>
+<p>Use it in every agent you want REA in; each can have its own choices, and an agent can have several REA servers (for example an on-demand <code>rea</code> for everything and a direct <code>rea-android</code> with just <em>Android apps</em>). The preset&#x27;s dialog explains every choice and shows, live, how much context it costs the agent on <strong>every</strong> request. Typing the name of an existing REA server loads its settings to change them (Claude Code cannot change a server in place: remove it first).</p>
+<p><strong>How the agent sees REA&#x27;s tools</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Choice</th><th>What it does</th><th>Context per request</th></tr></thead><tbody><tr><td><strong>On demand</strong> <em>(Recommended, the default)</em></td><td>The agent gets 4 small tools: <code>rea_tools</code> (lists REA&#x27;s tools by name), <code>rea_tool_info</code> (details of the ones it needs), <code>rea_call</code> (runs a tool) and <code>rea_call_change</code> (runs a tool that changes things: installing apps, pushing files, debugger and Frida commands). The first use of a tool takes 1–2 extra steps. Because changing tools have their own gateway, you can approve them separately.</td><td>≈0.7k tokens, however many tools you allow</td></tr><tr><td><strong>Directly</strong></td><td>Every allowed tool is a normal MCP tool: no lookup step, but every tool&#x27;s description is sent with every request.</td><td>≈24k tokens for the default five groups; ≈75k for all of REA</td></tr></tbody></table></div>
+<p><strong>Tools the agent may use</strong>: <em>Chosen tool groups</em> (chips; in Directly mode each chip shows its cost) or <em>All REA tools</em>. On demand, allowing more costs nothing up front, so a new server allows every group except <em>Decompiler session</em> (it needs Ghidra, IDA, Hopper or Kuna, which are not installed).</p>
+<p><strong>Also offer directly</strong> <em>(On demand only, optional)</em>: groups whose tools are offered as normal tools as well, to skip the lookup step. Each chip shows what it adds (for example <em>Basics +9k</em>). Usually not needed.</p>
+<p>The box at the bottom sums it up: the context per request, how many tools are usable (and how many are offered directly), and what the same tools would cost Directly.</p>
+<p><strong>Full output schemas</strong>: off by default. They describe every REA result in the tool list and make tools offered directly about 12× bigger; turn them on only if your agent needs them.</p>
+<h3 id="what-should-i-choose">🤔 What should I choose?<a class="docs-anchor" href="#what-should-i-choose" aria-label="Link to 🤔 What should I choose?">#</a></h3>
+<p>The dialog has several choices because of one thing: <strong>context</strong>.</p>
+<p><strong>What &quot;context&quot; means here.</strong> A model can only read a limited amount of text at once (its <em>context window</em>). Every time you send a message, the app sends the model your conversation <strong>plus a description of every tool the agent has</strong>: each tool&#x27;s name, what it does and its arguments. Tool descriptions are not sent once; they are sent <strong>with every single message</strong>. The more tools the agent has, the more of the context window they fill before your conversation even starts. That makes replies <strong>slower</strong>, uses more of your <strong>quota or cost</strong>, leaves <strong>less room</strong> for your files and chat, and many tools at once can <strong>confuse</strong> the model into picking the wrong one.</p>
+<p>REA has <strong>229 tools</strong>. Sent as normal tools, they would take about <strong>75k tokens on every message</strong> (about 900k with full output schemas, more than most models can read at all). The choices in the dialog exist to avoid that.</p>
+<p><strong>The four choices, and what each is for</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Choice</th><th>The question it answers</th><th>Why it saves context</th></tr></thead><tbody><tr><td><strong>How the agent sees REA&#x27;s tools</strong> (<em>On demand</em> / <em>Directly</em>)</td><td>Does the agent get REA&#x27;s tools as a short catalogue, or every tool&#x27;s full description?</td><td><em>On demand</em> sends 4 small tools (≈0.7k tokens) and the agent looks up details only for the tools it actually uses.</td></tr><tr><td><strong>Tools the agent may use</strong> (tool groups)</td><td>Which of REA&#x27;s tools is the agent allowed to use at all?</td><td>With <em>Directly</em>, only the chosen groups are sent. With <em>On demand</em> it costs nothing extra, but it still limits what the agent can do.</td></tr><tr><td><strong>Also offer directly</strong> <em>(On demand only)</em></td><td>Should some groups skip the lookup step?</td><td>It doesn&#x27;t save context: each group you pick adds its size. Use it only for tools the agent uses in nearly every message.</td></tr><tr><td><strong>Full output schemas</strong></td><td>Does the agent need the exact shape of every result?</td><td>Leaving it off keeps tool descriptions ~12× smaller. Almost no agent needs it.</td></tr></tbody></table></div>
+<p><strong>Why groups?</strong> A group is a set of related REA tools (for example <em>Android apps</em> = JADX decompiling + apktool + APK signature). Groups let you say &quot;this agent may use Android and Flutter tools, nothing else&quot; in one tap instead of ticking 229 tools. They do two jobs:</p>
+<ol><li><strong>Save context</strong> in <em>Directly</em> mode: only the chosen groups&#x27; tools are sent.</li><li><strong>Limit what the agent can do</strong>, in both modes: a tool outside the chosen groups can&#x27;t be called at all. Leave out <em>Phone (adb)</em>, <em>Debuggers</em> and <em>Frida</em> if the agent shouldn&#x27;t install, uninstall or start apps, push files or attach debuggers.</li></ol>
+<p>You can change any group, or make your own, in <strong>Settings → REA → Edit tool groups</strong> (section 4 above).</p>
+<p>**What each group costs in <em>Directly</em> mode** (REA 6.8.0, output schemas off, per message; REA&#x27;s own notes add ≈0.7k):</p>
+<div class="table-wrap"><table><thead><tr><th>Group</th><th>Tools</th><th>≈ Tokens</th><th>Tools that change things ✎</th></tr></thead><tbody><tr><td>Basics</td><td>13</td><td>8.9k</td><td>1</td></tr><tr><td>Android apps</td><td>9</td><td>2.3k</td><td>0</td></tr><tr><td>Flutter</td><td>2</td><td>0.6k</td><td>0</td></tr><tr><td>Phone (adb)</td><td>24</td><td>4.7k</td><td>6</td></tr><tr><td>Native code</td><td>13</td><td>7.0k</td><td>1</td></tr><tr><td>JavaScript &amp; React Native</td><td>11</td><td>4.3k</td><td>0</td></tr><tr><td>Unity games</td><td>1</td><td>0.7k</td><td>0</td></tr><tr><td>Debuggers</td><td>9</td><td>2.9k</td><td>5</td></tr><tr><td>Frida</td><td>9</td><td>2.3k</td><td>4</td></tr><tr><td>Firmware</td><td>5</td><td>2.1k</td><td>0</td></tr><tr><td>Network captures</td><td>4</td><td>1.4k</td><td>0</td></tr><tr><td>Apple / iOS</td><td>14</td><td>3.8k</td><td>0</td></tr><tr><td>Windows &amp; .NET</td><td>11</td><td>3.9k</td><td>0</td></tr><tr><td>Decompiler session</td><td>60</td><td>13.3k</td><td>9</td></tr></tbody></table></div>
+<p><em>Decompiler session</em> only works with Ghidra, IDA, Hopper or Kuna, which AntiTox Code does not install, so leave it off.</p>
+<p><strong>Recommended setups</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Your situation</th><th>Mode</th><th>Tools the agent may use</th><th>Also offer directly</th><th>≈ Context per message</th></tr></thead><tbody><tr><td><strong>Not sure / just want it to work</strong> (the default)</td><td>On demand</td><td>every group except <em>Decompiler session</em></td><td>nothing</td><td><strong>0.7k</strong></td></tr><tr><td>A small or fast model (Flash, local models), or long chats</td><td>On demand</td><td>what you need</td><td>nothing</td><td>0.7k</td></tr><tr><td>Only Android apps, and you want the fastest calls</td><td>Directly</td><td><em>Android apps</em> + <em>Flutter</em></td><td>—</td><td>3.7k</td></tr><tr><td>Android apps + their <code>.so</code> libraries</td><td>Directly</td><td><em>Android apps</em> + <em>Flutter</em> + <em>Native code</em></td><td>—</td><td>10.7k</td></tr><tr><td>Android apps + this phone (installed apps, logcat)</td><td>Directly</td><td><em>Android apps</em> + <em>Flutter</em> + <em>Phone (adb)</em></td><td>—</td><td>8.4k</td></tr><tr><td>The agent must not change anything on the phone</td><td>On demand</td><td>leave out <em>Phone (adb)</em>, <em>Debuggers</em>, <em>Frida</em></td><td>nothing</td><td>0.7k</td></tr><tr><td>Everything, as normal tools</td><td>Directly</td><td>all</td><td>—</td><td>46k–75k <em>(not recommended)</em></td></tr></tbody></table></div>
+<p>Rules of thumb:</p>
+<ul><li><strong>Start with On demand.</strong> It costs the same however many tools you allow, so you rarely need to think about groups for context.</li><li><strong>Choose Directly only for a small set</strong> you use all the time (under about 10k tokens). Above 40k the dialog warns you.</li><li><strong>Keep approvals on</strong> for <code>rea_call_change</code> (on-demand servers) and for ✎ tools: those are the ones that change things (installing or uninstalling apps, pushing files, debugger and Frida commands).</li><li><strong>Two servers are fine.</strong> For example, a direct <code>rea-android</code> (<em>Android apps</em> + <em>Flutter</em>, 3.7k) for everyday work, and an on-demand <code>rea</code> with everything else for the rare cases.</li><li><strong>Each agent is separate.</strong> You might use On demand in one agent and Directly in another.</li></ul>
+<p><strong>Step by step in the dialog</strong></p>
+<ol><li><strong>Server name</strong>: keep <code>rea</code> (or a name like <code>rea-android</code>). Typing the name of an existing REA server loads it so you can change it.</li><li><strong>How the agent sees REA&#x27;s tools</strong>: keep <strong>On demand</strong> unless one of the setups above says Directly.</li><li><strong>Tools the agent may use</strong>: keep the preselected groups, or tap chips to add and remove. <em>All REA tools</em> includes tools in no group too.</li><li><strong>Also offer directly</strong>: usually leave empty.</li><li>Look at the <strong>summary box</strong>: context per message, how many tools are usable, and what Directly would cost.</li><li><strong>Full output schemas</strong>: leave off.</li><li><strong>Save</strong>, then restart the server in the agent&#x27;s MCP settings (or start a new chat).</li></ol>
+<p><strong>Another agent, or by hand:</strong> add a stdio (local command) MCP server with the command <code>/data/data/ai.intelli/files/usr/bin/rea-mcp</code> and the environment variables <code>REA_MODE=lazy</code> (on demand; <code>direct</code> for every tool) and <code>REA_GROUPS</code> (<code>all</code>, or group ids such as <code>core,android</code>). Step 4 on the REA page shows them with copy buttons.</p>
+<hr>
+<h2 id="6-checking-that-it-works">✅ 6. Checking that it works<a class="docs-anchor" href="#6-checking-that-it-works" aria-label="Link to ✅ 6. Checking that it works">#</a></h2>
+<p><strong>Run health check</strong> runs REA&#x27;s doctor and shows which engines REA can use (JADX, apktool, objdump, rizin, adb…). Engines you did not install (Ghidra, IDA, Hopper…) show as missing; that is normal.</p>
+<p>Then try in chat (the page has these ready to copy). Start the message with <code>/plu:rea:rea</code> so the agent also gets the REA skill (<a href="#-7-the-rea-skill-plugin-recommended">section 7</a>):</p>
+<ul><li><code>/plu:rea:rea</code> <em>Use REA to find the APK of the installed app com.example.app and summarize its manifest and permissions.</em></li><li><code>/plu:rea:rea</code> <em>With REA, is com.example.app a Flutter, React Native or native app? Show the evidence.</em></li><li><code>/plu:rea:rea</code> <em>Decompile the MainActivity of com.example.app with REA and explain what it does.</em></li></ul>
+<p>Installed apps don&#x27;t need adb: their APK files are readable directly.</p>
+<hr>
+<h2 id="7-the-rea-skill-plugin-recommended">🎓 7. The REA skill plugin (recommended)<a class="docs-anchor" href="#7-the-rea-skill-plugin-recommended" aria-label="Link to 🎓 7. The REA skill plugin (recommended)">#</a></h2>
+<p>REA gives the agent its <strong>tools</strong>; the <strong>REA skill</strong> tells the agent <strong>how to use them well</strong>. It is a custom AntiTox Code plugin (skills only, no code). It teaches the agent to:</p>
+<ul><li>check that REA&#x27;s MCP server works before using it, and tell you exactly what to fix when it doesn&#x27;t;</li><li>find installed apps and their split APKs, detect Flutter / React Native / Unity / native apps, and use the right tools for each;</li><li>use REA&#x27;s on-demand tools (<code>rea_tools</code>, <code>rea_tool_info</code>, <code>rea_call</code>) correctly;</li><li>decompile React Native Hermes bytecode with hermes-dec;</li><li>install REA from the terminal if you ask it to, instead of using the REA page.</li></ul>
+<h3 id="installing-it">Installing it<a class="docs-anchor" href="#installing-it" aria-label="Link to Installing it">#</a></h3>
+<p>Either way works:</p>
+<ul><li><strong>Settings → REA → REA skill for agents → Install skill</strong> (also <strong>Update skill</strong> later), or</li><li><strong>Settings → Custom AntiTox Code Plugins → Repositories</strong>: <code>Spidertox-Labs/Antitox-Code-plugins</code> is already in the list (AntiTox Code adds it once; add it again if you removed it). Open it and install <strong>REA · Reverse Engineering</strong>. Updates show up there too.</li></ul>
+<h3 id="using-it-in-chat-plu">Using it in chat: <code>/plu:</code><a class="docs-anchor" href="#using-it-in-chat-plu" aria-label="Link to Using it in chat: /plu:">#</a></h3>
+<p>Start your message with the plugin&#x27;s command. Type <code>/plu:</code> and a picker lists your plugins and their skills, or type it yourself:</p>
+<div class="table-wrap"><table><thead><tr><th>You type</th><th>What the agent gets</th></tr></thead><tbody><tr><td><code>/plu:rea:rea …</code></td><td>The plugin <strong>and</strong> its skill <code>rea</code>: the path of that skill file and the instruction to read it fully before acting. The most direct choice.</td></tr><tr><td><code>/plu:rea …</code></td><td>The plugin <strong>without</strong> naming a skill: where the plugin&#x27;s skills are, and the instruction to read the one that matches the task.</td></tr></tbody></table></div>
+<p>When you send the message, <strong>AntiTox Code expands the command automatically</strong> into these instructions for the model; you don&#x27;t paste anything. The chat still shows just <code>/plu:rea:rea</code> and your text. It works the same in Antigravity, Claude Code and OpenCode.</p>
+<p>Examples:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>text</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>/plu:rea:rea find the APK of the installed app com.example.app and list its permissions
+/plu:rea:rea is com.example.app a Flutter or React Native app? Show the evidence
+/plu:rea decompile the login code of com.example.app and explain it</code></pre></div>
+<blockquote><p>The skill does not replace REA&#x27;s MCP server: the agent still needs REA connected (<a href="#-5-connecting-rea-to-an-agent">section 5</a>) for REA&#x27;s tools. The skill plugin itself has no tools, so it needs no MCP server of its own.</p></blockquote>
+<hr>
+<h2 id="8-phone-access-optional">📱 8. Phone access (optional)<a class="docs-anchor" href="#8-phone-access-optional" aria-label="Link to 📱 8. Phone access (optional)">#</a></h2>
+<p>REA&#x27;s phone tools (installed packages, pulling an app&#x27;s APKs, logcat, screenshots, starting apps) use adb. Install the <strong>adb</strong> part, then connect the terminal&#x27;s adb to this phone once in <strong>Settings → ADB Connect</strong>.</p>
+<hr>
+<h2 id="9-setting-up-in-the-terminal">⌨️ 9. Setting up in the terminal<a class="docs-anchor" href="#9-setting-up-in-the-terminal" aria-label="Link to ⌨️ 9. Setting up in the terminal">#</a></h2>
+<p><strong>Set up in the terminal → Show</strong> lists the same steps as commands, each with a copy button:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>sh</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>bash $PREFIX/share/intelli-rea/rea-setup.sh help       # every step
+bash $PREFIX/share/intelli-rea/rea-setup.sh android    # everything for APK analysis
+rea-mcp --doctor                                       # health check
+rea-shell                                              # a shell in the container with REA&#x27;s tools</code></pre></div>
+<hr>
+<h2 id="10-removing-rea">🗑️ 10. Removing REA<a class="docs-anchor" href="#10-removing-rea" aria-label="Link to 🗑️ 10. Removing REA">#</a></h2>
+<p><strong>Remove → Show</strong>:</p>
+<ul><li><strong>Remove REA</strong> removes REA, its JADX and apktool jars, hermes-dec and the launcher. The Ubuntu container, Java, Node.js and your tool groups stay.</li><li><strong>Delete container</strong> deletes the whole Ubuntu container, including anything else you installed in it. This cannot be undone.</li></ul>
+<hr>
+<h2 id="troubleshooting">🛠️ Troubleshooting<a class="docs-anchor" href="#troubleshooting" aria-label="Link to 🛠️ Troubleshooting">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Symptom</th><th>Fix</th></tr></thead><tbody><tr><td><em>Get setup files</em> fails with &quot;Not found&quot;</td><td>The source repository or branch is wrong or not public. Tap <strong>Change → Default</strong>.</td></tr><tr><td>A part fails</td><td>Read the log under the step. Tap the part&#x27;s <strong>Install</strong> again; a stopped or failed install continues. If apt says another install is running, wait for it.</td></tr><tr><td>No REA tools in chat</td><td>Add REA with the REA preset in the agent&#x27;s MCP settings, restart the server, start a new chat.</td></tr><tr><td>The server shows an error in the agent&#x27;s MCP settings</td><td>Run the health check on the REA page; install the parts it reports missing.</td></tr><tr><td>&quot;not in this server&#x27;s tool groups&quot; / &quot;not available on this server&quot;</td><td>The tool is hidden: choose more groups with the REA preset (type the server&#x27;s name to change it) or add the tool to a group, then restart the server.</td></tr><tr><td>Agents are slow or forget things</td><td>Too many tools offered directly: switch the server to <strong>On demand</strong>, or choose fewer groups.</td></tr><tr><td>Installing JADX stops with “overlapped components (possible zip bomb)”</td><td>In <strong>REA → Setup files</strong>, tap <strong>Check for update</strong> and update to 1.1.4 or later. Retry <strong>JADX decompiler</strong> under <strong>Install</strong>, then run <strong>Check it works → Run health check</strong>. You can keep your existing Ubuntu environment.</td></tr><tr><td>JADX is slow on the first call</td><td>Normal in the container: the first call on an APK takes up to a minute.</td></tr></tbody></table></div>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../edith-voice-assistant/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Edith Voice Assistant (Overview)</span></a><a class="docs-pager-card next" href="../server-mode-and-remote-access/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Server Mode &amp; Remote Access</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-where-it-lives">🧭 1. Where it lives</a></li><li><a href="#2-getting-the-setup-files">📥 2. Getting the setup files</a></li><li><a href="#3-installing-the-parts">🧩 3. Installing the parts</a></li><li><a href="#4-tool-groups">🗂️ 4. Tool groups</a></li><li><a href="#5-connecting-rea-to-an-agent">🔌 5. Connecting REA to an agent</a></li><li><a href="#6-checking-that-it-works">✅ 6. Checking that it works</a></li><li><a href="#7-the-rea-skill-plugin-recommended">🎓 7. The REA skill plugin (recommended)</a></li><li><a href="#8-phone-access-optional">📱 8. Phone access (optional)</a></li><li><a href="#9-setting-up-in-the-terminal">⌨️ 9. Setting up in the terminal</a></li><li><a href="#10-removing-rea">🗑️ 10. Removing REA</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

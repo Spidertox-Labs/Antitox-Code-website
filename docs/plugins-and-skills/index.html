@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Skills, Plugins &amp; Slash Commands — AntiTox Code Docs</title>
+  <meta name="description" content="Extend AI coding agents with reusable skills, official plugins, custom AntiTox Code JS plugins, and custom slash commands.">
+  <meta name="keywords" content="AI agent skills, AntiTox Code plugins, custom slash commands, Chrome extension host">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/plugins-and-skills/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/plugins-and-skills/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Skills, Plugins &amp; Slash Commands — AntiTox Code Docs">
+  <meta property="og:description" content="Extend AI coding agents with reusable skills, official plugins, custom AntiTox Code JS plugins, and custom slash commands.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skills, Plugins &amp; Slash Commands — AntiTox Code Docs">
+  <meta name="twitter:description" content="Extend AI coding agents with reusable skills, official plugins, custom AntiTox Code JS plugins, and custom slash commands.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Skills, Plugins & Slash Commands",
+      "name": "Skills, Plugins & Slash Commands — AntiTox Code Docs",
+      "description": "Extend AI coding agents with reusable skills, official plugins, custom AntiTox Code JS plugins, and custom slash commands.",
+      "url": "https://antitox-code.pages.dev/docs/plugins-and-skills/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/plugins-and-skills/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Skills, Plugins & Slash Commands",
+          "item": "https://antitox-code.pages.dev/docs/plugins-and-skills/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Skills, Plugins &amp; Slash Commands</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/" class="active">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Skills, Plugins &amp; Slash Commands</span>
+      </nav>
+      <div class="docs-section-kicker">Automation &amp; Tools</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>7 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/10-plugins-and-skills.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-agent-skills-official-google-plugins-settings-skills-plugins">🧠 1. Agent Skills &amp; Official Google Plugins (Settings → Skills &amp; Plugins)</a></li><li><a href="#2-where-skills-plugins-live-on-disk">📁 2. Where Skills &amp; Plugins Live on Disk</a></li><li><a href="#3-custom-antitox-code-plugins-settings-custom-intelli-plugins">🔌 3. Custom AntiTox Code Plugins (Settings → Custom Intelli Plugins)</a></li><li><a href="#4-custom-slash-commands-settings-slash-commands">⚡ 4. Custom Slash Commands (Settings → Slash Commands)</a></li><li><a href="#troubleshooting-skills-plugins">🛠️ Troubleshooting Skills &amp; Plugins</a></li></ul></details><h1 id="10-skills-plugins-slash-commands">10 — Skills, Plugins &amp; Slash Commands</h1>
+<p>AntiTox Code provides an extensible customization system that lets you equip AI agents with specialized knowledge, install community and official Google plugins, build custom browser add-ons, and create productivity slash shortcuts.</p>
+<hr>
+<h2 id="1-agent-skills-official-google-plugins-settings-skills-plugins">🧠 1. Agent Skills &amp; Official Google Plugins (<code>Settings → Skills &amp; Plugins</code>)<a class="docs-anchor" href="#1-agent-skills-official-google-plugins-settings-skills-plugins" aria-label="Link to 🧠 1. Agent Skills &amp; Official Google Plugins (Settings → Skills &amp; Plugins)">#</a></h2>
+<p>Under <strong>Settings → Skills &amp; Plugins</strong> (<em>&quot;Agent capabilities, Google plugins, and extensions&quot;</em>), the row badge displays <code>&lt;N&gt; skills · &lt;M&gt; plugins</code>. Tapping it opens the hub with three tabs:</p>
+<h3 id="tab-1-skills-skills-n">Tab 1: Skills (<code>Skills (N)</code>)<a class="docs-anchor" href="#tab-1-skills-skills-n" aria-label="Link to Tab 1: Skills (Skills (N))">#</a></h3>
+<p>The <strong>Skills</strong> tab inspects all discovered agent instruction sets:</p>
+<ul><li><strong>Scope Filter Chips</strong>:<ul><li><strong>Global (Default)</strong>: Discovers global agent capabilities.</li><li><strong>Project / Workspace</strong>: Filters to skills found within your active project workspace.</li><li><strong>All</strong>: Displays all discovered skills across all scopes.</li></ul></li><li><strong>Refresh</strong>: Tap the refresh icon to re-scan discovery paths.</li><li><strong>Skill Cards</strong>:<ul><li><strong>Command</strong>: Displays <code>/{name}</code> in bold monospace (e.g. <code>/generative_ui</code>, <code>/migrate-workflows</code>).</li><li><strong>Display Name</strong>: Shows an optional <code>({displayName})</code> if defined in metadata.</li><li><strong>Plugin Origin</strong>: Shows <code>from {pluginName}</code> when provided by an installed plugin bundle.</li><li><strong>Scope Badge</strong>: Badges indicate where the skill originates: <strong>Built-in</strong>, <strong>Global</strong>, <strong>Workspace</strong>, or <strong>Installed Plugin</strong>.</li><li><strong>Description</strong>: Summary of agent capability instructions and workflows.</li><li><strong>Path</strong>: Displays the absolute or project-relative directory path.</li><li><strong>View SKILL.md</strong>: Tap to open the markdown dialog to inspect the full instructions, tool definitions, and system prompts. If empty, it alerts <em>&quot;No markdown content found in SKILL.md&quot;</em>.</li></ul></li><li><strong>Empty States</strong>:<ul><li>In workspace view when no project skills exist: <em>&quot;No workspace-scoped skills (.agents/skills/) found for active project.&quot;</em></li><li>In global or all view: <em>&quot;No skills discovered.&quot;</em></li></ul></li></ul>
+<h3 id="tab-2-installed-plugins-plugins-n">Tab 2: Installed Plugins (<code>Plugins (N)</code>)<a class="docs-anchor" href="#tab-2-installed-plugins-plugins-n" aria-label="Link to Tab 2: Installed Plugins (Plugins (N))">#</a></h3>
+<p>The <strong>Plugins</strong> tab lists installed bundles under the title <strong>Installed Bundles &amp; Extensions</strong>:</p>
+<ul><li>Displays each installed bundle with its logo or extension icon, display name, identifier, and version (e.g. <code>v1.2.0</code>).</li><li><strong>Global Badge</strong>: Displays <code>Global</code> if the bundle is configured globally.</li><li><strong>Bundled Skills ({N})</strong>: Shows horizontal assist chips for each bundled skill (e.g. <code>/{skill_name}</code>). Tap any chip to inspect its <code>SKILL.md</code>.</li><li><strong>Deleting a Plugin</strong>:<ul><li>Tap the trash icon to open the confirmation dialog:<ul><li><strong>Title</strong>: <strong>Delete Plugin?</strong></li><li><strong>Message</strong>: <em>&quot;Are you sure you want to delete &#x27;{display}&#x27; ({name})? This will remove its bundled skills from ~/.gemini/config/plugins/.&quot;</em></li><li><strong>Buttons</strong>: Tap <strong>Delete</strong> (in red) to confirm, or <strong>Cancel</strong> to abort.</li></ul></li></ul></li><li><strong>Empty State</strong>:<ul><li>If no bundles are installed: <em>&quot;No plugin bundles installed in ~/.gemini/config/plugins/.&quot;</em></li></ul></li></ul>
+<h3 id="tab-3-google-marketplace-store">Tab 3: Google Marketplace (<code>Store</code>)<a class="docs-anchor" href="#tab-3-google-marketplace-store" aria-label="Link to Tab 3: Google Marketplace (Store)">#</a></h3>
+<p>The <strong>Store</strong> tab displays <strong>Official &#x27;Build with Google&#x27; Plugins</strong>:</p>
+<ul><li>Browse the catalog of verified Google agent capabilities and extensions.</li><li>Tap <strong>Install</strong> next to an entry to download and register the plugin. Once active, the button updates to <strong>Installed</strong>.</li><li><strong>Empty State</strong>: If the catalog is offline or empty: <em>&quot;No official Google plugins catalog available.&quot;</em></li></ul>
+<hr>
+<h2 id="2-where-skills-plugins-live-on-disk">📁 2. Where Skills &amp; Plugins Live on Disk<a class="docs-anchor" href="#2-where-skills-plugins-live-on-disk" aria-label="Link to 📁 2. Where Skills &amp; Plugins Live on Disk">#</a></h2>
+<ul><li><strong>Project / Workspace Skills</strong>: Stored inside <code>.agents/skills/</code> in your active project directory (Claude also reads <code>.claude/skills/</code>). Workspace skills only take effect when working inside that project.</li><li><strong>Plugin Bundles</strong>: Stored in <code>~/.gemini/config/plugins/</code>. When you delete a plugin from the <strong>Plugins</strong> tab, it removes its folder and bundled skills from this directory.</li><li><strong>Built-in Skills</strong>: Shipped internally with the app runtime and exposed across all sessions.</li></ul>
+<hr>
+<h2 id="3-custom-antitox-code-plugins-settings-custom-intelli-plugins">🔌 3. Custom AntiTox Code Plugins (<code>Settings → Custom Intelli Plugins</code>)<a class="docs-anchor" href="#3-custom-antitox-code-plugins-settings-custom-intelli-plugins" aria-label="Link to 🔌 3. Custom AntiTox Code Plugins (Settings → Custom Intelli Plugins)">#</a></h2>
+<p>Under <strong>Settings → Custom AntiTox Code Plugins</strong> (<code>WebViewExtensionsScreen</code>), you can install modular extensions that execute inside AntiTox Code&#x27;s webview engine:</p>
+<blockquote><p><em>&quot;Install custom AntiTox Code plugins from ZIP files or from a repository. A plugin can have MCP tools, skills (skills/</em>.md), or both. Changes apply to the running browser immediately.&quot;*</p></blockquote>
+<h3 id="a-installed-tab">A. Installed Tab<a class="docs-anchor" href="#a-installed-tab" aria-label="Link to A. Installed Tab">#</a></h3>
+<p>Lists all active webview extensions:</p>
+<ul><li><strong>Header Actions</strong>:<ul><li><strong>Install ZIP</strong>: Pick a <code>.zip</code> archive containing <code>manifest.json</code>.</li><li><strong>Refresh</strong>: Re-indexes installed plugins.</li></ul></li><li><strong>Plugin Cards</strong>:<ul><li>Displays the folder name, title, version, and metrics: <code>&lt;name&gt; · v&lt;version&gt; · N MCP tools · N skills</code>.</li><li>Source tracking: <code>From &lt;repo&gt;@&lt;ref&gt;</code> (if installed from a repository).</li><li>Description and status toggle switch to enable or disable the plugin instantly.</li></ul></li><li><strong>Quick Card Actions</strong>:<ul><li><strong>Update available</strong>: Displays <code>Update available: &lt;old&gt; → &lt;new&gt;</code> with an <strong>Update</strong> button.</li><li><strong>Update ZIP</strong>: Replaces the plugin files from a newer ZIP archive while preserving its stored data and unique ID.</li><li><strong>Reload</strong>: Restarts the plugin&#x27;s background worker without restarting Intelli.</li><li><strong>Download as ZIP</strong>: Exports the plugin package to your phone&#x27;s public <code>Downloads</code> directory.</li><li><strong>Remove</strong>: Opens the confirmation dialog:<ul><li><strong>Title</strong>: <strong>Remove &lt;folder name&gt;?</strong></li><li><strong>Message</strong>: Displays storage path details and notes: <em>&quot;If you added it in MCP settings, remove that server there too.&quot;</em></li><li><strong>Checkbox</strong>: Check <em>&quot;Also delete its stored data (otherwise kept for a reinstall)&quot;</em> to wipe state, or leave unchecked to preserve database records.</li><li><strong>Buttons</strong>: Tap <strong>Remove</strong> or <strong>Cancel</strong>.</li></ul></li></ul></li><li><strong>Empty State</strong>: <em>&quot;No plugins installed. Choose a ZIP containing manifest.json plus a background worker, a skills/ folder, or both.&quot;</em></li></ul>
+<h3 id="b-repositories-tab">B. Repositories Tab<a class="docs-anchor" href="#b-repositories-tab" aria-label="Link to B. Repositories Tab">#</a></h3>
+<p>Browse community and third-party plugin repositories to install pre-built add-ons with a single tap.</p>
+<p>The official repository is in the list by default: <code>Spidertox-Labs/Antitox-Code-plugins</code> (which has the REA reverse-engineering skill). AntiTox Code adds it once; if you remove it, it stays removed until you add it again.</p>
+<h3 id="c-installing-updating-from-zip">C. Installing &amp; Updating from ZIP:<a class="docs-anchor" href="#c-installing-updating-from-zip" aria-label="Link to C. Installing &amp; Updating from ZIP:">#</a></h3>
+<ol><li>Tap <strong>Install ZIP</strong> and pick an archive:<ul><li>If new: Dialog is titled <strong>Install plugin</strong> (or <strong>Install as new plugin</strong> if installing a copy). Fill in <strong>Folder name</strong>, review <strong>Version</strong>, and tap <strong>Install</strong>.</li><li>If updating an existing version: Dialog is titled <strong>Update plugin</strong> (<em>&quot;The plugin&#x27;s ID and stored data are preserved. The previous package is restored if loading fails.&quot;</em>). Tap <strong>Update</strong>.</li><li>If matching an already-installed plugin: Opens <strong>Plugin already installed</strong> (<em>&quot;&lt;folder&gt; (&lt;name&gt;) is already installed. Update it with this ZIP, or install the ZIP as a separate new plugin?&quot;</em>) with options:<ul><li><strong>Update</strong>: Replaces files in-place.</li><li><strong>Install as new</strong>: Generates a distinct folder name and unique ID.</li><li><strong>Cancel</strong>: Aborts installation.</li></ul></li></ul></li></ol>
+<h3 id="d-connecting-plugins-to-ai-agents-via-mcp">D. Connecting Plugins to AI Agents via MCP:<a class="docs-anchor" href="#d-connecting-plugins-to-ai-agents-via-mcp" aria-label="Link to D. Connecting Plugins to AI Agents via MCP:">#</a></h3>
+<p>Installing a plugin makes it available in the app, but agents need MCP access to invoke its tools:</p>
+<ol><li>Open <strong>Settings → MCP Servers</strong>.</li><li>Tap the preset tile titled <strong>Custom Plugin MCP</strong> (opens dialog titled <strong>Custom AntiTox Code Plugin MCP</strong>).<ul><li>If no plugins are enabled: displays <em>&quot;Enable or install a plugin in Settings → Custom AntiTox Code Plugins first.&quot;</em></li><li>Select your enabled plugin to attach its tools to the agent. Its bundled skills are automatically exposed as <code>get_skills</code> and <code>get_skill</code> tools.</li></ul></li><li>In chat, you can type <code>/plu:</code> to point the model directly at a plugin or one of its skills.</li></ol>
+<h3 id="e-developing-your-own-plugins">E. Developing Your Own Plugins:<a class="docs-anchor" href="#e-developing-your-own-plugins" aria-label="Link to E. Developing Your Own Plugins:">#</a></h3>
+<blockquote><p><em>&quot;To create a plugin with your model, add Custom AntiTox Code Plugin Developer in MCP settings. It supplies the SDK, draft editing, installation, updates, tests and worker logs.&quot;</em></p></blockquote>
+<ul><li>In <strong>Settings → MCP Servers</strong>, select the preset tile <strong>Plugin Developer</strong>.</li><li>This equips the agent with the developer SDK so you can design, test, update, and inspect background worker logs entirely through chat!</li></ul>
+<hr>
+<h2 id="4-custom-slash-commands-settings-slash-commands">⚡ 4. Custom Slash Commands (<code>Settings → Slash Commands</code>)<a class="docs-anchor" href="#4-custom-slash-commands-settings-slash-commands" aria-label="Link to ⚡ 4. Custom Slash Commands (Settings → Slash Commands)">#</a></h2>
+<p>Save time on frequent instructions by setting up custom trigger commands under <strong>Settings → Slash Commands</strong> (<code>CustomSlashCommandsScreen</code>).</p>
+<h3 id="how-to-create-a-custom-slash-command">How to Create a Custom Slash Command:<a class="docs-anchor" href="#how-to-create-a-custom-slash-command" aria-label="Link to How to Create a Custom Slash Command:">#</a></h3>
+<ol><li>Open <strong>Settings → Slash Commands</strong>.</li><li>Tap <strong>Add command</strong> (or tap <strong>Restore defaults</strong> to reset standard commands).</li><li>If no custom shortcuts exist yet, the screen displays <em>&quot;No custom commands yet.&quot;</em></li><li>In the <strong>New slash command</strong> dialog (or <strong>Edit /name</strong> when editing), fill in:<ul><li><strong>Name</strong>: The command keyword without the leading slash (e.g. <code>audit</code>, <code>review</code>).</li><li><strong>Description (shown in the / list)</strong>: Explanation shown in the auto-complete menu.</li><li><strong>Expands to</strong>: Full prompt template. Use <code>$ARGUMENTS</code> to insert any text you type after the command (e.g. <em>&quot;Review $ARGUMENTS for syntax errors and explain fixes&quot;</em>).</li><li><strong>Plugin</strong>: Optionally link the command to an installed plugin (or <code>None</code>).</li><li><strong>Skill</strong>: If linked to a plugin, pick a specific skill (or <code>None (whole plugin)</code>).</li></ul></li><li>Tap <strong>Save</strong>.</li></ol>
+<h3 id="deleting-a-command">Deleting a Command:<a class="docs-anchor" href="#deleting-a-command" aria-label="Link to Deleting a Command:">#</a></h3>
+<ul><li>Tap <strong>Delete</strong> next to any custom command and confirm in the dialog: <strong>Delete /name?</strong>.</li></ul>
+<h3 id="using-commands-in-chat">Using Commands in Chat:<a class="docs-anchor" href="#using-commands-in-chat" aria-label="Link to Using Commands in Chat:">#</a></h3>
+<ul><li>In the chat box, type <code>/</code> followed by your keyword (e.g. <code>/audit main.py</code>) and tap Send. AntiTox Code automatically replaces the shortcut with your full expanded prompt template!</li></ul>
+<hr>
+<h2 id="troubleshooting-skills-plugins">🛠️ Troubleshooting Skills &amp; Plugins<a class="docs-anchor" href="#troubleshooting-skills-plugins" aria-label="Link to 🛠️ Troubleshooting Skills &amp; Plugins">#</a></h2>
+<h3 id="symptom-the-plugin-shows-an-error-or-will-not-load-after-installing-a-zip">❌ Symptom: The plugin shows an error or will not load after installing a ZIP.<a class="docs-anchor" href="#symptom-the-plugin-shows-an-error-or-will-not-load-after-installing-a-zip" aria-label="Link to ❌ Symptom: The plugin shows an error or will not load after installing a ZIP.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if the ZIP contains <code>manifest.json</code> at its root or inside a single top-level folder.</li><li><strong>How to fix</strong>:<ol><li>Open <strong>Settings → Custom AntiTox Code Plugins</strong>, find the plugin card, and tap <strong>Reload</strong>.</li><li>If the problem persists, tap <strong>Update ZIP</strong> and select a corrected package.</li></ol></li></ul>
+<h3 id="symptom-how-do-i-cleanly-remove-a-plugin-and-all-its-cached-data">❌ Symptom: How do I cleanly remove a plugin and all its cached data?<a class="docs-anchor" href="#symptom-how-do-i-cleanly-remove-a-plugin-and-all-its-cached-data" aria-label="Link to ❌ Symptom: How do I cleanly remove a plugin and all its cached data?">#</a></h3>
+<ul><li><strong>How to fix</strong>:<ol><li>In <strong>Settings → Custom AntiTox Code Plugins</strong>, tap the trash (<strong>Remove</strong>) icon on the card.</li><li>In the <strong>Remove &lt;folder name&gt;?</strong> dialog, check the box <strong>&quot;Also delete its stored data (otherwise kept for a reinstall)&quot;</strong>.</li><li>Tap <strong>Remove</strong>.</li><li>If you had added it in MCP settings, open <strong>Settings → MCP Servers</strong> and remove the corresponding server entry there too.</li></ol></li></ul>
+<h3 id="symptom-a-workspace-skill-is-not-showing-up-in-chat-or-the-skills-tab">❌ Symptom: A workspace skill is not showing up in chat or the Skills tab.<a class="docs-anchor" href="#symptom-a-workspace-skill-is-not-showing-up-in-chat-or-the-skills-tab" aria-label="Link to ❌ Symptom: A workspace skill is not showing up in chat or the Skills tab.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check the folder location.</li><li><strong>How to fix</strong>: Ensure the skill folder contains a valid <code>SKILL.md</code> and is placed in <code>.agents/skills/&lt;skill-name&gt;/SKILL.md</code> in the root of your active project workspace (or <code>.claude/skills/</code> for Claude). Open <strong>Settings → Skills &amp; Plugins</strong>, select the <strong>Project / Workspace</strong> scope chip, and tap <strong>Refresh</strong>.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../mcp-servers-and-tools/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">MCP Servers &amp; Tools</span></a><a class="docs-pager-card next" href="../edith-voice-assistant/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Edith Voice Assistant (Overview)</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-agent-skills-official-google-plugins-settings-skills-plugins">🧠 1. Agent Skills &amp; Official Google Plugins (Settings → Skills &amp; Plugins)</a></li><li><a href="#2-where-skills-plugins-live-on-disk">📁 2. Where Skills &amp; Plugins Live on Disk</a></li><li><a href="#3-custom-antitox-code-plugins-settings-custom-intelli-plugins">🔌 3. Custom AntiTox Code Plugins (Settings → Custom Intelli Plugins)</a></li><li><a href="#4-custom-slash-commands-settings-slash-commands">⚡ 4. Custom Slash Commands (Settings → Slash Commands)</a></li><li><a href="#troubleshooting-skills-plugins">🛠️ Troubleshooting Skills &amp; Plugins</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

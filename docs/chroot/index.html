@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ubuntu Chroot Environment — AntiTox Code Docs</title>
+  <meta name="description" content="Run real Ubuntu 22.04/24.04/26.04 with glibc and apt on rooted Android phones using Magisk, KernelSU, or APatch alongside built-in Linux.">
+  <meta name="keywords" content="Ubuntu chroot Android, rooted Android glibc apt, Magisk KernelSU Ubuntu IDE">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/chroot/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/chroot/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Ubuntu Chroot Environment — AntiTox Code Docs">
+  <meta property="og:description" content="Run real Ubuntu 22.04/24.04/26.04 with glibc and apt on rooted Android phones using Magisk, KernelSU, or APatch alongside built-in Linux.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ubuntu Chroot Environment — AntiTox Code Docs">
+  <meta name="twitter:description" content="Run real Ubuntu 22.04/24.04/26.04 with glibc and apt on rooted Android phones using Magisk, KernelSU, or APatch alongside built-in Linux.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Ubuntu Chroot Environment",
+      "name": "Ubuntu Chroot Environment — AntiTox Code Docs",
+      "description": "Run real Ubuntu 22.04/24.04/26.04 with glibc and apt on rooted Android phones using Magisk, KernelSU, or APatch alongside built-in Linux.",
+      "url": "https://antitox-code.pages.dev/docs/chroot/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/chroot/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ubuntu Chroot Environment",
+          "item": "https://antitox-code.pages.dev/docs/chroot/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Ubuntu Chroot Environment</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/" class="active">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Ubuntu Chroot Environment</span>
+      </nav>
+      <div class="docs-section-kicker">Deep Technical Guides</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>25 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/chroot.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-what-it-is-and-what-it-is-not">1. What it is, and what it is not</a></li><li><a href="#2-should-you-use-it">2. Should you use it?</a></li><li><a href="#3-what-you-need">3. What you need</a></li><li><a href="#4-installing-it-the-setup-page-step-by-step">4. Installing it: the setup page, step by step</a></li><li><a href="#5-switching-between-antitox-code-the-ubuntu-chroot-and-a-server">5. Switching between AntiTox Code, the Ubuntu chroot and a server</a></li><li><a href="#6-the-ubuntu-chroot-page">6. The Ubuntu chroot page</a></li><li><a href="#7-shared-folders-phone-storage-and-usb-devices">7. Shared folders, phone storage and USB devices</a></li><li><a href="#8-agents-inside-the-chroot">8. Agents inside the chroot</a></li><li><a href="#9-closing-antitox-code-does-the-chroot-keep-running">9. Closing AntiTox Code: does the chroot keep running?</a></li><li><a href="#10-backup-restore-and-the-clean-image">10. Backup, restore and the clean image</a></li><li><a href="#11-risks-and-safety">11. Risks and safety</a></li><li><a href="#12-how-it-works-inside">12. How it works inside</a></li><li><a href="#13-what-does-not-work-in-the-chroot-yet">13. What does not work in the chroot (yet)</a></li><li><a href="#14-troubleshooting">14. Troubleshooting</a></li></ul></details><h1 id="ubuntu-chroot-a-real-ubuntu-for-the-agents-rooted-phones">Ubuntu chroot: a real Ubuntu for the agents (rooted phones)</h1>
+<p>On a rooted phone, AntiTox Code can run its bridge, the agents (Antigravity, Claude Code, OpenCode, Codex) and the terminal inside a <strong>real Ubuntu</strong> instead of its built-in Linux environment. Ubuntu is unpacked into a folder on <code>/data</code> and entered with <code>chroot</code> through your root manager (Magisk, KernelSU or APatch). Programs run natively at full speed, with Ubuntu&#x27;s own <code>apt</code>, <code>glibc</code> and <code>sudo</code>.</p>
+<p>It is optional. AntiTox Code&#x27;s built-in environment needs no root and is the right choice for most people. This guide explains what the Ubuntu chroot is, when it is worth it, every setting with the recommended choice, and the risks.</p>
+<blockquote><p><strong>In one line:</strong> use the Ubuntu chroot when you need real Ubuntu packages or Linux programs that do not run in the built-in environment, you have root, and you understand that <strong>root inside the chroot is root of your phone</strong>.</p></blockquote>
+<hr>
+<h2 id="contents">Contents<a class="docs-anchor" href="#contents" aria-label="Link to Contents">#</a></h2>
+<ol><li><a href="#1-what-it-is-and-what-it-is-not">What it is, and what it is not</a></li><li><a href="#2-should-you-use-it">Should you use it?</a></li><li><a href="#3-what-you-need">What you need</a></li><li><a href="#4-installing-it-the-setup-page-step-by-step">Installing it: the setup page, step by step</a></li><li><a href="#5-switching-between-intelli-the-ubuntu-chroot-and-a-server">Switching between AntiTox Code, the Ubuntu chroot and a server</a></li><li><a href="#6-the-ubuntu-chroot-page">The Ubuntu chroot page</a></li><li><a href="#7-shared-folders-phone-storage-and-usb-devices">Shared folders, phone storage and USB devices</a></li><li><a href="#8-agents-inside-the-chroot">Agents inside the chroot</a></li><li><a href="#9-closing-intelli-does-the-chroot-keep-running">Closing AntiTox Code: does the chroot keep running?</a></li><li><a href="#10-backup-restore-and-the-clean-image">Backup, restore and the clean image</a></li><li><a href="#11-risks-and-safety">Risks and safety</a></li><li><a href="#12-how-it-works-inside">How it works inside</a></li><li><a href="#13-what-does-not-work-in-the-chroot-yet">What does not work in the chroot (yet)</a></li><li><a href="#14-troubleshooting">Troubleshooting</a></li></ol>
+<hr>
+<h2 id="1-what-it-is-and-what-it-is-not">1. What it is, and what it is not<a class="docs-anchor" href="#1-what-it-is-and-what-it-is-not" aria-label="Link to 1. What it is, and what it is not">#</a></h2>
+<p><strong>It is:</strong></p>
+<ul><li>An Ubuntu root filesystem (the folders <code>/bin</code>, <code>/etc</code>, <code>/usr</code>, <code>/home</code> … of an Ubuntu install) in a folder on the phone&#x27;s <code>/data</code> partition, for example <code>/data/local/intelli/ubuntu-24.04</code>.</li><li>Entered with <code>chroot</code>: programs started inside see that folder as <code>/</code>. They use Ubuntu&#x27;s libraries and tools, but Android&#x27;s Linux kernel. Nothing is emulated, so they run at full speed.</li><li>Where AntiTox Code&#x27;s IDE bridge, the agents and the terminal run while it is chosen in <strong>Settings → Where agents run</strong>.</li><li>Managed by AntiTox Code: installing, starting, stopping, mounting, packages, backups and deleting are all done from the app.</li></ul>
+<p><strong>It is not:</strong></p>
+<ul><li><strong>Not proot.</strong> proot fakes root and translates every file access in software (slow, and some programs break). The chroot uses real root and no translation.</li><li><strong>Not a virtual machine or a container sandbox.</strong> It shares the phone&#x27;s kernel, network and processes. A chroot only changes what <code>/</code> means. <strong>Root inside it can do anything to the phone.</strong> See <a href="#11-risks-and-safety">Risks</a>.</li><li><strong>Not a full Ubuntu boot.</strong> There is no <code>systemd</code>, no login manager and no services that start by themselves. You start what you need (a database, a web server) yourself, like in a terminal.</li></ul>
+<hr>
+<h2 id="2-should-you-use-it">2. Should you use it?<a class="docs-anchor" href="#2-should-you-use-it" aria-label="Link to 2. Should you use it?">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th></th><th>AntiTox Code (built in)</th><th>Ubuntu chroot</th><th>Your server</th></tr></thead><tbody><tr><td>Root needed</td><td>No</td><td><strong>Yes</strong> (Magisk, KernelSU, APatch)</td><td>No</td></tr><tr><td>Packages</td><td><code>pkg install</code> (Termux packages, built for Android)</td><td><code>apt install</code> (all of Ubuntu)</td><td>Whatever the server has</td></tr><tr><td>Linux programs downloaded from the web</td><td>Often do not run (Android&#x27;s libc)</td><td>Run (glibc), arm64 / x86_64 builds</td><td>Run</td></tr><tr><td>Speed</td><td>Native</td><td>Native</td><td>Your server&#x27;s</td></tr><tr><td>Battery and storage</td><td>Light</td><td>About 1–3 GB, same battery</td><td>Nothing on the phone</td></tr><tr><td>Works without internet to a server</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Isolation from the phone</td><td>The app&#x27;s own sandbox</td><td><strong>None for root</strong></td><td>Separate machine</td></tr><tr><td>Setup</td><td>One download</td><td>One page, a few minutes</td><td>A server and SSH</td></tr></tbody></table></div>
+<p><strong>Recommended:</strong> stay on <strong>AntiTox Code</strong> if it does what you need. Choose the <strong>Ubuntu chroot</strong> when you hit its limits:</p>
+<ul><li>you need a package only Ubuntu has, or a prebuilt Linux tool (a database, a compiler, a language runtime release) that does not run in the built-in environment;</li><li>an agent keeps failing on Android-specific differences;</li><li>you want <code>apt</code>, <code>sudo</code> and a standard Linux file layout for the agents.</li></ul>
+<p>Choose <strong>a server</strong> when the phone itself is too weak or you want the agents to work while the phone is off.</p>
+<p>Both phone environments can be installed at the same time. One of them is in use; switching takes one tap (<a href="#5-switching-between-intelli-the-ubuntu-chroot-and-a-server">section 5</a>).</p>
+<hr>
+<h2 id="3-what-you-need">3. What you need<a class="docs-anchor" href="#3-what-you-need" aria-label="Link to 3. What you need">#</a></h2>
+<ul><li><strong>A rooted phone</strong> with Magisk, KernelSU or APatch that grants AntiTox Code root. The first time, your root manager asks you to allow Intelli.</li><li><strong>Free space on <code>/data</code>:</strong> at least 1 GB to install. 2–3 GB is comfortable once packages and agents are in.</li><li><strong>An arm64 phone</strong> (or the x86_64 build of AntiTox Code on an x86_64 device). The CPU of the rootfs must match.</li><li><strong>For the recommended private mount namespace:</strong> the <code>unshare</code> and <code>nsenter</code> tools. Magisk, KernelSU and APatch ship them in their busybox, and recent Android has them in toybox, so this is almost always there. The setup page checks it for you.</li></ul>
+<hr>
+<h2 id="4-installing-it-the-setup-page-step-by-step">4. Installing it: the setup page, step by step<a class="docs-anchor" href="#4-installing-it-the-setup-page-step-by-step" aria-label="Link to 4. Installing it: the setup page, step by step">#</a></h2>
+<p>Open it from the <strong>first-launch installer</strong> (the <em>Ubuntu chroot (root)</em> card) or from <strong>Settings → Where agents run → This phone: Ubuntu chroot → Install or find an Ubuntu chroot</strong>. It is a full page with these sections.</p>
+<h3 id="41-this-phone">4.1 This phone<a class="docs-anchor" href="#41-this-phone" aria-label="Link to 4.1 This phone">#</a></h3>
+<p>Checks root, the root manager and its version, the CPU and kernel, SELinux, whether the mount tools are there, and the free space on <code>/data</code>. Nothing is installed by this check. <strong>Accept the root manager&#x27;s prompt</strong> when it appears.</p>
+<h3 id="42-found-on-this-phone">4.2 Found on this phone<a class="docs-anchor" href="#42-found-on-this-phone" aria-label="Link to 4.2 Found on this phone">#</a></h3>
+<p>AntiTox Code looks for Ubuntu folders that are already there (its registry, the folders in <code>/data/local/intelli</code>, and <code>/data/local/ubuntu</code> from the first chroot version).</p>
+<ul><li><strong>Use this:</strong> an install AntiTox Code made before (for example after reinstalling the app). It is used again as it is.</li><li><strong>Adopt…:</strong> a rootfs without AntiTox Code&#x27;s manifest (the first chroot version, or one made by another tool). AntiTox Code stops it, writes its manifest and settings, and <strong>moves its user to AntiTox Code&#x27;s own uid</strong> (files in that user&#x27;s home move with it). After that it is managed like any other install.</li></ul>
+<p>Each one shows its state: <strong>running</strong> (processes inside), <strong>mounted, nothing running</strong> (mounts left behind by an older launcher) or <strong>stopped</strong>.</p>
+<h3 id="43-source-where-ubuntu-comes-from">4.3 Source: where Ubuntu comes from<a class="docs-anchor" href="#43-source-where-ubuntu-comes-from" aria-label="Link to 4.3 Source: where Ubuntu comes from">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Choice</th><th>What it is</th><th>When to pick it</th></tr></thead><tbody><tr><td><strong>AntiTox Code Ubuntu (prebuilt)</strong></td><td>Ubuntu 24.04 with sudo, git, curl, Node.js, Python and the Android fixes already set up, from AntiTox Code&#x27;s GitHub release</td><td><strong>Recommended</strong> once it is published (the option says <em>not published yet</em> until then). Quickest start.</td></tr><tr><td><strong>Ubuntu 24.04 LTS (Noble)</strong></td><td>Official <em>Ubuntu Base</em> from <code>cdimage.ubuntu.com</code>, about 30 MB. AntiTox Code picks the newest point release (24.04.5 …) and checks it against Ubuntu&#x27;s <code>SHA256SUMS</code></td><td><strong>Recommended</strong> otherwise: long support, what most tools are tested on.</td></tr><tr><td>Ubuntu 26.04 LTS</td><td>The newest LTS</td><td>When you want newer packages.</td></tr><tr><td>Ubuntu 22.04 LTS (Jammy)</td><td>The older LTS</td><td>Only for tools that need it.</td></tr><tr><td>Another URL</td><td>Any rootfs <code>.tar.gz</code> / <code>.tar.xz</code> (Debian, Kali, Arch ARM …), with an optional sha256</td><td>Advanced. Non-Ubuntu systems may need manual fixes.</td></tr><tr><td>A file on this phone</td><td>An AntiTox Code backup, or any rootfs archive you downloaded</td><td>Restoring a backup (<a href="#10-backup-restore-and-the-clean-image">section 10</a>).</td></tr></tbody></table></div>
+<h3 id="44-location-where-the-folder-goes">4.4 Location: where the folder goes<a class="docs-anchor" href="#44-location-where-the-folder-goes" aria-label="Link to 4.4 Location: where the folder goes">#</a></h3>
+<p>The rootfs needs Linux permissions, owners and the right to run programs, so it <strong>must be on <code>/data</code></strong>. <code>/sdcard</code> cannot hold it (no Linux permissions, no <code>exec</code>).</p>
+<div class="table-wrap"><table><thead><tr><th>Choice</th><th>What happens</th><th>Recommendation</th></tr></thead><tbody><tr><td><strong><code>/data/local/intelli/&lt;name&gt;</code></strong></td><td>Stays when AntiTox Code is uninstalled or its data is cleared, and is found again after a reinstall (<em>Found on this phone → Use this</em>)</td><td><strong>Recommended.</strong> Your Ubuntu survives app reinstalls.</td></tr><tr><td>AntiTox Code&#x27;s app storage</td><td>Inside the app&#x27;s own data: removed together with the app (uninstall or <em>Clear data</em>). Only the private namespace is allowed here.</td><td>When you want no trace left after uninstalling.</td></tr><tr><td>Another folder on <code>/data</code></td><td>Any folder you type, checked against Android&#x27;s and the root manager&#x27;s own folders</td><td>Advanced.</td></tr></tbody></table></div>
+<p>The <em>Name</em> (for example <code>ubuntu-24.04</code>) is only the folder name and the label in the app.</p>
+<h3 id="45-user">4.5 User<a class="docs-anchor" href="#45-user" aria-label="Link to 4.5 User">#</a></h3>
+<p>The normal user the bridge, the agents and your terminal run as.</p>
+<ul><li><strong>User name:</strong> lowercase letters, digits, <code>_</code> and <code>-</code> (default <code>ubuntu</code>).</li><li><strong>It gets AntiTox Code&#x27;s own uid</strong> (for example 10789), not Ubuntu&#x27;s usual 1000. Why:<ul><li>on Android, uid 1000 is the <strong>system</strong> user, with extra rights. A chroot user should not be that.</li><li>with AntiTox Code&#x27;s uid, files in folders shared with the app (see <a href="#7-shared-folders-phone-storage-and-usb-devices">section 7</a>) belong to both sides, so both can read and write them.</li><li>if AntiTox Code is reinstalled and gets a new uid, the user follows it automatically at the next start.</li></ul></li><li><strong>Password:</strong> optional. Without one, the user can only become root through <em>sudo without a password</em>.</li><li><strong>sudo without a password:</strong> on by default, <strong>recommended for agents</strong>, so they can <code>apt install</code> what they need without asking. <strong>Risk:</strong> an agent that runs <code>sudo</code> gets root of your phone (<a href="#11-risks-and-safety">section 11</a>). Turn it off (and set a password) if you want every <code>sudo</code> to need you.</li></ul>
+<h3 id="46-options">4.6 Options<a class="docs-anchor" href="#46-options" aria-label="Link to 4.6 Options">#</a></h3>
+<p>All of these can be changed later on the chroot&#x27;s own page.</p>
+<ul><li><strong>Phone storage at <code>/sdcard</code></strong> (on): your phone&#x27;s files (Download, DCIM …) inside Ubuntu.<ul><li><strong>Read-only</strong> (off): programs in Ubuntu can read the phone&#x27;s files but never change or delete them. <strong>Turn it on if agents should not touch your files.</strong></li><li><strong>USB drives and SD cards (<code>/storage</code>)</strong> (on): every storage volume at <code>/storage/…</code>, including drives plugged in while the chroot runs. Off while <code>/sdcard</code> is read-only (otherwise the phone&#x27;s storage would be writable through <code>/storage</code>).</li></ul></li><li><strong>Automatic DNS</strong> (on): at every start, Ubuntu&#x27;s <code>/etc/resolv.conf</code> gets the phone&#x27;s current DNS servers (plus 1.1.1.1 and 8.8.8.8 as fallbacks). Turn it off to set your own servers.</li><li><strong>Mount namespace:</strong><ul><li><strong>Private (recommended):</strong> the chroot&#x27;s mounts (<code>/dev</code>, <code>/proc</code>, <code>/sdcard</code>, shared folders …) exist only for the chroot&#x27;s own processes. Outside, the folders inside the rootfs are just empty folders. So <strong>nothing outside can reach your files through the rootfs</strong>: not a root file manager, not a manual <code>rm -rf</code>, not Android deleting the app&#x27;s data. USB drives plugged in later still show up.</li><li><strong>Global (whole phone):</strong> the mounts are visible to the whole phone until the chroot is stopped (like Linux Deploy does). For advanced users who want to see the chroot&#x27;s mounts from other root tools. <strong>Risk:</strong> deleting the rootfs folder with another tool while it is mounted would go into <code>/sdcard</code>, USB drives and shared folders. Not allowed for installs in the app&#x27;s storage.</li></ul></li><li><strong>Shared folders:</strong> see <a href="#7-shared-folders-phone-storage-and-usb-devices">section 7</a>.</li></ul>
+<h3 id="47-packages">4.7 Packages<a class="docs-anchor" href="#47-packages" aria-label="Link to 4.7 Packages">#</a></h3>
+<p>Installed with <code>apt</code> right after the rootfs.</p>
+<ul><li><strong>Essentials (always):</strong> sudo, certificates, curl, wget, git, ripgrep, procps, tzdata, less, nano, unzip, xz-utils, gnupg, openssh-client. The bridge and the agents need these.</li><li><strong>Python</strong> and <strong>Node.js 22 LTS</strong> (on by default): most agents and MCP servers use them. Node.js comes from NodeSource because Ubuntu&#x27;s own is older.</li><li><strong>Build tools:</strong> build-essential, pkg-config, cmake, make.</li><li><strong>Command-line extras:</strong> htop, tmux, jq, zip, file, vim, ping, dig.</li><li><strong>Android tools:</strong> adb, fastboot, lsusb, to flash or debug another phone over USB OTG.</li><li><strong>More packages:</strong> any Ubuntu package names, separated by spaces.</li></ul>
+<h3 id="48-installing">4.8 Installing<a class="docs-anchor" href="#48-installing" aria-label="Link to 4.8 Installing">#</a></h3>
+<p>The page shows each step with its progress and a live log:</p>
+<ol><li><strong>Check root and space</strong></li><li><strong>Download</strong> (skipped for a file on the phone; a download that is already there is reused)</li><li><strong>Verify the checksum</strong> (sha256; a damaged download is deleted)</li><li><strong>Extract the rootfs</strong> (as root, owners and permissions kept)</li><li><strong>Set up Ubuntu and the user</strong> (Android&#x27;s network groups, the user, sudo, DNS)</li><li><strong>Install packages</strong></li><li><strong>Finish</strong> (registers the install, puts this app&#x27;s bridge into it, makes it the one in use)</li></ol>
+<p>The screen stays on while it works. <strong>Continue in background</strong> hides the page and the install goes on. If a step fails, <strong>Retry</strong> continues from that step (a failed download or extraction starts over and cleans up its own half-done folder).</p>
+<hr>
+<h2 id="5-switching-between-antitox-code-the-ubuntu-chroot-and-a-server">5. Switching between AntiTox Code, the Ubuntu chroot and a server<a class="docs-anchor" href="#5-switching-between-antitox-code-the-ubuntu-chroot-and-a-server" aria-label="Link to 5. Switching between AntiTox Code, the Ubuntu chroot and a server">#</a></h2>
+<p><strong>Settings → Where agents run → Agents run on:</strong></p>
+<ul><li><strong>This phone:</strong> <strong>AntiTox Code</strong> or <strong>Ubuntu chroot</strong></li><li><strong>Your server:</strong> <strong>Server</strong> or <strong>SSH tunnel</strong> (<a href="../remote-server/">docs/remote-server.md</a>)</li></ul>
+<p>Pick one and tap <strong>Save</strong>. AntiTox Code asks to reopen, and comes back on the chosen runtime. Under the choice you only see what belongs to it: AntiTox Code&#x27;s install and its paths, the chroot&#x27;s installs and its paths, or the server&#x27;s settings.</p>
+<p>Good to know:</p>
+<ul><li><strong>Each runtime has its own home</strong>: its own agent logins, chats, settings and projects. Switching does not move them. Share a folder (<a href="#7-shared-folders-phone-storage-and-usb-devices">section 7</a>) if you want the same projects in both.</li><li><strong>Ports:</strong> the chroot&#x27;s bridge and hub listen on AntiTox Code&#x27;s own ports <strong>+ 100</strong> (for example 1336 / 1337 when AntiTox Code uses 1236 / 1237). A chroot bridge that is still running can then never block AntiTox Code&#x27;s own bridge after a switch. The addresses change with the choice by themselves; addresses you typed by hand are kept.</li><li><strong>Leaving the chroot</strong> (to AntiTox Code or a server) stops the chroot&#x27;s bridge, so it does not keep running in the background. Its mounts stay until you stop it on its page.</li><li><strong>Installing AntiTox Code&#x27;s environment while the chroot is in use</strong> switches to it when the install finishes: the chroot&#x27;s bridge stops, terminals close and the bridge starts in Intelli.</li><li><strong>Agent paths:</strong> each runtime has its own paths for the bridge, agy, Claude Code, OpenCode and Codex (<em>Agent paths in AntiTox Code</em>, <em>Agent paths in the Ubuntu chroot</em>, the server&#x27;s). <strong>Leave them empty</strong>: the defaults are shown in grey and work. Only change them if you put an agent somewhere else on purpose.</li></ul>
+<hr>
+<h2 id="6-the-ubuntu-chroot-page">6. The Ubuntu chroot page<a class="docs-anchor" href="#6-the-ubuntu-chroot-page" aria-label="Link to 6. The Ubuntu chroot page">#</a></h2>
+<p><strong>Settings → Where agents run → Ubuntu chroot → Manage ›</strong> (one page per install).</p>
+<h3 id="overview-top">Overview (top)<a class="docs-anchor" href="#overview-top" aria-label="Link to Overview (top)">#</a></h3>
+<ul><li><strong>State:</strong><ul><li><strong>Running · N processes</strong> (and for how long)</li><li><strong>Mounted, nothing running</strong> (mounts are still there, for example left by an older launcher)</li><li><strong>Stopped</strong></li></ul></li><li><strong>Uses X GB · Y GB free on /data:</strong> measured when the page opens.</li><li><strong>Bridge running (pid …)</strong> for the install in use.</li><li><strong>Buttons:</strong><ul><li><strong>Stop:</strong> stops every process in it (the bridge and agents too) and unmounts everything. Quick.</li><li><strong>Start:</strong> for the install in use, starts the chroot and the bridge, and follows it until the bridge is up. Otherwise only mounts it.</li><li>For the install in use: <strong>Restart bridge</strong>, <strong>Terminal</strong> (a shell as your user), <strong>Root shell</strong> (<code>sudo -i</code>).</li><li><strong>Refresh.</strong></li><li><strong>Delete this Ubuntu…</strong> and <strong>Forget (keep files)</strong> (removes it from AntiTox Code&#x27;s list only).</li></ul></li></ul>
+<p><strong>Delete</strong> first lists everything still mounted inside the folder, in <strong>every</strong> mount namespace of the phone (for example <code>/system (Android&#x27;s namespace)</code> left by an older launcher). These are unmounted first, and what they show is never deleted: the delete refuses while anything stays mounted, and never crosses into another filesystem. You type the name to confirm.</p>
+<h3 id="mounts">Mounts<a class="docs-anchor" href="#mounts" aria-label="Link to Mounts">#</a></h3>
+<p>What is mounted inside it right now, with <strong>Unmount</strong> for each (programs using it may stop working until a restart).</p>
+<h3 id="settings">Settings<a class="docs-anchor" href="#settings" aria-label="Link to Settings">#</a></h3>
+<p><code>/sdcard</code> (and read-only), <code>/storage</code>, DNS, the <code>/dev/shm</code> size (shared memory used by browsers and Python; 256 MB by default), the mount namespace and the shared folders. They are saved into the rootfs (<code>.intelli/chroot.conf</code>), so they travel with it and with its backups. <strong>Mount changes apply at the next start:</strong> Stop, then Start.</p>
+<h3 id="storage">Storage<a class="docs-anchor" href="#storage" aria-label="Link to Storage">#</a></h3>
+<p>The total, and how much each part takes (home folders, programs in <code>/usr</code>, apt lists and cache, the rest). <strong>Clean apt cache</strong> frees the downloaded packages and lists.</p>
+<h3 id="backup-restore">Backup &amp; restore<a class="docs-anchor" href="#backup-restore" aria-label="Link to Backup &amp; restore">#</a></h3>
+<p>See <a href="#10-backup-restore-and-the-clean-image">section 10</a>.</p>
+<h3 id="packages">Packages<a class="docs-anchor" href="#packages" aria-label="Link to Packages">#</a></h3>
+<p>Install the same bundles as at setup, any packages by name, or <strong>Update &amp; upgrade all</strong>. The output shows in a log window.</p>
+<h3 id="user">User<a class="docs-anchor" href="#user" aria-label="Link to User">#</a></h3>
+<p>Set the password, and choose whether <code>sudo</code> asks for it.</p>
+<h3 id="when-antitox-code-exits">When AntiTox Code exits<a class="docs-anchor" href="#when-antitox-code-exits" aria-label="Link to When AntiTox Code exits">#</a></h3>
+<p>See <a href="#9-closing-intelli-does-the-chroot-keep-running">section 9</a>.</p>
+<h3 id="processes">Processes<a class="docs-anchor" href="#processes" aria-label="Link to Processes">#</a></h3>
+<p>Every process running in it, with <strong>Kill</strong>.</p>
+<h3 id="repair">Repair<a class="docs-anchor" href="#repair" aria-label="Link to Repair">#</a></h3>
+<p>Sets up Android&#x27;s network groups, the user (and moves it to AntiTox Code&#x27;s uid), DNS and this app&#x27;s bridge again. Use it after restoring an old backup, after updating AntiTox Code, or when something inside stopped working.</p>
+<h3 id="about-this-phone">About this phone<a class="docs-anchor" href="#about-this-phone" aria-label="Link to About this phone">#</a></h3>
+<p>The root manager, the mount tools, SELinux, the kernel, where the install came from, and the path of the control script (<a href="#12-how-it-works-inside">section 12</a>).</p>
+<hr>
+<h2 id="7-shared-folders-phone-storage-and-usb-devices">7. Shared folders, phone storage and USB devices<a class="docs-anchor" href="#7-shared-folders-phone-storage-and-usb-devices" aria-label="Link to 7. Shared folders, phone storage and USB devices">#</a></h2>
+<h3 id="shared-folders">Shared folders<a class="docs-anchor" href="#shared-folders" aria-label="Link to Shared folders">#</a></h3>
+<p>On the setup page (Options) and on the chroot&#x27;s page (Settings), <strong>Add a folder</strong>:</p>
+<ol><li><strong>The folder on the phone:</strong><ul><li><strong>AntiTox Code home:</strong> the home of AntiTox Code&#x27;s built-in environment, shown at <code>~/intelli_home</code>, so both runtimes see the same projects.</li><li><strong>Download, Documents, DCIM, Pictures.</strong></li><li><strong>Browse…</strong> picks any folder on the phone&#x27;s storage or an SD card.</li><li><strong>Android:</strong> <code>/system</code>, <code>/vendor</code>, <code>/apex</code>, <code>/product</code> (read-only by default) and <code>/data/local/tmp</code>.</li><li>Or type any path. Root can share any folder, including Android&#x27;s own and other apps&#x27; folders.</li></ul></li><li><strong>Where it shows up inside Ubuntu:</strong> Android&#x27;s own folders at the same place (<code>/system</code> at <code>/system</code>), everything else at <code>~/&lt;folder name&gt;</code>. You can change it (for example <code>/mnt/photos</code>).</li><li><strong>Read-only</strong>, if Ubuntu should never change or delete anything in it.</li></ol>
+<p>A shared folder comes <strong>with the mounts inside it</strong> (each APEX under <code>/apex</code>, a drive mounted in a folder), and receives the ones Android adds later. Read-only covers the folder&#x27;s own mount; mounts inside it keep their own setting. Running Android&#x27;s own programs inside Ubuntu (for example <code>/system/bin/…</code>) may need more than these folders; sharing them is for reading and using their files.</p>
+<p>Rules (checked by the app and again by the control script):</p>
+<ul><li>Nothing can be shared onto folders Ubuntu needs (<code>/</code>, <code>/etc</code>, <code>/usr</code>, <code>/bin</code>, <code>/lib</code>, <code>/dev</code>, <code>/proc</code>, <code>/sys</code>, <code>/run</code>, <code>/boot</code>, <code>/sdcard</code>, <code>/storage</code>, or the home folder itself). Folders inside <code>/mnt</code>, <code>/media</code>, <code>/opt</code>, <code>/srv</code>, <code>/var</code>, <code>/tmp</code> or your home are fine.</li><li>A folder that contains the rootfs itself is skipped, and so is a path that leads outside the rootfs through a symlink.</li><li>One bad folder is skipped with a message; the chroot still starts.</li></ul>
+<p><strong>Inside Ubuntu a shared folder is the real folder.</strong> Deleting something in it (by you or an agent) deletes it on the phone. Choose read-only for folders that should only be read.</p>
+<h3 id="phone-storage-and-usb-drives">Phone storage and USB drives<a class="docs-anchor" href="#phone-storage-and-usb-drives" aria-label="Link to Phone storage and USB drives">#</a></h3>
+<p><code>/sdcard</code> is your phone&#x27;s storage. <code>/storage</code> holds every volume: the phone&#x27;s storage, SD cards and USB drives (at <code>/storage/XXXX-XXXX</code>), <strong>including drives plugged in while the chroot runs</strong>. In the private namespace with <em>USB drives and SD cards</em> on, <code>/sdcard</code> is a link into <code>/storage</code>, so it keeps working when Android remounts its storage (for example after the media service restarts).</p>
+<h3 id="usb-devices-fastboot-adb-serial-adapters-otg">USB devices: fastboot, adb, serial adapters (OTG)<a class="docs-anchor" href="#usb-devices-fastboot-adb-serial-adapters-otg" aria-label="Link to USB devices: fastboot, adb, serial adapters (OTG)">#</a></h3>
+<p>USB devices are at <code>/dev/bus/usb</code>. The chroot&#x27;s user is in Android&#x27;s <code>usb</code> group, so <strong>fastboot and adb work without sudo</strong>. Install the <em>Android tools</em> package bundle, plug the other phone in over OTG and run <code>fastboot devices</code> or <code>adb devices</code>. Serial adapters (<code>/dev/ttyUSB*</code>, <code>/dev/ttyACM*</code>) may need <code>sudo</code>. On an install made before this was added, run <strong>Repair</strong> once.</p>
+<hr>
+<h2 id="8-agents-inside-the-chroot">8. Agents inside the chroot<a class="docs-anchor" href="#8-agents-inside-the-chroot" aria-label="Link to 8. Agents inside the chroot">#</a></h2>
+<p>Install the agents from the app as usual (<strong>Settings → each agent → Install</strong>). In the chroot the bridge uses each agent&#x27;s official Linux installer:</p>
+<div class="table-wrap"><table><thead><tr><th>Agent</th><th>Installed with</th><th>Default path</th></tr></thead><tbody><tr><td>Antigravity (<code>agy</code>)</td><td>Google&#x27;s install script</td><td><code>~/.local/bin/agy</code></td></tr><tr><td>Claude Code</td><td>Anthropic&#x27;s install script</td><td><code>~/.local/bin/claude</code></td></tr><tr><td>OpenCode</td><td>OpenCode&#x27;s official Linux build</td><td><code>~/.opencode/bin/opencode</code></td></tr><tr><td>Codex</td><td>OpenAI&#x27;s installer (<code>chatgpt.com/codex/install.sh</code>): the whole package with its own ripgrep, its bwrap sandbox and its exec server</td><td><code>~/.local/bin/codex</code></td></tr></tbody></table></div>
+<p>The paths can be changed in <strong>Where agents run → Agent paths in the Ubuntu chroot</strong>. Leave them empty unless you moved an agent on purpose.</p>
+<p>Agent logins (<code>~/.claude</code>, <code>~/.codex</code>, …) live in the chroot user&#x27;s home, separate from AntiTox Code&#x27;s built-in environment. MCP servers get a normal Linux environment.</p>
+<p><strong>What agents are told</strong> (the built-in part of <strong>Settings → Agents → Global context</strong>, which follows <strong>Where agents run</strong>): that they run in a rooted Ubuntu chroot on an Android phone (apt, <code>/tmp</code> and <code>/usr</code> work, no systemd), which user they are, that <code>sudo</code> is root of the <strong>whole phone</strong>, and to <strong>never use <code>sudo</code> or <code>su</code> on their own</strong>: only when you ask, and to ask you before <code>sudo apt install</code>. AntiTox Code&#x27;s built-in environment, a server and a PC (Connect to PC) each get their own text, with the same rule about root.</p>
+<blockquote><p>Codex runs its commands in a <code>bwrap</code> sandbox. Some Android kernels lack what bwrap needs (user namespaces). If Codex installs and starts but its commands fail, turn its sandbox off in Codex&#x27;s settings.</p></blockquote>
+<hr>
+<h2 id="9-closing-antitox-code-does-the-chroot-keep-running">9. Closing AntiTox Code: does the chroot keep running?<a class="docs-anchor" href="#9-closing-antitox-code-does-the-chroot-keep-running" aria-label="Link to 9. Closing AntiTox Code: does the chroot keep running?">#</a></h2>
+<p>The chroot&#x27;s bridge and agents run as their own processes, outside the AntiTox Code app. <strong>Android does not kill them</strong> when you leave AntiTox Code, swipe it away from recents, or when Android closes the app in the background. So an agent can finish its work while AntiTox Code is closed, and AntiTox Code reconnects when you open it again. A bridge started with the same settings is reused, so the agents are not interrupted.</p>
+<p>They stop only when:</p>
+<ul><li>you stop them (<strong>Stop</strong> on the chroot&#x27;s page, or Exit with a &quot;stop&quot; choice, below);</li><li>the phone restarts (nothing starts at boot; the next time AntiTox Code opens, it starts the chroot again);</li><li>the phone runs completely out of memory (rare, and then anything can be closed).</li></ul>
+<p>Terminal tabs are the exception: if AntiTox Code closes, open terminal shells close with it. The agent chats keep running.</p>
+<p><strong>When AntiTox Code exits</strong> (chroot page) decides what Exit from the side menu or the notification does:</p>
+<ul><li><strong>Keep running</strong> (default): the bridge and the agents keep working while AntiTox Code is closed.</li><li><strong>Stop the bridge and agents:</strong> the chroot&#x27;s mounts stay, so the next start is quick.</li><li><strong>Stop everything:</strong> every process of the chroot is stopped and its folders are unmounted.</li></ul>
+<p>The side menu&#x27;s <strong>Exit</strong> dialog also has <strong>Also stop the Ubuntu chroot</strong>, preset from this setting, to choose for that one exit.</p>
+<hr>
+<h2 id="10-backup-restore-and-the-clean-image">10. Backup, restore and the clean image<a class="docs-anchor" href="#10-backup-restore-and-the-clean-image" aria-label="Link to 10. Backup, restore and the clean image">#</a></h2>
+<p>On the chroot&#x27;s page, <strong>Backup &amp; restore</strong>.</p>
+<h3 id="back-up">Back up<a class="docs-anchor" href="#back-up" aria-label="Link to Back up">#</a></h3>
+<ol><li>Choose <strong>.tar.gz (fast)</strong> (default) or <strong>.tar.xz (smaller, slow)</strong>.</li><li>Tap <strong>Back up…</strong> and pick where to save it, for example <code>Download/ubuntu-24.04-2026-11-21.tar.gz</code>.</li></ol>
+<p>The backup is one file with everything of this Ubuntu: system, packages, your home, agent logins, chats and the chroot&#x27;s settings, with owners and permissions kept. <strong>It never contains</strong> <code>/proc</code>, <code>/sys</code>, <code>/dev</code>, <code>/sdcard</code>, <code>/storage</code>, <code>/tmp</code>, the contents of shared folders, AntiTox Code&#x27;s run files or downloaded <code>.deb</code> packages.</p>
+<p>It works while the chroot runs, so agents are not interrupted. The log shows the progress, the file size and its sha256. If the chroot&#x27;s mounts are in Android&#x27;s namespace (the global namespace, or leftovers of an older launcher), it asks you to Stop it first. A failed backup&#x27;s file is removed.</p>
+<blockquote><p><strong>A backup contains your agent logins and tokens.</strong> Keep it private; do not share it.</p></blockquote>
+<h3 id="restore">Restore<a class="docs-anchor" href="#restore" aria-label="Link to Restore">#</a></h3>
+<p><strong>Restore a backup…</strong> opens the setup page in restore mode: pick the file, a name and a folder.</p>
+<ul><li>It is installed as <strong>a new copy</strong>. Nothing is overwritten, and your current install stays until you delete it.</li><li>An AntiTox Code backup <strong>keeps its user, home, settings and packages</strong>. Its user moves to this app&#x27;s uid, so it also works on another phone or after reinstalling Intelli.</li><li>The restored copy appears in your list. Choose it in <strong>Where agents run</strong> to use it.</li></ul>
+<h3 id="export-a-clean-image-to-share">Export a clean image (to share)<a class="docs-anchor" href="#export-a-clean-image-to-share" aria-label="Link to Export a clean image (to share)">#</a></h3>
+<p>For publishing a ready-made Ubuntu, for example AntiTox Code&#x27;s own prebuilt image.</p>
+<p><strong>Export a clean image…</strong> asks for a folder and writes two files there:</p>
+<ul><li><code>ubuntu-24.04-intelli-arm64.tar.xz</code> (<code>-amd64</code> on x86_64), compressed with xz</li><li>the same name with <code>.sha256</code> added</li></ul>
+<p>The clean image <strong>leaves out</strong> the home folders, root&#x27;s logins and history (<code>.claude</code>, <code>.codex</code>, <code>.gemini</code>, <code>.ssh</code>, caches …), AntiTox Code&#x27;s own files, logs, the apt lists and cache, AntiTox Code&#x27;s sudo rule and SSH host keys. Installing it creates the user again (with Ubuntu&#x27;s usual home files) and runs <code>apt update</code> before installing packages.</p>
+<p><strong>To publish it as AntiTox Code&#x27;s prebuilt Ubuntu:</strong> upload both files to the GitHub release <strong><code>chroot-ubuntu-v1</code></strong> of <code>Spidertox-Labs/Antitox-Code</code>. The setup page&#x27;s <strong>AntiTox Code Ubuntu (prebuilt)</strong> source then turns on by itself and checks the download against the <code>.sha256</code>. Make the image from a fresh install with the packages you want in it, not from your daily one.</p>
+<p>AntiTox Code&#x27;s built-in environment keeps its own backups in <strong>Settings → Backups</strong>.</p>
+<hr>
+<h2 id="11-risks-and-safety">11. Risks and safety<a class="docs-anchor" href="#11-risks-and-safety" aria-label="Link to 11. Risks and safety">#</a></h2>
+<p><strong>Root inside the chroot is root of the phone.</strong> A chroot is not a security sandbox. A process running as root inside Ubuntu (through <code>sudo</code>, or the <strong>Root shell</strong>) can leave the chroot and change anything on the phone: system files, other apps&#x27; data, the root manager.</p>
+<ul><li><strong>With &quot;sudo without a password&quot; (the default), an agent that runs <code>sudo</code> has that power.</strong> Agents are told never to use <code>sudo</code> or <code>su</code> on their own and to ask you first (see <a href="#8-agents-inside-the-chroot">section 8</a>), but that is an instruction, not a lock. To make it a lock, turn it off on the chroot&#x27;s page (<strong>User → sudo: ask password</strong>, after setting a password). Then every <code>sudo</code> needs you.</li><li><strong>The normal user</strong> has AntiTox Code&#x27;s own uid and no more rights than the app itself.</li></ul>
+<p><strong>Your files:</strong></p>
+<ul><li>With <code>/sdcard</code> and <code>/storage</code> on, programs in Ubuntu (and agents) can change and delete your phone&#x27;s files. Turn on <strong>Read-only</strong> if they should only read them.</li><li>Shared folders are the real folders. A deletion inside Ubuntu deletes them on the phone. Use read-only where it fits.</li></ul>
+<p><strong>Deleting the Ubuntu folder:</strong></p>
+<ul><li><strong>Always use Delete on the chroot&#x27;s page.</strong> It stops everything, checks every namespace for mounts, refuses while anything is mounted, and never crosses into another filesystem.</li><li>With the <strong>private</strong> namespace (recommended), deleting the folder some other way is also safe: outside the chroot the mount points are empty folders, and <code>/sdcard</code> is a link that points into the rootfs itself.</li><li>With the <strong>global</strong> namespace, the mounts are visible to the whole phone. A root file manager or <code>rm -rf</code> on the rootfs folder <strong>while the chroot is mounted would delete the contents of <code>/sdcard</code>, USB drives and shared folders.</strong> Stop it first, or use AntiTox Code&#x27;s Delete.</li><li>A rootfs in <strong>AntiTox Code&#x27;s app storage</strong> is deleted by Android with the app (uninstall, <em>Clear data</em>). That is why only the private namespace is allowed there, and why AntiTox Code stops the chroot before it clears its own data.</li></ul>
+<p><strong>Other things to know:</strong></p>
+<ul><li><strong>SELinux:</strong> processes in the chroot run in your root manager&#x27;s SELinux context, which is not restricted. SELinux does not protect the phone from them.</li><li><strong>USB:</strong> with an OTG cable, programs in the chroot can talk to connected USB devices directly (that is what fastboot needs). A wrong <code>fastboot flash</code> can break the device it targets.</li><li><strong>Root manager notifications:</strong> Magisk shows a &quot;granted superuser&quot; toast each time AntiTox Code uses root (every terminal, every status refresh). You can turn it off for AntiTox Code in Magisk&#x27;s superuser list.</li><li><strong>Updates:</strong> Ubuntu&#x27;s packages are updated with <strong>Update &amp; upgrade all</strong> (or <code>sudo apt upgrade</code>), not by Intelli. The bridge inside is replaced with this app&#x27;s version at every start.</li></ul>
+<hr>
+<h2 id="12-how-it-works-inside">12. How it works inside<a class="docs-anchor" href="#12-how-it-works-inside" aria-label="Link to 12. How it works inside">#</a></h2>
+<p>For the curious and for troubleshooting.</p>
+<h3 id="the-control-script">The control script<a class="docs-anchor" href="#the-control-script" aria-label="Link to The control script">#</a></h3>
+<p>All root work goes through one shell script, <code>chrootctl.sh</code>. The app keeps it in its own files (<code>/data/user/0/&lt;package&gt;/files/chroot/chrootctl.sh</code>, shown under <strong>About this phone</strong>) and runs it with <code>su -c &#x27;sh …/chrootctl.sh &lt;command&gt; --root &lt;rootfs&gt; …&#x27;</code>. Every argument is a checked path or name, or base64 (folders, commands), so nothing in them can inject shell code. Each command runs and exits. Only two things it starts keep running: the <strong>holder</strong> and the <strong>bridge</strong>.</p>
+<p>Useful from any root shell:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>sh</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>CTL=/data/user/0/&lt;package&gt;/files/chroot/chrootctl.sh
+su -c &quot;sh $CTL status --root /data/local/intelli/ubuntu-24.04&quot;      # state, mounts, processes
+su -c &quot;sh $CTL mounts-all --root /data/local/intelli/ubuntu-24.04&quot;  # mounts in every namespace
+su -c &quot;sh $CTL stop --root /data/local/intelli/ubuntu-24.04&quot;        # stop everything, unmount
+su -c &quot;sh $CTL scan&quot;                                                # rootfs folders on the phone</code></pre></div>
+<p>Other commands: <code>start</code>, <code>exec</code>, <code>bridge-start</code>, <code>bridge-stop</code>, <code>bridge-log</code>, <code>du</code>, <code>umount</code>, <code>kill</code>, <code>backup</code>, <code>delete</code>, <code>probe</code>.</p>
+<h3 id="the-private-mount-namespace">The private mount namespace<a class="docs-anchor" href="#the-private-mount-namespace" aria-label="Link to The private mount namespace">#</a></h3>
+<p>On <strong>Start</strong>, a tiny <strong>holder</strong> process (<code>sleep</code>) is started in a mount namespace of its own, cloned from Android&#x27;s main one. All the chroot&#x27;s mounts are made in it:</p>
+<ul><li>the rootfs bound onto itself (to allow <code>sudo</code>&#x27;s setuid on <code>/data</code>);</li><li><code>/dev</code>, <code>/dev/pts</code>, a <code>/dev/shm</code> of its own, <code>/proc</code>, <code>/sys</code>;</li><li><code>/storage</code> and <code>/sdcard</code>, and your shared folders.</li></ul>
+<p>The bridge and every terminal join that namespace (<code>nsenter</code>), then <code>chroot</code> into the rootfs and become your user (<code>su -l</code>). <strong>Stop</strong> kills every process in the namespace and the holder, and the mounts disappear with it.</p>
+<p>The namespace is a <strong>slave</strong> of Android&#x27;s: what Android mounts later (a USB drive, an SD card, its storage remounted) flows in, and what the chroot mounts never flows out. In <strong>global</strong> mode there is no holder; the mounts are made in Android&#x27;s main namespace instead.</p>
+<h3 id="long-running-processes">Long-running processes<a class="docs-anchor" href="#long-running-processes" aria-label="Link to Long-running processes">#</a></h3>
+<ul><li><strong>The holder and the bridge</strong> are started detached (<code>setsid</code>) and moved out of the app&#x27;s process group, so Android does not stop them with the app. The bridge writes its output to <code>&lt;rootfs&gt;/.intelli/run/bridge.log</code>, and AntiTox Code&#x27;s <em>Server Runner</em> terminal shows that log.</li><li><strong>Terminal tabs</strong> get the tab as their controlling terminal (job control, Ctrl+C and Ctrl+Z work, and so does <code>sudo su</code>).</li><li>The bridge is this app&#x27;s own <strong>Linux</strong> build (the one used by AntiTox Code&#x27;s built-in environment needs Android&#x27;s linker). It is copied in at every start when the app has a newer one.</li></ul>
+<h3 id="files">Files<a class="docs-anchor" href="#files" aria-label="Link to Files">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Where</th><th>What</th></tr></thead><tbody><tr><td><code>&lt;rootfs&gt;/.intelli/manifest</code></td><td>Name, Ubuntu version, CPU, user, uid, source, creation date</td></tr><tr><td><code>&lt;rootfs&gt;/.intelli/chroot.conf</code></td><td>The chroot&#x27;s settings (mounts, DNS, namespace, shared folders)</td></tr><tr><td><code>&lt;rootfs&gt;/.intelli/run/</code></td><td>holder and bridge pids, the bridge&#x27;s log</td></tr><tr><td><code>/data/local/intelli/registry</code></td><td>The rootfs folders AntiTox Code installed (to find them after a reinstall)</td></tr></tbody></table></div>
+<h3 id="android-specifics-it-handles">Android specifics it handles<a class="docs-anchor" href="#android-specifics-it-handles" aria-label="Link to Android specifics it handles">#</a></h3>
+<ul><li><strong>Network:</strong> Android only lets members of group 3003 open sockets (&quot;paranoid networking&quot;). The user and root are in <code>aid_inet</code> (3003) and <code>aid_net_raw</code> (3004), and apt&#x27;s sandbox user is turned off.</li><li><strong>DNS:</strong> Android has no <code>/etc/resolv.conf</code>; the phone&#x27;s DNS servers are written into Ubuntu&#x27;s at every start.</li><li><strong><code>/data</code> is <code>nosuid</code>:</strong> the rootfs is bound onto itself without it, so <code>sudo</code> works.</li><li><strong>No <code>/dev/shm</code> on Android:</strong> the chroot gets its own.</li></ul>
+<hr>
+<h2 id="13-what-does-not-work-in-the-chroot-yet">13. What does not work in the chroot (yet)<a class="docs-anchor" href="#13-what-does-not-work-in-the-chroot-yet" aria-label="Link to 13. What does not work in the chroot (yet)">#</a></h2>
+<p>These pages use the tools of AntiTox Code&#x27;s built-in environment, so they show a notice while the Ubuntu chroot is in use:</p>
+<ul><li><strong>REA</strong> (reverse engineering) and <strong>Android development</strong></li><li><strong>Termux:API</strong> and the <strong>X11 desktop</strong></li><li><strong>Settings → Backups</strong> (the chroot has its own, <a href="#10-backup-restore-and-the-clean-image">section 10</a>)</li><li><strong>Settings → GitHub</strong> (the GitHub CLI page). Cloning repositories works: it goes through the bridge.</li></ul>
+<p>Also:</p>
+<ul><li><code>termux-*</code> commands do not exist inside Ubuntu.</li><li>Mini-apps and the EGM design reviews keep their folders in AntiTox Code&#x27;s built-in home. Share <strong>AntiTox Code home</strong> into the chroot (<a href="#7-shared-folders-phone-storage-and-usb-devices">section 7</a>) if agents should work on them.</li></ul>
+<hr>
+<h2 id="14-troubleshooting">14. Troubleshooting<a class="docs-anchor" href="#14-troubleshooting" aria-label="Link to 14. Troubleshooting">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><td><strong>No root access</strong></td><td>Allow AntiTox Code in your root manager (Magisk → Superuser, KernelSU / APatch → app list), then <strong>Check again</strong>.</td></tr><tr><td><strong>The private mount namespace needs unshare and nsenter</strong></td><td>Your root manager has no busybox with them. Choose <strong>Global</strong> under Options (and mind its risk).</td></tr><tr><td><strong>Could not make the mount namespace a slave</strong></td><td>Same as above: use <strong>Global</strong>.</td></tr><tr><td>An install shows <strong>Mounted, nothing running</strong></td><td>Mounts left by an older launcher. <strong>Stop</strong> unmounts them.</td></tr><tr><td><strong>Backing up asks to Stop first</strong></td><td>Its mounts are in Android&#x27;s namespace (global mode or leftovers). Stop it, back up, Start.</td></tr><tr><td><strong>Delete refuses</strong>: &quot;still mounted&quot;</td><td>The dialog lists what and where. Stop, then Delete again. If it stays, restart the phone (that removes every mount), then Delete.</td></tr><tr><td>The bridge does not come up</td><td>Read its log: the <em>Server Runner</em> terminal, or <code>&lt;rootfs&gt;/.intelli/run/bridge.log</code>. Then <strong>Repair</strong>, and <strong>Restart bridge</strong>.</td></tr><tr><td><code>apt</code> or downloads fail (&quot;temporary failure resolving&quot;)</td><td>Switch DNS to custom servers your network allows. Check that the phone itself is online.</td></tr><tr><td>A USB drive is not in <code>/storage</code></td><td>Turn on <strong>USB drives and SD cards</strong> (not possible with read-only <code>/sdcard</code>), save, Stop, Start.</td></tr><tr><td><code>fastboot</code> / <code>adb</code> cannot open the device</td><td>Run <strong>Repair</strong> once (it adds the user to Android&#x27;s usb group), unplug and plug in again.</td></tr><tr><td>Codex commands fail, but Codex runs</td><td>Its bwrap sandbox may need kernel features the phone lacks: turn the sandbox off in Codex&#x27;s settings.</td></tr><tr><td>Magisk shows a toast all the time</td><td>Turn notifications off for AntiTox Code in Magisk&#x27;s superuser list.</td></tr><tr><td>After reinstalling AntiTox Code the Ubuntu is gone from the list</td><td>Setup page → <strong>Found on this phone → Use this</strong> (the folder in <code>/data/local/intelli</code> is still there).</td></tr><tr><td>Something inside stopped working after an update</td><td><strong>Repair</strong> on the chroot&#x27;s page.</td></tr></tbody></table></div>
+<p>Still stuck? Open an issue with the log from the setup page or the task window, and the <strong>About this phone</strong> details.</p>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../edith/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Edith Voice Assistant (Full Guide)</span></a><a class="docs-pager-card next" href="../remote-server/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Running AntiTox Code on a Server (VPS)</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-what-it-is-and-what-it-is-not">1. What it is, and what it is not</a></li><li><a href="#2-should-you-use-it">2. Should you use it?</a></li><li><a href="#3-what-you-need">3. What you need</a></li><li><a href="#4-installing-it-the-setup-page-step-by-step">4. Installing it: the setup page, step by step</a></li><li><a href="#5-switching-between-antitox-code-the-ubuntu-chroot-and-a-server">5. Switching between AntiTox Code, the Ubuntu chroot and a server</a></li><li><a href="#6-the-ubuntu-chroot-page">6. The Ubuntu chroot page</a></li><li><a href="#7-shared-folders-phone-storage-and-usb-devices">7. Shared folders, phone storage and USB devices</a></li><li><a href="#8-agents-inside-the-chroot">8. Agents inside the chroot</a></li><li><a href="#9-closing-antitox-code-does-the-chroot-keep-running">9. Closing AntiTox Code: does the chroot keep running?</a></li><li><a href="#10-backup-restore-and-the-clean-image">10. Backup, restore and the clean image</a></li><li><a href="#11-risks-and-safety">11. Risks and safety</a></li><li><a href="#12-how-it-works-inside">12. How it works inside</a></li><li><a href="#13-what-does-not-work-in-the-chroot-yet">13. What does not work in the chroot (yet)</a></li><li><a href="#14-troubleshooting">14. Troubleshooting</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

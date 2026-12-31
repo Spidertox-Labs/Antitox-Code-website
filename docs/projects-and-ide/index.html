@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Projects &amp; Code Editor (IDE) — AntiTox Code Docs</title>
+  <meta name="description" content="Edit code in multi-tab syntax-highlighted buffers, browse project files, inspect Git diffs, run builds, and read Go bridge daemon logs on Android.">
+  <meta name="keywords" content="Android code editor, mobile IDE, Git diff Android, multi-tab editor">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/projects-and-ide/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/projects-and-ide/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Projects &amp; Code Editor (IDE) — AntiTox Code Docs">
+  <meta property="og:description" content="Edit code in multi-tab syntax-highlighted buffers, browse project files, inspect Git diffs, run builds, and read Go bridge daemon logs on Android.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects &amp; Code Editor (IDE) — AntiTox Code Docs">
+  <meta name="twitter:description" content="Edit code in multi-tab syntax-highlighted buffers, browse project files, inspect Git diffs, run builds, and read Go bridge daemon logs on Android.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Projects & Code Editor (IDE)",
+      "name": "Projects & Code Editor (IDE) — AntiTox Code Docs",
+      "description": "Edit code in multi-tab syntax-highlighted buffers, browse project files, inspect Git diffs, run builds, and read Go bridge daemon logs on Android.",
+      "url": "https://antitox-code.pages.dev/docs/projects-and-ide/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/projects-and-ide/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Projects & Code Editor (IDE)",
+          "item": "https://antitox-code.pages.dev/docs/projects-and-ide/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Projects &amp; Code Editor (IDE)</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/" class="active">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Projects &amp; Code Editor (IDE)</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>8 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/04-projects-and-ide.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-accessing-the-ide-toolbar-controls">💻 1. Accessing the IDE &amp; Toolbar Controls</a></li><li><a href="#2-the-project-sidebar-projectsidebarkt">📁 2. The Project Sidebar (ProjectSidebar.kt)</a></li><li><a href="#3-editor-tabs-find-in-file-safety-dialogs">📝 3. Editor Tabs, Find in File &amp; Safety Dialogs</a></li><li><a href="#4-git-source-control-gitsourcecontrolviewkt">🌿 4. Git &amp; Source Control (GitSourceControlView.kt)</a></li><li><a href="#5-running-your-code-ideexecutionrunnerkt">▶️ 5. Running Your Code (IdeExecutionRunner.kt)</a></li><li><a href="#6-go-daemon-logs-daemonlogsdialogkt">🔍 6. Go Daemon Logs (DaemonLogsDialog.kt)</a></li><li><a href="#7-unified-diff-viewer-unifieddiffviewerkt">🔬 7. Unified Diff Viewer (UnifiedDiffViewer.kt)</a></li><li><a href="#troubleshooting-ide-issues">🛠️ Troubleshooting IDE Issues</a></li></ul></details><h1 id="04-projects-code-editor-ide">04 — Projects &amp; Code Editor (IDE)</h1>
+<p>The <strong>IDE (Integrated Development Environment)</strong> in AntiTox Code provides a mobile-first code editor, project file manager, visual Git source control client, image/SVG previewer, and app runner directly on your Android phone.</p>
+<hr>
+<h2 id="1-accessing-the-ide-toolbar-controls">💻 1. Accessing the IDE &amp; Toolbar Controls<a class="docs-anchor" href="#1-accessing-the-ide-toolbar-controls" aria-label="Link to 💻 1. Accessing the IDE &amp; Toolbar Controls">#</a></h2>
+<p>You can switch to the IDE at any time:</p>
+<ol><li>Tap the <strong>IDE</strong> icon on the floating app switcher pill.</li><li>Or, when an AI agent mentions a file in chat (e.g. <code>src/main.py#L25</code>), tap that link to jump directly into the code editor at that exact line.</li></ol>
+<h3 id="top-toolbar-controls">Top Toolbar Controls:<a class="docs-anchor" href="#top-toolbar-controls" aria-label="Link to Top Toolbar Controls:">#</a></h3>
+<ul><li><strong>Toggle Sidebar</strong> (folder/menu icon): Slides out the project file manager and project switcher.</li><li><strong>Undo</strong> &amp; <strong>Redo</strong>: Step backward or forward through text edits in the active editor buffer.</li><li><strong>Save File</strong> (Save icon): Saves modifications to disk. For files opened from outside a project, this triggers the <strong>Save As...</strong> flow.</li><li><strong>Run Configurations</strong> (Play icon + dropdown arrow): Runs the active file or opens the execution profile menu.</li><li><strong>Git</strong> (Git branch icon): Opens visual Git source control.</li><li><strong>AI Chat</strong> (sparkle icon): Opens the Chat screen with the current file context pre-attached.</li><li><strong>More editor options (⋮)</strong>:<ul><li><strong>Word Wrap</strong> (with checkbox): Toggles line wrapping on and off for long code lines.</li><li><strong>Find in File</strong>: Opens the interactive search bar.</li><li><strong>Preview SVG Graphic</strong> / <strong>Edit SVG XML Source</strong> (only appears when an SVG file is open): Toggles between vector graphic preview and raw SVG XML source code.</li></ul></li></ul>
+<hr>
+<h2 id="2-the-project-sidebar-projectsidebarkt">📁 2. The Project Sidebar (<code>ProjectSidebar.kt</code>)<a class="docs-anchor" href="#2-the-project-sidebar-projectsidebarkt" aria-label="Link to 📁 2. The Project Sidebar (ProjectSidebar.kt)">#</a></h2>
+<p>Tapping <strong>Toggle Sidebar</strong> slides out the workspace drawer:</p>
+<h3 id="project-selector-header">Project Selector Header:<a class="docs-anchor" href="#project-selector-header" aria-label="Link to Project Selector Header:">#</a></h3>
+<ul><li>Displays the active project name (or <strong>&quot;Select Project&quot;</strong> if none selected) and its filesystem path (or <strong>&quot;No project opened&quot;</strong>).</li><li>Tapping the header opens the project menu:<ul><li><strong>Available Projects</strong>: Lists your registered workspaces (or displays <em>&quot;No projects found in Termux&quot;</em>).</li><li><strong>Remove project</strong>: Tap the trash icon on any project entry to remove it from your workspace list (project files remain safely on disk).</li><li><strong>Browse / File Manager...</strong>: Opens the file picker to open any directory on your device.</li></ul></li></ul>
+<h3 id="sidebar-navigation-action-bar">Sidebar Navigation &amp; Action Bar:<a class="docs-anchor" href="#sidebar-navigation-action-bar" aria-label="Link to Sidebar Navigation &amp; Action Bar:">#</a></h3>
+<ul><li>Tabs: <strong>Explorer</strong> (file tree) and visual Git source control.</li><li><strong>Explorer Action Bar</strong>:<ul><li><strong>New File</strong> (+ icon): Opens the <strong>Create File</strong> dialog.</li><li><strong>New Folder</strong> (+ folder icon): Opens the <strong>Create Folder</strong> dialog.</li><li><strong>Refresh</strong> (🔄 icon): Reloads the file tree from disk.</li></ul></li></ul>
+<h3 id="file-folder-context-menu">File &amp; Folder Context Menu (⋮):<a class="docs-anchor" href="#file-folder-context-menu" aria-label="Link to File &amp; Folder Context Menu (⋮):">#</a></h3>
+<p>Tap the three dots next to any file or folder to access:</p>
+<ul><li><strong>New File</strong>: Creates a new file inside that folder.</li><li><strong>New Folder</strong>: Creates a new subfolder inside that folder.</li><li><strong>Rename</strong>: Opens the <strong>Rename File</strong> or <strong>Rename Folder</strong> dialog.</li><li><strong>Share</strong>: Opens Android&#x27;s system share chooser to share the file to other apps.</li><li><strong>Delete</strong>: Opens the <strong>Delete File?</strong> or <strong>Delete Folder?</strong> confirmation dialog.</li></ul>
+<h3 id="empty-offline-states">Empty &amp; Offline States:<a class="docs-anchor" href="#empty-offline-states" aria-label="Link to Empty &amp; Offline States:">#</a></h3>
+<ul><li>When no project is open: <em>&quot;Open or create a project to view files&quot;</em>.</li><li>When a folder contains no files: <em>&quot;Project is empty&quot;</em>.</li><li>When the daemon is disconnected: <em>&quot;IDE Server Offline&quot;</em> with a <strong>Retry Now</strong> button.</li></ul>
+<hr>
+<h2 id="3-editor-tabs-find-in-file-safety-dialogs">📝 3. Editor Tabs, Find in File &amp; Safety Dialogs<a class="docs-anchor" href="#3-editor-tabs-find-in-file-safety-dialogs" aria-label="Link to 📝 3. Editor Tabs, Find in File &amp; Safety Dialogs">#</a></h2>
+<h3 id="open-file-tabs">Open File Tabs:<a class="docs-anchor" href="#open-file-tabs" aria-label="Link to Open File Tabs:">#</a></h3>
+<ul><li><strong>Multiple Open Tabs</strong>: The top tab bar lets you switch between open files.</li><li><strong>Close Tab</strong> (× icon): Closes the active tab.</li><li><strong>Selected Tab Indicator</strong>: The active tab is highlighted in bold; in dropdown menus, it shows a <strong>Selected</strong> checkmark.</li><li><strong>Modified State</strong>: Unsaved buffers display an asterisk (<code>*</code>) next to the file name.</li><li><strong>Read-Only</strong>: Non-editable revision or system files display a locked padlock icon (<strong>Read-Only</strong>).</li></ul>
+<h3 id="find-in-file-bar">Find in File Bar:<a class="docs-anchor" href="#find-in-file-bar" aria-label="Link to Find in File Bar:">#</a></h3>
+<p>Tap <strong>More editor options (⋮) → Find in File</strong> to open the search bar:</p>
+<ul><li>Search input with placeholder: <em>&quot;Find in file...&quot;</em>.</li><li><strong>Previous Match</strong> (↑ arrow) &amp; <strong>Next Match</strong> (↓ arrow): Cycle through occurrences.</li><li><strong>Clear</strong> (× icon): Clears the search text.</li><li><strong>Close Find</strong> (× icon): Dismisses the find bar.</li><li><strong>Match Count Indicator</strong>: Displays current match position and total matches (e.g. <code>2/8</code> or <code>0 matches</code>).</li><li><strong>Case Sensitive Toggle</strong>: Toggle case-sensitive matching (<code>Aa</code> icon).</li></ul>
+<h3 id="three-key-editor-safety-dialogs">Three Key Editor Safety Dialogs:<a class="docs-anchor" href="#three-key-editor-safety-dialogs" aria-label="Link to Three Key Editor Safety Dialogs:">#</a></h3>
+<ol><li><strong>Unsaved Changes Dialog</strong>:<ul><li>Closing a tab with unsaved edits displays:</li></ul></li></ol>
+<blockquote><p><em>&quot;Do you want to save the changes made to &#x27;&lt;file&gt;&#x27; before closing?&quot;</em></p></blockquote>
+<ul><li>Buttons: <strong>Save &amp; Close</strong> (saves to disk, then closes) and <strong>Don&#x27;t Save</strong> (discards unsaved buffer and closes).</li></ul>
+<ol><li><strong>File Conflict Detected Dialog</strong>:<ul><li>If a file is modified externally on disk or edited by an AI agent while you have unsaved changes in the editor, saving displays:</li></ul></li></ol>
+<blockquote><p><em>&quot;The file &#x27;&lt;file&gt;&#x27; has been modified on disk or by AI.&quot;</em> <em>&quot;Choose whether to overwrite the disk version with your editor changes or reload the version from disk.&quot;</em></p></blockquote>
+<ul><li>Buttons: <strong>Overwrite Disk (Keep Mine)</strong> (overwrites disk with your editor content) and <strong>Revert to Disk</strong> (discards editor changes and reloads the disk version).</li></ul>
+<ol><li><strong>Non-Text File Warning Dialog</strong>:<ul><li>Opening a binary or non-text file displays:</li></ul></li></ol>
+<blockquote><p><em>&quot;&#x27;&lt;file&gt;&#x27; appears to be a non-text / binary file (&lt;mime&gt;).&quot;</em> <em>&quot;Opening it in the text editor may display garbled characters, cause lag, or corrupt the file if saved.&quot;</em></p></blockquote>
+<ul><li>Buttons: <strong>Open Anyway</strong> (forces text editor open) and <strong>Cancel</strong> (aborts opening).</li></ul>
+<ol><li><strong>Save As... Flow</strong>:<ul><li>When editing files opened from outside a project or via Android content intents, tapping Save opens the <strong>Save As...</strong> file picker to choose a destination folder and file name on the daemon filesystem.</li></ul></li></ol>
+<hr>
+<h2 id="4-git-source-control-gitsourcecontrolviewkt">🌿 4. Git &amp; Source Control (<code>GitSourceControlView.kt</code>)<a class="docs-anchor" href="#4-git-source-control-gitsourcecontrolviewkt" aria-label="Link to 🌿 4. Git &amp; Source Control (GitSourceControlView.kt)">#</a></h2>
+<p>Tap the Git branch icon in the top toolbar to open visual source control:</p>
+<h3 id="changes-commit-history-sections">Changes &amp; Commit History Sections:<a class="docs-anchor" href="#changes-commit-history-sections" aria-label="Link to Changes &amp; Commit History Sections:">#</a></h3>
+<ul><li><strong>STAGED CHANGES</strong>: Lists files staged for commit. Tap <strong>Stage All</strong>, <strong>Unstage All</strong>, or use individual file stage/unstage icons. Tap any file to inspect diffs.</li><li><strong>CHANGES</strong>: Lists unstaged modified and untracked files. Tap <strong>Discard All</strong> to revert working tree changes.</li><li><strong>CHANGED FILES (N)</strong>: Displays the list and count of files affected in a selected commit.</li><li><strong>COMMIT HISTORY</strong>: Chronological log of past commits with commit message, author name, short hash, and timestamp.</li></ul>
+<h3 id="branch-management">Branch Management:<a class="docs-anchor" href="#branch-management" aria-label="Link to Branch Management:">#</a></h3>
+<ul><li>The top header displays the active Git branch.</li><li>Tapping the branch pill opens the <strong>Create &amp; Checkout Branch</strong> dialog:<ul><li>Input field with hint: <em>&quot;Branch name (e.g. feature/login)&quot;</em>.</li><li>Buttons: <strong>Create</strong> and <strong>Cancel</strong>.</li><li>Toast feedback: <em>&quot;Branch &lt;name&gt; created &amp; active&quot;</em> or <em>&quot;Failed to create branch&quot;</em>.</li></ul></li></ul>
+<h3 id="stashing-changes">Stashing Changes:<a class="docs-anchor" href="#stashing-changes" aria-label="Link to Stashing Changes:">#</a></h3>
+<ul><li>Tap Stash (📦) to open the <strong>Stash Changes</strong> dialog:<ul><li>Input field with hint: <em>&quot;Stash message (optional)&quot;</em>.</li><li>Toast feedback: <em>&quot;Changes stashed!&quot;</em>, <em>&quot;Stash applied!&quot;</em>, or <em>&quot;Stash failed&quot;</em>.</li></ul></li></ul>
+<h3 id="commits-syncing">Commits &amp; Syncing:<a class="docs-anchor" href="#commits-syncing" aria-label="Link to Commits &amp; Syncing:">#</a></h3>
+<ol><li>Type a description into the <strong>Commit message...</strong> field.</li><li>Tap Commit to open the <strong>Confirm Commit</strong> dialog.</li><li>Confirming commits your staged changes, displaying the toast <em>&quot;Committed successfully!&quot;</em> (or <em>&quot;Commit failed&quot;</em>).</li><li><strong>Git Author Setup / Git Config</strong>:<ul><li>If <code>user.name</code> or <code>user.email</code> are not configured, attempting to commit opens the <strong>Git Author Setup</strong> (or <strong>Git Configuration</strong>) dialog.</li><li>Fields: <strong>Author Name (user.name)</strong> and <strong>Author Email (user.email)</strong>.</li><li>Validation note: <em>&quot;Author name and email cannot be empty&quot;</em>.</li></ul></li></ol>
+<hr>
+<h2 id="5-running-your-code-ideexecutionrunnerkt">▶️ 5. Running Your Code (<code>IdeExecutionRunner.kt</code>)<a class="docs-anchor" href="#5-running-your-code-ideexecutionrunnerkt" aria-label="Link to ▶️ 5. Running Your Code (IdeExecutionRunner.kt)">#</a></h2>
+<p>To run code directly inside the IDE:</p>
+<ol><li>Tap the Play button (<strong>Run Configurations</strong>) in the top toolbar.</li><li>The dropdown menu provides:<ul><li>Saved custom profiles: displays the profile name, command as subtitle, and a <strong>&quot;Selected&quot;</strong> checkmark on the currently active profile.</li><li><strong>&quot;No custom profiles configured&quot;</strong> (disabled row displayed when no profiles are saved).</li><li><strong>&quot;Add Run Configuration...&quot;</strong>: Opens the configuration dialog (shows the toast <em>&quot;Open a project folder first&quot;</em> if no project is open).</li><li><strong>&quot;Edit launch.json in Editor&quot;</strong>: Opens <code>.ide/launch.json</code> directly in a text editor tab (shows the toast <em>&quot;Open a project folder first&quot;</em> if no project is open).</li></ul></li></ol>
+<h3 id="add-run-configuration-dialog">Add Run Configuration Dialog:<a class="docs-anchor" href="#add-run-configuration-dialog" aria-label="Link to Add Run Configuration Dialog:">#</a></h3>
+<ul><li>Note: <em>&quot;Saved into .ide/launch.json in your workspace root.&quot;</em>.</li><li><strong>Quick Presets:</strong>: One-tap chips for <em>Python</em>, <em>Node.js</em>, <em>C Program</em>, <em>C++</em>, <em>TypeScript</em>, <em>PHP</em>, <em>Bash Shell</em>, <em>Rust</em>, <em>Go</em>, and <em>Dev Server</em>.</li><li><strong>Profile Name</strong>: Descriptive label for the profile.</li><li><strong>Command to Execute</strong>: Command line string with variable substitution.</li><li><strong>Working Directory (CWD)</strong>: Defaults to <code>${workspaceFolder}</code>.</li><li><strong>Set as default run profile</strong>: Checkbox to make this profile the primary one-tap runner.</li><li><strong>Supported Variables</strong>: <code>${file}</code>, <code>${fileBasename}</code>, <code>${fileBasenameNoExtension}</code>, <code>${fileDirname}</code>, <code>${workspaceFolder}</code>.</li><li>Button: <strong>Save Profile</strong> (or <strong>Add Run Configuration</strong>).</li></ul>
+<h3 id="execution-runner-panel">Execution Runner Panel:<a class="docs-anchor" href="#execution-runner-panel" aria-label="Link to Execution Runner Panel:">#</a></h3>
+<p>When a command runs, the interactive execution runner view opens:</p>
+<ul><li><strong>Header Line</strong>: Displays the profile name and status:<ul><li>🟢 <strong>&quot;Running: &lt;command&gt;&quot;</strong> with a green dot while the process is active.</li><li>🔴 <strong>&quot;Finished / Exited&quot;</strong> with a red dot once execution terminates.</li></ul></li><li><strong>Header Action Buttons</strong>:<ul><li><strong>Restart</strong> (🔄): Kills the running process tree and re-runs the profile fresh.</li><li><strong>Stop</strong> (■): Sends interrupt signal (<code>Ctrl+C</code>) to halt execution.</li><li><strong>Clear</strong>: Resets the terminal screen and clears scrollback.</li><li><strong>Close</strong> (×): Exits the runner view and returns to the code editor.</li></ul></li><li><strong>Interactive Terminal</strong>: Full native PTY terminal view with font pinch-to-zoom and keyboard input.</li><li><strong>Virtual Key Bar</strong>: Dedicated touch keys: <code>&quot;ESC&quot;</code>, <code>&quot;TAB&quot;</code>, <code>&quot;CTRL&quot;</code>, <code>&quot;ALT&quot;</code>, <code>&quot;↑&quot;</code>, <code>&quot;↓&quot;</code>, <code>&quot;←&quot;</code>, <code>&quot;→&quot;</code>. Tap CTRL or ALT for one-shot, or long-press to lock.</li></ul>
+<hr>
+<h2 id="6-go-daemon-logs-daemonlogsdialogkt">🔍 6. Go Daemon Logs (<code>DaemonLogsDialog.kt</code>)<a class="docs-anchor" href="#6-go-daemon-logs-daemonlogsdialogkt" aria-label="Link to 🔍 6. Go Daemon Logs (DaemonLogsDialog.kt)">#</a></h2>
+<p>When troubleshooting daemon communication or local tool startup:</p>
+<ul><li>The dialog title is <strong>&quot;Go Daemon Status &amp; Logs&quot;</strong>.</li><li>Displays <strong>&quot;Live Log Output:&quot;</strong> with colored log traces.</li><li>Displays <strong>&quot;SSH Execution Output&quot;</strong> when running over a remote server bridge.</li><li>Empty state: <em>&quot;No log entries yet&quot;</em>.</li><li>Actions: <strong>Retry</strong> button (re-polls daemon output) and <strong>Close</strong> button.</li></ul>
+<hr>
+<h2 id="7-unified-diff-viewer-unifieddiffviewerkt">🔬 7. Unified Diff Viewer (<code>UnifiedDiffViewer.kt</code>)<a class="docs-anchor" href="#7-unified-diff-viewer-unifieddiffviewerkt" aria-label="Link to 🔬 7. Unified Diff Viewer (UnifiedDiffViewer.kt)">#</a></h2>
+<p>Tapping any changed file in Git source control opens the Unified Diff Viewer:</p>
+<ul><li><strong>Tabs</strong>:<ul><li><strong>WORKING TREE</strong>: Displays unstaged modifications against the Git index.</li><li><strong>STAGED</strong>: Displays staged modifications against the HEAD commit.</li></ul></li><li><strong>Toolbar Actions</strong>:<ul><li><strong>Open Current File (Editable)</strong> (pencil icon): Opens the working copy directly in the editor.</li><li><strong>Open Revision File (Read-Only)</strong> (code/lock icon): Opens the historical revision in read-only mode.</li><li><strong>Close Diff</strong> (× icon): Closes the diff view.</li></ul></li><li><strong>Diff Display</strong>: Highlights deleted lines in red and added lines in green.</li><li><strong>Empty State</strong>: Displays <em>&quot;No changes detected or binary file.&quot;</em>.</li></ul>
+<hr>
+<h2 id="troubleshooting-ide-issues">🛠️ Troubleshooting IDE Issues<a class="docs-anchor" href="#troubleshooting-ide-issues" aria-label="Link to 🛠️ Troubleshooting IDE Issues">#</a></h2>
+<h3 id="symptom-the-editor-says-file-not-found-or-will-not-open">❌ Symptom: The editor says &quot;File not found&quot; or will not open.<a class="docs-anchor" href="#symptom-the-editor-says-file-not-found-or-will-not-open" aria-label="Link to ❌ Symptom: The editor says &quot;File not found&quot; or will not open.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if the file was deleted or renamed outside of Intelli.</li><li><strong>How to fix</strong>: Open the sidebar (<strong>Toggle Sidebar</strong>) and tap <strong>Refresh</strong> (🔄) to reload the project file tree.</li></ul>
+<h3 id="symptom-changes-made-in-the-editor-did-not-save">❌ Symptom: Changes made in the editor did not save.<a class="docs-anchor" href="#symptom-changes-made-in-the-editor-did-not-save" aria-label="Link to ❌ Symptom: Changes made in the editor did not save.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if the tab displays the locked padlock icon (<strong>Read-Only</strong>) or if a conflict occurred.</li><li><strong>How to fix</strong>:<ul><li>If the file is read-only, check file permissions in the terminal (<code>chmod +w &lt;file&gt;</code>).</li><li>If external edits occurred on disk or from AI, look for the <strong>File Conflict Detected</strong> dialog and tap <strong>Overwrite Disk (Keep Mine)</strong> or <strong>Revert to Disk</strong>.</li></ul></li></ul>
+<h3 id="symptom-opening-a-file-displays-garbled-text">❌ Symptom: Opening a file displays garbled text.<a class="docs-anchor" href="#symptom-opening-a-file-displays-garbled-text" aria-label="Link to ❌ Symptom: Opening a file displays garbled text.">#</a></h3>
+<ul><li><strong>What to check</strong>: The file may be a compiled binary, archive, or media asset.</li><li><strong>How to fix</strong>: When the <strong>Non-Text File Warning</strong> dialog appears, tap <strong>Cancel</strong> to avoid corrupting binary files.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../faq-and-glossary/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">FAQ &amp; Glossary</span></a><a class="docs-pager-card next" href="../terminal-and-shell/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Terminal &amp; Linux Shell</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-accessing-the-ide-toolbar-controls">💻 1. Accessing the IDE &amp; Toolbar Controls</a></li><li><a href="#2-the-project-sidebar-projectsidebarkt">📁 2. The Project Sidebar (ProjectSidebar.kt)</a></li><li><a href="#3-editor-tabs-find-in-file-safety-dialogs">📝 3. Editor Tabs, Find in File &amp; Safety Dialogs</a></li><li><a href="#4-git-source-control-gitsourcecontrolviewkt">🌿 4. Git &amp; Source Control (GitSourceControlView.kt)</a></li><li><a href="#5-running-your-code-ideexecutionrunnerkt">▶️ 5. Running Your Code (IdeExecutionRunner.kt)</a></li><li><a href="#6-go-daemon-logs-daemonlogsdialogkt">🔍 6. Go Daemon Logs (DaemonLogsDialog.kt)</a></li><li><a href="#7-unified-diff-viewer-unifieddiffviewerkt">🔬 7. Unified Diff Viewer (UnifiedDiffViewer.kt)</a></li><li><a href="#troubleshooting-ide-issues">🛠️ Troubleshooting IDE Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Building Android Apps on the Phone — AntiTox Code Docs</title>
+  <meta name="description" content="Install Kotlin/Jetpack Compose, Flutter, and React Native toolchains in Ubuntu chroot and build APKs directly on ARM64 Android devices.">
+  <meta name="keywords" content="build Android apps on phone, Kotlin Compose ARM64, Flutter Android phone build, React Native phone">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/android-development/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/android-development/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Building Android Apps on the Phone — AntiTox Code Docs">
+  <meta property="og:description" content="Install Kotlin/Jetpack Compose, Flutter, and React Native toolchains in Ubuntu chroot and build APKs directly on ARM64 Android devices.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Building Android Apps on the Phone — AntiTox Code Docs">
+  <meta name="twitter:description" content="Install Kotlin/Jetpack Compose, Flutter, and React Native toolchains in Ubuntu chroot and build APKs directly on ARM64 Android devices.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Building Android Apps on the Phone",
+      "name": "Building Android Apps on the Phone — AntiTox Code Docs",
+      "description": "Install Kotlin/Jetpack Compose, Flutter, and React Native toolchains in Ubuntu chroot and build APKs directly on ARM64 Android devices.",
+      "url": "https://antitox-code.pages.dev/docs/android-development/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/android-development/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Building Android Apps on the Phone",
+          "item": "https://antitox-code.pages.dev/docs/android-development/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Building Android Apps on the Phone</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/" class="active">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Building Android Apps on the Phone</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/17-android-development.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-where-it-lives">🧭 1. Where it lives</a></li><li><a href="#2-what-gets-installed">🧩 2. What gets installed</a></li><li><a href="#3-the-commands">⌨️ 3. The commands</a></li><li><a href="#4-the-android-development-skill-recommended">🎓 4. The Android Development skill (recommended)</a></li><li><a href="#5-installing-on-this-phone">📱 5. Installing on this phone</a></li><li><a href="#6-freeing-space-and-removing">🗑️ 6. Freeing space and removing</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></details><h1 id="17-building-android-apps-on-the-phone">17 — Building Android Apps on the Phone</h1>
+<p>AntiTox Code can build real Android apps <strong>on the phone itself</strong>: Kotlin or Java apps with <strong>Jetpack Compose</strong>, <strong>Flutter</strong> apps and <strong>React Native</strong> apps. Gradle, the Android SDK, Flutter and Node.js run in an <strong>Ubuntu container</strong> (proot-distro) inside the terminal, the same container REA uses, so parts both need (Java 21, Node.js) are installed only once.</p>
+<p>It is not tied to one agent: Antigravity, Claude Code and OpenCode all build apps the same way, with the <code>adev</code> command in the terminal. Nothing needs to be added to an agent&#x27;s MCP settings.</p>
+<hr>
+<h2 id="quick-start">🚀 Quick start<a class="docs-anchor" href="#quick-start" aria-label="Link to 🚀 Quick start">#</a></h2>
+<ol><li><strong>Settings → Android Development</strong>: tap <strong>Get setup files</strong>, keep <strong>Kotlin / Java · Jetpack Compose</strong> ticked (tick <strong>Flutter</strong> or <strong>React Native</strong> too if you want them) and tap <strong>Install selected</strong>.</li><li><strong>Build a test app</strong>: tap <strong>Build</strong> next to the kind you installed. It creates a hello world in <code>~/AndroidProjects/hello-…</code> and builds its APK; then tap <strong>Install</strong> to try it.</li><li><strong>Install the skill</strong>: tap <strong>Install skill</strong> on the same page, so agents know the commands and the usual fixes.</li><li><strong>Ask in chat</strong>, for example: <em>&quot;Create a Jetpack Compose notes app in ~/AndroidProjects/notes, build it and install it on this phone.&quot;</em></li></ol>
+<hr>
+<h2 id="1-where-it-lives">🧭 1. Where it lives<a class="docs-anchor" href="#1-where-it-lives" aria-label="Link to 🧭 1. Where it lives">#</a></h2>
+<p><strong>Settings → Android Development</strong> (next to REA on the main page). The row shows nothing (not set up), <em>Partly set up</em>, <em>Working…</em>, or what is ready (<em>Kotlin · Flutter · RN</em>).</p>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>What it does</th></tr></thead><tbody><tr><td><strong>1. Setup files</strong></td><td>Downloads the setup script and the <code>adev</code> commands. They are <strong>not part of the app</strong>; they come from the AntiTox Code plugins repository (<code>Spidertox-Labs/Antitox-Code-plugins</code>, folder <code>android-dev</code>). <strong>Change</strong> picks another repository or branch (for testing).</td></tr><tr><td><strong>2. Install</strong></td><td><em>What will you build?</em>: Kotlin / Java, Flutter, React Native. Everything the choice needs is installed one part after another, with a live log and <strong>Stop</strong>. <em>Extras</em>: adb and CMake / Ninja. <em>All parts</em> installs, repairs or updates a single part.</td></tr><tr><td><strong>3. Build a test app</strong></td><td>Creates and builds a hello world per framework; <strong>Install</strong> opens Android&#x27;s installer for its APK.</td></tr><tr><td><strong>4. Use it</strong></td><td>The terminal commands and example prompts for agents.</td></tr></tbody></table></div>
+<p>Further down: the <strong>Android Development skill</strong>, <strong>Install on this phone</strong> (ADB Connect), <strong>Check the tools</strong>, <strong>Set up in the terminal</strong> and <strong>Free space / remove</strong>.</p>
+<p>The screen stays on while something installs or builds. Stopping half way is safe: install the part again to finish it.</p>
+<hr>
+<h2 id="2-what-gets-installed">🧩 2. What gets installed<a class="docs-anchor" href="#2-what-gets-installed" aria-label="Link to 🧩 2. What gets installed">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Part</th><th>What</th><th>Size</th></tr></thead><tbody><tr><td>Ubuntu container</td><td>proot-distro and Ubuntu 24.04 (shared with REA)</td><td>≈150 MB</td></tr><tr><td>Base tools</td><td>curl, git, zip, unzip, xz, Python</td><td>≈60 MB</td></tr><tr><td>Java 21</td><td>OpenJDK 21 headless (shared with REA)</td><td>≈290 MB</td></tr><tr><td>Android SDK</td><td>command-line tools, Android 16 platform, build-tools, Termux&#x27;s arm64 <code>aapt2</code></td><td>≈500 MB</td></tr><tr><td>adev commands</td><td><code>adev</code> and <code>adev-new</code></td><td>&lt;1 MB</td></tr><tr><td>Flutter</td><td>Flutter stable and its Android files</td><td>≈1.5 GB</td></tr><tr><td>Flutter release builds</td><td>runs Flutter&#x27;s release compiler (made for PCs) through an emulator</td><td>≈110 MB</td></tr><tr><td>Node.js 24</td><td>for React Native (shared with REA)</td><td>≈240 MB</td></tr><tr><td>C/C++ (NDK)</td><td>the Android NDK and CMake, made to run on the phone; React Native needs it</td><td>≈1.5 GB</td></tr><tr><td>adb</td><td>to install apps and read logs from the terminal</td><td>≈10 MB</td></tr></tbody></table></div>
+<p>The first build of each project downloads Gradle and libraries on top (several hundred MB, kept in a cache for later builds).</p>
+<p><strong>Only arm64.</strong> Apps built on the phone are built for the phone: every build (Compose, Flutter, React Native) packages only <code>arm64-v8a</code> native code. That makes builds much faster and avoids tools that only exist for PCs. To make an APK for other devices (x86 emulators, old 32-bit phones), build the same project on a PC.</p>
+<p><strong>Why the special parts?</strong> Google builds its Linux SDK tools for x86_64 PCs, and phones are arm64. AntiTox Code uses Termux&#x27;s arm64 builds of <code>aapt2</code> and <code>adb</code>, pins the command-line tools to the last version whose <code>sdkmanager</code> is plain Java, swaps the NDK&#x27;s compilers for Ubuntu&#x27;s arm64 LLVM of the same version, and runs the two remaining PC-only compilers (Flutter&#x27;s release compiler and React Native&#x27;s Hermes compiler) through the qemu emulator.</p>
+<p><strong>How long builds take</strong> (measured on a phone, after the first downloads): a Compose hello world ≈2–3 min, Flutter debug ≈1–2 min, Flutter release ≈3 min, React Native debug ≈3 min. The first build of each kind downloads Gradle and libraries and takes 5–15 min.</p>
+<hr>
+<h2 id="3-the-commands">⌨️ 3. The commands<a class="docs-anchor" href="#3-the-commands" aria-label="Link to ⌨️ 3. The commands">#</a></h2>
+<p>In AntiTox Code&#x27;s terminal (and for every agent):</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>sh</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>adev-new compose ~/AndroidProjects/my-app        # also: flutter, rn
+cd ~/AndroidProjects/my-app
+adev ./gradlew assembleDebug                     # Flutter: adev flutter build apk --debug
+termux-open app/build/outputs/apk/debug/app-debug.apk   # opens the installer</code></pre></div>
+<ul><li><strong><code>adev &lt;command&gt;</code></strong> runs the command inside the Ubuntu container, in the current folder, with Java, the SDK, Gradle, Flutter and Node.js ready. <code>adev</code> alone opens a shell there.</li><li><strong><code>adev-new compose|flutter|rn &lt;folder&gt;</code></strong> creates a working hello-world project (<code>--package com.example.app</code>, <code>--name</code>).</li><li>Keep projects in the <strong>Termux home</strong> (<code>~/…</code>), not on shared storage: Gradle and npm need a real Linux file system, and the container sees only the home.</li></ul>
+<p>Builds are slower than on a PC: the first build of a project takes several minutes, later ones about 1–3 minutes.</p>
+<p><strong>React Native debug apps</strong> load their JavaScript from Metro: start it in the project folder first (<code>adev npx react-native start</code>), or build a release APK, which contains the JavaScript.</p>
+<hr>
+<h2 id="4-the-android-development-skill-recommended">🎓 4. The Android Development skill (recommended)<a class="docs-anchor" href="#4-the-android-development-skill-recommended" aria-label="Link to 🎓 4. The Android Development skill (recommended)">#</a></h2>
+<p>A skills-only plugin that teaches agents to check what is installed, install what is missing (asking you first), create projects, build, install the APK and fix the usual errors. Install it with <strong>Install skill</strong> on the page, or from <strong>Settings → Custom AntiTox Code Plugins → Repositories → <code>Spidertox-Labs/Antitox-Code-plugins</code></strong> → <em>Android Development</em>. Then use <code>/plu:</code> in chat to give it to an agent.</p>
+<hr>
+<h2 id="5-installing-on-this-phone">📱 5. Installing on this phone<a class="docs-anchor" href="#5-installing-on-this-phone" aria-label="Link to 📱 5. Installing on this phone">#</a></h2>
+<ul><li><strong>Install</strong> buttons (test apps) and <code>termux-open &lt;apk&gt;</code> open Android&#x27;s installer; the first time, allow AntiTox Code to install apps.</li><li>With <strong>adb</strong> (Extras) connected once in <strong>Settings → ADB Connect</strong>, agents can install and start apps themselves (<code>adb install -r …</code>) and read crash logs.</li></ul>
+<hr>
+<h2 id="6-freeing-space-and-removing">🗑️ 6. Freeing space and removing<a class="docs-anchor" href="#6-freeing-space-and-removing" aria-label="Link to 🗑️ 6. Freeing space and removing">#</a></h2>
+<p><strong>Free space / remove</strong> on the page:</p>
+<ul><li><strong>Clean Gradle cache</strong>: deletes Gradle&#x27;s downloads (often GBs); the next build downloads them again.</li><li><strong>Remove Flutter</strong>.</li><li><strong>Remove all</strong>: the SDK, Flutter, Gradle&#x27;s files and <code>adev</code>. The container, Java and Node.js stay (REA uses them); delete the container on the REA page. <strong>Your projects are never deleted.</strong></li></ul>
+<hr>
+<h2 id="troubleshooting">🛠️ Troubleshooting<a class="docs-anchor" href="#troubleshooting" aria-label="Link to 🛠️ Troubleshooting">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody><tr><td><code>Server returned HTTP response code: 504</code> while downloading Gradle</td><td>GitHub, which hosts Gradle&#x27;s downloads, is having trouble. Build again later; agents can also run <code>android-setup.sh gradle-dist</code> (retries; optional mirror, checked against Gradle&#x27;s official checksum).</td></tr><tr><td>A library <em>requires … compileSdk NN</em></td><td>Raise <code>compileSdk</code> in <code>app/build.gradle.kts</code>; Gradle downloads the platform.</td></tr><tr><td>Build <em>Killed</em> / <em>daemon disappeared</em></td><td>Android ran out of memory: close other apps and keep AntiTox Code open.</td></tr><tr><td>Flutter <strong>release</strong> build cannot find <code>gen_snapshot</code></td><td>Install <em>Flutter release builds</em> (part of Flutter on the page).</td></tr><tr><td>Apps with <strong>C/C++ code</strong> (React Native, CMake) fail at CMake / NDK</td><td>Install <em>C/C++ (NDK)</em>.</td></tr><tr><td>React Native app says <em>Unable to load script</em></td><td>It is a debug build: start Metro (<code>adev npx react-native start</code> in the project folder) or build a release APK.</td></tr><tr><td>No space left</td><td><strong>Clean Gradle cache</strong>, delete old projects&#x27; <code>build</code> folders.</td></tr></tbody></table></div>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../github-integration/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">GitHub Integration</span></a><a class="docs-pager-card next" href="../mini-apps/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Mini Apps</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-where-it-lives">🧭 1. Where it lives</a></li><li><a href="#2-what-gets-installed">🧩 2. What gets installed</a></li><li><a href="#3-the-commands">⌨️ 3. The commands</a></li><li><a href="#4-the-android-development-skill-recommended">🎓 4. The Android Development skill (recommended)</a></li><li><a href="#5-installing-on-this-phone">📱 5. Installing on this phone</a></li><li><a href="#6-freeing-space-and-removing">🗑️ 6. Freeing space and removing</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

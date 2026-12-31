@@ -3,24 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guides &amp; Docs — AntiTox Code Android IDE by SpiderTox Labs</title>
-  <meta name="description" content="Official documentation and architecture guides for AntiTox Code: AI coding workspace for Android with Linux terminal, code editor, and browser MCP.">
-  <meta name="keywords" content="AntiTox Code, AntiTox Code, ai.intelli, Android AI IDE, documentation, architecture, plugin SDK, MCP">
-  <link rel="canonical" href="https://antitox-code.pages.dev/guide">
+  <title>Documentation — AntiTox Code Android IDE by SpiderTox Labs</title>
+  <meta name="description" content="Official documentation and architecture guides for AntiTox Code: AI coding agents, native Linux terminal, code editor, 10 MCP servers, Edith, Ubuntu chroot, and VPS setup.">
+  <meta name="keywords" content="AntiTox Code, ai.intelli, Android AI IDE, documentation, architecture, plugin SDK, MCP, Linux terminal">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/">
   <meta name="author" content="KRISHNA (spidertox)">
   <meta name="theme-color" content="#FEF1CF">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="readme/icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Documentation — AntiTox Code Android IDE">
+  <meta property="og:description" content="Browse 23 static guides covering AI coding agents, Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.">
   <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Documentation — AntiTox Code Android IDE">
+  <meta name="twitter:description" content="Browse 23 static guides covering AI coding agents, Linux terminal, Browser MCP, Edith, Ubuntu chroot, and VPS Server Mode.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <script>
+    (function () {
+      var map = {
+        edith: 'docs/edith/',
+        chroot: 'docs/chroot/',
+        'remote-server': 'docs/remote-server/',
+        'connect-to-pc-protocol': 'docs/connect-to-pc-protocol/'
+      };
+      var q = new URLSearchParams(window.location.search).get('doc');
+      var target = (q && map[q]) ? map[q] : 'docs/';
+      window.location.replace(target + window.location.hash);
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Guides & Docs — AntiTox Code",
-    "alternateName": ["AntiTox Code", "AntiTox Code by SpiderTox Labs", "AntiTox", "Intelli AI", "Intelli", "ai.intelli"],
-    "keywords": "AntiTox Code, AntiTox Code, ai.intelli, Android AI IDE, documentation, architecture, plugin SDK, MCP",
-    "url": "https://antitox-code.pages.dev/guide"
+    "name": "Documentation — AntiTox Code",
+    "alternateName": ["AntiTox Code by SpiderTox Labs", "AntiTox", "Intelli AI", "ai.intelli"],
+    "keywords": "AntiTox Code, ai.intelli, Android AI IDE, documentation, architecture, plugin SDK, MCP",
+    "url": "https://antitox-code.pages.dev/docs/"
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,10 +103,11 @@
       <div class="guide-nav-group">
         <div class="guide-nav-label">Guides</div>
         <ul class="guide-nav-list" id="guideSwitchList">
-          <li><a href="guide.html?doc=edith" data-doc="edith">Edith Voice Assistant</a></li>
-          <li><a href="guide.html?doc=chroot" data-doc="chroot">Ubuntu Chroot</a></li>
-          <li><a href="guide.html?doc=remote-server" data-doc="remote-server">Server Mode (VPS)</a></li>
-          <li><a href="guide.html?doc=connect-to-pc-protocol" data-doc="connect-to-pc-protocol">Connect to PC Spec</a></li>
+          <li><a href="docs/edith/" data-doc="edith">Edith Voice Assistant</a></li>
+          <li><a href="docs/chroot/" data-doc="chroot">Ubuntu Chroot</a></li>
+          <li><a href="docs/remote-server/" data-doc="remote-server">Server Mode (VPS)</a></li>
+          <li><a href="docs/connect-to-pc-protocol/" data-doc="connect-to-pc-protocol">Connect to PC Spec</a></li>
+          <li><a href="docs/">Browse All 23 Guides &rarr;</a></li>
         </ul>
       </div>
 

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Connect to PC Pairing Protocol — AntiTox Code Docs</title>
+  <meta name="description" content="Technical spec for mDNS discovery, 6-digit SPAKE2 zero-knowledge pairing, and scoped SSH keys linking AntiTox Code Android and VS Code.">
+  <meta name="keywords" content="SPAKE2 pairing protocol, Connect to PC VS Code, mDNS scoped SSH keys">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/connect-to-pc-protocol/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/connect-to-pc-protocol/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Connect to PC Pairing Protocol — AntiTox Code Docs">
+  <meta property="og:description" content="Technical spec for mDNS discovery, 6-digit SPAKE2 zero-knowledge pairing, and scoped SSH keys linking AntiTox Code Android and VS Code.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Connect to PC Pairing Protocol — AntiTox Code Docs">
+  <meta name="twitter:description" content="Technical spec for mDNS discovery, 6-digit SPAKE2 zero-knowledge pairing, and scoped SSH keys linking AntiTox Code Android and VS Code.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Connect to PC Pairing Protocol",
+      "name": "Connect to PC Pairing Protocol — AntiTox Code Docs",
+      "description": "Technical spec for mDNS discovery, 6-digit SPAKE2 zero-knowledge pairing, and scoped SSH keys linking AntiTox Code Android and VS Code.",
+      "url": "https://antitox-code.pages.dev/docs/connect-to-pc-protocol/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/connect-to-pc-protocol/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Connect to PC Pairing Protocol",
+          "item": "https://antitox-code.pages.dev/docs/connect-to-pc-protocol/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Connect to PC Pairing Protocol</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/" class="active">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Connect to PC Pairing Protocol</span>
+      </nav>
+      <div class="docs-section-kicker">Deep Technical Guides</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/connect-to-pc-protocol.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#overview">Overview</a></li><li><a href="#mdns-announcement">mDNS announcement</a></li><li><a href="#crypto-spake2-finite-field">Crypto (SPAKE2, finite field)</a></li><li><a href="#http-api-pairing-port-json">HTTP API (pairing port, JSON)</a></li><li><a href="#the-phones-key-on-the-pc">The phone&#x27;s key on the PC</a></li><li><a href="#the-token">The token</a></li><li><a href="#claude-subagents">Claude subagents</a></li><li><a href="#agy">AGY</a></li><li><a href="#test-mock">Test mock</a></li></ul></details><h1 id="connect-to-pc-pairing-protocol">Connect to PC: pairing protocol</h1>
+<p>This describes how the AntiTox Code app (phone) pairs with AntiTox Code in VS Code (PC). After pairing, the phone uses the agents of the bridge VS Code runs on the PC, through an SSH tunnel.</p>
+<ul><li>Phone side, already built: <code>app/.../data/pc/PcConnect.kt</code> and <code>PcPairingCrypto.kt</code>.</li><li>PC side: the VS Code extension, still to be built. It must match this document byte for byte.</li><li>Test implementation of the PC side, used to test the phone: <code>docs/connect-to-pc-mock-server.mjs</code>.</li></ul>
+<h2 id="overview">Overview<a class="docs-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<ol><li>On the PC, the user opens <strong>Connect phone</strong> in Intelli. While that screen is open the extension:<ul><li>shows a random <strong>6-digit code</strong>;</li><li>listens on a <strong>pairing port</strong> (default <strong>1250</strong>, on the LAN);</li><li>announces itself on mDNS.</li></ul></li></ol>
+<p>It stops all three when the screen closes, or after 2 minutes.</p>
+<ol><li>On the phone, the user opens Add a PC, picks the PC from <strong>Nearby PCs</strong> (mDNS) or types the address shown on the PC (<code>ip:port</code>), and enters the code.</li><li>Pairing uses <strong>SPAKE2</strong> over plain HTTP. Both sides prove they know the code without sending it, so someone listening on the Wi-Fi cannot test codes offline. Over that protected channel:<ul><li>the phone sends its SSH public key;</li><li>the PC sends its SSH details, host keys, bridge ports and bridge token.</li></ul></li><li>The PC adds the phone&#x27;s key to the user&#x27;s <code>authorized_keys</code>, limited to SFTP and the tunnel (see below).</li><li>From then on the phone connects over SSH with its key. It pins the PC&#x27;s host key from step 3, reads the current bridge token over SFTP, and forwards phone <code>127.0.0.1:&lt;bridgePort&gt;</code> and <code>127.0.0.1:&lt;hubPort&gt;</code> to the same ports on the PC. It never starts, stops or installs anything on the PC.</li></ol>
+<h2 id="mdns-announcement">mDNS announcement<a class="docs-anchor" href="#mdns-announcement" aria-label="Link to mDNS announcement">#</a></h2>
+<ul><li>Service type: <code>_intelli-pc._tcp</code></li><li>Instance name: the PC&#x27;s name, for example the hostname.</li><li>Port: the pairing port.</li><li>TXT records: <code>v=1</code>, <code>id=&lt;pcId&gt;</code>, <code>name=&lt;pc name&gt;</code>, <code>os=&lt;linux|darwin|win32&gt;</code></li></ul>
+<h2 id="crypto-spake2-finite-field">Crypto (SPAKE2, finite field)<a class="docs-anchor" href="#crypto-spake2-finite-field" aria-label="Link to Crypto (SPAKE2, finite field)">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Label</td><td><code>intelli-pair-v1</code></td></tr><tr><td>Group</td><td>RFC 3526 2048-bit MODP group 14: prime <code>p</code>, <code>g = 2</code>, subgroup order <code>q = (p-1)/2</code>.</td></tr><tr><td>M, N</td><td><code>H(seed) = SHA-256(seed ‖ byte(i))</code> for i = 0..8, concatenated (288 bytes) → integer mod p → <strong>squared</strong> mod p. Seeds: <code>&quot;intelli-pair-v1 M&quot;</code>, <code>&quot;intelli-pair-v1 N&quot;</code>.</td></tr><tr><td>w</td><td><code>SHA-256(&quot;intelli-pair-v1 w&quot; ‖ code)</code> → integer mod q; 0 becomes 1. <code>code</code> is the 6 digits as UTF-8.</td></tr><tr><td>Phone</td><td>random x in [1, q); <code>X = g^x · M^w mod p</code></td></tr><tr><td>PC</td><td>random y in [1, q); <code>Y = g^y · N^w mod p</code></td></tr><tr><td>Check</td><td>Each side rejects a received value unless <code>1 &lt; V &lt; p-1</code> and <code>V^q mod p = 1</code>.</td></tr><tr><td>Z</td><td>Phone: <code>(Y · (N^w)^-1)^x mod p</code>. PC: <code>(X · (M^w)^-1)^y mod p</code>.</td></tr><tr><td>TT</td><td>Each item as a 4-byte big-endian length followed by its bytes: <code>&quot;intelli-pair-v1&quot;</code>, phoneId (UTF-8), X, Y, Z, w. X, Y, Z and w are each 256-byte big-endian values.</td></tr><tr><td>K</td><td><code>SHA-256(TT)</code></td></tr><tr><td>Keys</td><td><code>HMAC-SHA256(K, label)</code> for the labels <code>confirm-pc</code>, <code>confirm-phone</code>, <code>enc-phone-to-pc</code>, <code>enc-pc-to-phone</code>.</td></tr><tr><td>Confirmations</td><td><code>confirmPc = HMAC-SHA256(key(confirm-pc), TT)</code>, <code>confirmPhone = HMAC-SHA256(key(confirm-phone), TT)</code></td></tr><tr><td>Box</td><td>AES-256-GCM. Output: base64 of (12-byte random nonce ‖ ciphertext ‖ 16-byte tag). Additional data: <code>&quot;intelli-pair-v1&quot;</code>.</td></tr></tbody></table></div>
+<p>All numbers in JSON are lowercase hex of the 256-byte big-endian value.</p>
+<h2 id="http-api-pairing-port-json">HTTP API (pairing port, JSON)<a class="docs-anchor" href="#http-api-pairing-port-json" aria-label="Link to HTTP API (pairing port, JSON)">#</a></h2>
+<h3 id="post-intellipairstart"><code>POST /intelli/pair/start</code><a class="docs-anchor" href="#post-intellipairstart" aria-label="Link to POST /intelli/pair/start">#</a></h3>
+<p>Request:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>json</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>{ &quot;v&quot;: 1, &quot;phoneId&quot;: &quot;&lt;uuid&gt;&quot;, &quot;phoneName&quot;: &quot;OnePlus CPH2487&quot;, &quot;x&quot;: &quot;&lt;hex X&gt;&quot; }</code></pre></div>
+<p>Response 200:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>json</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>{ &quot;v&quot;: 1, &quot;session&quot;: &quot;&lt;id&gt;&quot;, &quot;y&quot;: &quot;&lt;hex Y&gt;&quot;, &quot;confirm&quot;: &quot;&lt;hex confirmPc&gt;&quot; }</code></pre></div>
+<ul><li>Every <code>start</code> counts as one attempt.</li><li>After <strong>3 attempts</strong> with the same code, the PC shows a new code and answers <strong>423</strong> to further requests.</li><li>If the code is wrong, the phone sees that <code>confirm</code> doesn&#x27;t match and shows &quot;Wrong code&quot;. It never calls <code>finish</code>.</li></ul>
+<h3 id="post-intellipairfinish"><code>POST /intelli/pair/finish</code><a class="docs-anchor" href="#post-intellipairfinish" aria-label="Link to POST /intelli/pair/finish">#</a></h3>
+<p>Request:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>json</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>{ &quot;v&quot;: 1, &quot;session&quot;: &quot;&lt;id&gt;&quot;, &quot;confirm&quot;: &quot;&lt;hex confirmPhone&gt;&quot;,
+  &quot;box&quot;: &quot;&lt;seal(key(enc-phone-to-pc), {phoneId, phoneName, publicKey})&gt;&quot; }</code></pre></div>
+<ul><li><code>publicKey</code> is a single OpenSSH line: <code>ecdsa-sha2-nistp256 AAAA… intelli-phone:&lt;phoneId&gt;</code>.</li><li>The PC checks <code>confirm</code> (in constant time) and that <code>box.phoneId</code> equals the <code>phoneId</code> sent in <code>start</code>.</li></ul>
+<p>Response 200:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>json</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>{ &quot;v&quot;: 1, &quot;box&quot;: &quot;&lt;seal(key(enc-pc-to-phone), info)&gt;&quot; }</code></pre></div>
+<p><code>info</code> contains:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>json</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>{ &quot;pcId&quot;: &quot;&lt;stable id&gt;&quot;, &quot;pcName&quot;: &quot;cat-pc&quot;, &quot;os&quot;: &quot;linux&quot;,
+  &quot;user&quot;: &quot;cat&quot;, &quot;sshPort&quot;: 22,
+  &quot;addresses&quot;: [&quot;192.168.1.71&quot;],
+  &quot;hostKeys&quot;: [ { &quot;type&quot;: &quot;ecdsa-sha2-nistp256&quot;, &quot;key&quot;: &quot;AAAA…&quot; }, { &quot;type&quot;: &quot;ssh-rsa&quot;, &quot;key&quot;: &quot;AAAA…&quot; } ],
+  &quot;bridgePort&quot;: 1244, &quot;hubPort&quot;: 1245, &quot;token&quot;: &quot;&lt;12 chars&gt;&quot; }</code></pre></div>
+<ul><li><code>hostKeys</code> are the fields of the PC&#x27;s sshd host key <code>.pub</code> files.</li><li>The phone prefers ECDSA P-256, then RSA, then Ed25519. It pins that key for every address and tells JSch to ask for that key type only.</li></ul>
+<h3 id="errors">Errors<a class="docs-anchor" href="#errors" aria-label="Link to Errors">#</a></h3>
+<p>Errors return <code>{ &quot;error&quot;: &quot;&lt;message for the user&gt;&quot; }</code> with one of these statuses:</p>
+<div class="table-wrap"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td>404</td><td>Not pairing right now</td></tr><tr><td>410</td><td>Code expired</td></tr><tr><td>423</td><td>Too many tries, a new code is shown</td></tr><tr><td>403</td><td>Wrong confirmation</td></tr></tbody></table></div>
+<h2 id="the-phones-key-on-the-pc">The phone&#x27;s key on the PC<a class="docs-anchor" href="#the-phones-key-on-the-pc" aria-label="Link to The phone&#x27;s key on the PC">#</a></h2>
+<p>Write one line per phone. Pairing the same phone again replaces its line, and the comment identifies it:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>text</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>command=&quot;internal-sftp&quot;,restrict,port-forwarding,permitopen=&quot;127.0.0.1:1244&quot;,permitopen=&quot;127.0.0.1:1245&quot; ecdsa-sha2-nistp256 AAAA… intelli-phone:&lt;phoneId&gt;</code></pre></div>
+<p>What this line allows, tested with OpenSSH 10.5:</p>
+<ul><li>SFTP works, which the phone uses to read the token.</li><li><code>-L</code> to the two permitted ports works.</li><li>A shell or any other command gets &quot;This service allows sftp connections only&quot;.</li><li>A tunnel to any other port is refused.</li></ul>
+<p><strong>Allow terminal from phone</strong> (setting on the PC, off by default): when it&#x27;s on, the line has no <code>command=&quot;internal-sftp&quot;</code>, so the phone can open a shell:</p>
+<div class="docs-code-block"><div class="docs-code-head"><span>text</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>restrict,port-forwarding,pty,permitopen=&quot;127.0.0.1:1244&quot;,permitopen=&quot;127.0.0.1:1245&quot; ecdsa-sha2-nistp256 AAAA… intelli-phone:&lt;phoneId&gt;</code></pre></div>
+<p>At every connect the phone runs <code>echo intelli-shell-ok</code>. If that answers, the app&#x27;s terminal and Run configurations open on the PC, over SSH with tmux, like Server mode. If not, they run in the phone&#x27;s own terminal. Changing the setting rewrites the phone&#x27;s line; the phone notices at its next connect.</p>
+<p>Where the line goes:</p>
+<ul><li><strong>Linux and macOS:</strong> <code>~/.ssh/authorized_keys</code>.</li><li><strong>Windows:</strong> for an admin account, <code>C:\ProgramData\ssh\administrators_authorized_keys</code>, which needs one UAC prompt and the right file permissions. Otherwise <code>%USERPROFILE%\.ssh\authorized_keys</code>.</li></ul>
+<p><strong>Phones allowed</strong> (setting on the PC):</p>
+<ul><li><strong>One phone</strong> (default): pairing a new phone replaces the old phone&#x27;s line, after the user confirms.</li><li><strong>Several phones:</strong> each phone keeps its own line.</li></ul>
+<p><strong>Remove</strong> deletes the phone&#x27;s line and restarts the bridge with a new token. That ends a phone that is connected at that moment.</p>
+<h2 id="the-token">The token<a class="docs-anchor" href="#the-token" aria-label="Link to The token">#</a></h2>
+<p>The phone reads <code>.intelli_bridge/csrf_token.txt</code> relative to the SSH home, over SFTP, at every connect. It falls back to <code>cat ~/…</code> or <code>type %USERPROFILE%\…</code>. The token from pairing is only used when both fail.</p>
+<h2 id="claude-subagents">Claude subagents<a class="docs-anchor" href="#claude-subagents" aria-label="Link to Claude subagents">#</a></h2>
+<p>The two bridges list subagents differently, and the phone understands both:</p>
+<ul><li><strong>App&#x27;s bridge:</strong> each subagent run is a read-only chat of its own, <code>agent-&lt;id&gt;</code>, with <code>subagent</code>, <code>parent_id</code> and <code>agent_type</code> in <code>/api/claude/sessions</code>, and history at <code>/sessions/agent-&lt;id&gt;/history</code>.</li><li><strong>VS Code&#x27;s bridge:</strong> each chat has a <code>subagents</code> array in <code>/api/claude/sessions</code>, and history is at <code>/sessions/&lt;chat&gt;/subagents/&lt;agent&gt;/history</code>. The phone turns each run into an <code>agent-&lt;id&gt;</code> entry (<code>ClaudeBridgeClient.expandSubagentRuns</code>).</li></ul>
+<h2 id="agy">AGY<a class="docs-anchor" href="#agy" aria-label="Link to AGY">#</a></h2>
+<p>VS Code runs the standard agy, which isn&#x27;t patched like the phone&#x27;s. While a PC is in use, the phone also sends <code>x-codeium-csrf-token: &lt;csrf&gt;</code> next to its own token-framed header.</p>
+<h2 id="test-mock">Test mock<a class="docs-anchor" href="#test-mock" aria-label="Link to Test mock">#</a></h2>
+<p><code>docs/connect-to-pc-mock-server.mjs</code> is a test-only PC side used to test the phone (run with <code>node connect-to-pc-mock-server.mjs &lt;dir with sshd host keys and authorized_keys&gt;</code>):</p>
+<ul><li>It binds to <code>127.0.0.1</code> and is reached from the phone through <code>adb reverse</code>.</li><li>It uses a throwaway sshd on port 2222 with its own <code>authorized_keys</code>.</li><li>The VS Code extension should reproduce its crypto exactly.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../remote-server/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Running AntiTox Code on a Server (VPS)</span></a><a class="docs-pager-card next" href="../settings-reference/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Complete Settings Reference</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#overview">Overview</a></li><li><a href="#mdns-announcement">mDNS announcement</a></li><li><a href="#crypto-spake2-finite-field">Crypto (SPAKE2, finite field)</a></li><li><a href="#http-api-pairing-port-json">HTTP API (pairing port, JSON)</a></li><li><a href="#the-phones-key-on-the-pc">The phone&#x27;s key on the PC</a></li><li><a href="#the-token">The token</a></li><li><a href="#claude-subagents">Claude subagents</a></li><li><a href="#agy">AGY</a></li><li><a href="#test-mock">Test mock</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

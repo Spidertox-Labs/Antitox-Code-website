@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Chat &amp; AI Conversations — AntiTox Code Docs</title>
+  <meta name="description" content="Use native AI chat in AntiTox Code: history drawer, attachments, voice input, tool approval cards, diffs, and slash commands.">
+  <meta name="keywords" content="AntiTox Code chat, AI coding chat Android, slash commands, tool approvals">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/chat-and-conversations/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/chat-and-conversations/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Chat &amp; AI Conversations — AntiTox Code Docs">
+  <meta property="og:description" content="Use native AI chat in AntiTox Code: history drawer, attachments, voice input, tool approval cards, diffs, and slash commands.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chat &amp; AI Conversations — AntiTox Code Docs">
+  <meta name="twitter:description" content="Use native AI chat in AntiTox Code: history drawer, attachments, voice input, tool approval cards, diffs, and slash commands.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Chat & AI Conversations",
+      "name": "Chat & AI Conversations — AntiTox Code Docs",
+      "description": "Use native AI chat in AntiTox Code: history drawer, attachments, voice input, tool approval cards, diffs, and slash commands.",
+      "url": "https://antitox-code.pages.dev/docs/chat-and-conversations/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/chat-and-conversations/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chat & AI Conversations",
+          "item": "https://antitox-code.pages.dev/docs/chat-and-conversations/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Chat &amp; AI Conversations</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/" class="active">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Chat &amp; AI Conversations</span>
+      </nav>
+      <div class="docs-section-kicker">Getting Started</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>9 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/02-chat-and-ai-conversations.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-understanding-the-chat-screen-layout-controls">💬 1. Understanding the Chat Screen Layout &amp; Controls</a></li><li><a href="#2-the-chat-history-drawer">🗂️ 2. The Chat History Drawer</a></li><li><a href="#3-input-bar-messages-attachments-voice">✍️ 3. Input Bar: Messages, Attachments &amp; Voice</a></li><li><a href="#4-message-bubble-actions-controls">💬 4. Message Bubble Actions &amp; Controls</a></li><li><a href="#5-special-feed-elements-tool-calls-choices-approvals">🧠 5. Special Feed Elements: Tool Calls, Choices &amp; Approvals</a></li><li><a href="#6-slash-commands">⚡ 6. Slash Commands (/)</a></li><li><a href="#troubleshooting-chat-issues">🛠️ Troubleshooting Chat Issues</a></li></ul></details><h1 id="02-chat-ai-conversations">02 — Chat &amp; AI Conversations</h1>
+<p>The <strong>Chat Screen</strong> is your primary workspace for talking to AI agents, asking questions, giving coding instructions, reviewing work, and seeing what actions the AI is performing.</p>
+<hr>
+<h2 id="1-understanding-the-chat-screen-layout-controls">💬 1. Understanding the Chat Screen Layout &amp; Controls<a class="docs-anchor" href="#1-understanding-the-chat-screen-layout-controls" aria-label="Link to 💬 1. Understanding the Chat Screen Layout &amp; Controls">#</a></h2>
+<p>When you are on the Chat screen, you will see:</p>
+<ol><li><strong>Top Bar</strong>:<ul><li><strong>Drawer Icon (☰)</strong>: Opens your chat history drawer, search, previous conversations, and session manager.</li><li><strong>New Chat</strong>: Tap the <code>+</code> icon or tap <strong>New Chat</strong> to start a clean session with fresh context.</li><li><strong>Choose project</strong>: Tap the folder icon (<strong>Choose project</strong>) to open the workspace folder browser (<strong>Choose the project folder</strong>). This tells the AI which folder on your phone or server contains your code.</li><li><strong>Agent Selector</strong>: A pill at the top allowing you to switch between <strong>Antigravity</strong>, <strong>Claude Code</strong>, or <strong>OpenCode</strong>.</li><li><strong>Model Selector</strong>: Displays the currently selected model. Tapping it opens the Model Selector bottom sheet with live quotas and thinking effort levels.</li><li><strong>Minimize to Bubble</strong>: Tap the bubble icon in the top bar to shrink AntiTox Code into a floating Android overlay window (<code>FloatingChatActivity</code>), letting you chat while using other apps.</li><li><strong>Chat Telemetry &amp; Tokens</strong>: Tap the info / telemetry icon to view token usage, latency, and context window limits.</li></ul></li><li><strong>System Status Banners</strong>:<ul><li><strong>Antigravity Disconnected</strong>: Displays at the top if the connection to the AGY Hub is lost, alongside an automatic reconnection indicator (<em>&quot;Connecting to Antigravity...&quot;</em>).</li><li><strong>Account Verification Required</strong>: Displays if your account session needs re-authentication.</li></ul></li><li><strong>Conversation Stream</strong>: The feed displaying your messages and the AI&#x27;s replies.<ul><li><strong>Floating Scroll Button</strong>: A floating pill appears when scrolling through long chats, labeled <strong>Jump to Bottom</strong> (down arrow) or <strong>Jump to Top</strong> (up arrow) to navigate instantly.</li></ul></li><li><strong>Chat Input Bar</strong>: The bottom area where you type messages, attach files, record voice notes, or speak with live dictation.</li></ol>
+<hr>
+<h2 id="2-the-chat-history-drawer">🗂️ 2. The Chat History Drawer<a class="docs-anchor" href="#2-the-chat-history-drawer" aria-label="Link to 🗂️ 2. The Chat History Drawer">#</a></h2>
+<p>Tapping the <strong>Menu Icon (☰)</strong> in the top-left corner slides out the Chat History Drawer:</p>
+<ul><li><strong>New Chat</strong>: Starts a clean conversation with a fresh context.</li><li><strong>Search Conversations</strong>: The search input field displays the placeholder <strong>&quot;Search by title, topic, or model...&quot;</strong>. Filter chips include <strong>&quot;All&quot;</strong>, agent chips, and workspace tags.</li><li><strong>Active CLI Process Dialog</strong>:<ul><li>When a chat has a live Antigravity CLI process active in the background, a green status pill appears. Tapping it opens the <strong>Active CLI Process</strong> dialog:<ul><li><em>&quot;A live Antigravity CLI process is running in the background for this chat:&quot;</em></li><li>Details displayed: <strong>PID: &lt;pid&gt;</strong>, <strong>Model: &lt;model&gt;</strong>, <strong>Uptime: &lt;n&gt;s</strong>, and state <strong>&quot;RUNNING&quot;</strong>.</li><li>Buttons: <strong>Terminate &amp; Free RAM</strong> (shows confirmation <em>&quot;Terminate this instance to immediately free RAM?&quot;</em>) and <strong>Keep Running</strong>.</li></ul></li></ul></li><li><strong>Conversation List</strong>: Past chats are grouped into chronological categories: <strong>&quot;Today&quot;</strong>, <strong>&quot;Past 7d&quot;</strong>, and <strong>&quot;Past 30d&quot;</strong>.<ul><li>Empty states: <em>&quot;No chats in this category.&quot;</em> (when a date section is empty) or <em>&quot;No chats found matching \&quot;...\&quot;&quot;</em> (when search yields no matches).</li><li>You can also toggle <strong>Group by Workspace</strong> to organize chats by project directory.</li></ul></li><li><strong>Conversation Overflow Menu (⋮)</strong>:<ul><li><strong>Fork Conversation</strong>: Branches the conversation from that exact point, allowing you to try an alternative approach without losing earlier history.</li><li><strong>Rename chat</strong>: Opens a dialog to edit the conversation title.</li><li><strong>Copy Conversation ID</strong>: Copies the internal session identifier to your clipboard.</li><li><strong>Export Markdown (.md)</strong>: Saves the chat messages and code blocks as a standard markdown file.</li><li><strong>Export Standalone HTML</strong>: Generates a self-contained, beautifully styled HTML document you can open in any browser.</li><li><strong>Share</strong>: Bundles the session into an interactive replay package (shows toast: <em>&quot;Preparing .intelli share...&quot;</em>).</li><li><strong>Delete Conversation</strong>: Opens the <em>&quot;Delete Conversation?&quot;</em> confirmation dialog to permanently remove the chat.</li></ul></li><li><strong>Bottom Drawer Bar</strong>:<ul><li>👤 <strong>Accounts</strong>: Shows who is signed in for each agent, current subscription tier, and sign-in status.</li><li>⚙️ <strong>Settings</strong>: Opens the main app settings.</li></ul></li></ul>
+<hr>
+<h2 id="3-input-bar-messages-attachments-voice">✍️ 3. Input Bar: Messages, Attachments &amp; Voice<a class="docs-anchor" href="#3-input-bar-messages-attachments-voice" aria-label="Link to ✍️ 3. Input Bar: Messages, Attachments &amp; Voice">#</a></h2>
+<p>The bottom input bar is packed with productivity controls:</p>
+<h3 id="a-typing-and-prompt-placeholders">A. Typing and Prompt Placeholders<a class="docs-anchor" href="#a-typing-and-prompt-placeholders" aria-label="Link to A. Typing and Prompt Placeholders">#</a></h3>
+<ul><li><strong>Reply Quote</strong>: The input box displays <strong>Reply to [Model]...</strong> (e.g. <em>&quot;Reply to Gemini...&quot;</em> or <em>&quot;Reply to Claude...&quot;</em>).</li><li>Type your prompt and press the <strong>Send</strong> button (arrow icon on the right).</li><li>When the agent is responding, the send button transforms into a <strong>Red Square (Stop button)</strong>. Tap it anytime to immediately abort generation.</li></ul>
+<h3 id="b-attachments-add-attachments">B. Attachments (<code>Add attachments</code>)<a class="docs-anchor" href="#b-attachments-add-attachments" aria-label="Link to B. Attachments (Add attachments)">#</a></h3>
+<p>Tap the paperclip icon (<strong>Add attachments</strong>) to open the bottom sheet titled <strong>Add to Chat</strong>:</p>
+<ul><li><strong>Photo / Image</strong>: <em>&quot;Attach an image for multimodal vision &amp; analysis&quot;</em> — opens device image picker for screenshots, photos, and UI diagrams.</li><li><strong>Document / File</strong>: <em>&quot;Attach a PDF, text, or binary file from your device&quot;</em> — opens device file picker for documents, code files, logs, and PDFs.</li><li><strong>Attachment Preview Strip</strong>: Selected attachments appear as cards above the input bar:<ul><li>Tap any card (<strong>Open [name]</strong>) to preview its contents.</li><li>Tap the cross button (<strong>Remove</strong>) on a card to detach it before sending.</li></ul></li></ul>
+<h3 id="c-voice-input-voice-notes-vs-transcription">C. Voice Input: Voice Notes vs. Transcription<a class="docs-anchor" href="#c-voice-input-voice-notes-vs-transcription" aria-label="Link to C. Voice Input: Voice Notes vs. Transcription">#</a></h3>
+<p>The microphone button automatically adapts its behavior based on which agent you are currently chatting with (the mode follows the active agent):</p>
+<ol><li><strong>Claude Chats (<code>Record and transcribe</code>)</strong>:<ul><li>In Claude Code chats, the microphone button has <code>contentDescription=&quot;Record and transcribe&quot;</code>.</li><li>Tapping it records your speech and automatically transcribes it into text directly in the input box so you can review or edit before sending.</li></ul></li><li><strong>Antigravity &amp; OpenCode Chats (<code>Record voice note</code>)</strong>:<ul><li>In Antigravity and OpenCode chats, the microphone button has <code>contentDescription=&quot;Record voice note&quot;</code>.</li><li>Tapping it opens the audio recording bar with a duration timer and controls from <code>ChatInputBar.kt</code>:<ul><li><strong>Pause</strong> / <strong>Resume</strong>: Temporarily pause or resume audio capture.</li><li><strong>Cancel recording</strong>: Discards the recorded audio.</li><li><strong>Send voice note</strong>: Sends the recorded audio note directly into the chat.</li><li><strong>Stop &amp; Attach</strong>: Finishes recording and attaches the audio file above the input bar, allowing you to add accompanying typed text before sending.</li></ul></li></ul></li><li><strong>Live Dictation (Speech-to-Text)</strong>:<ul><li>When dictation is running, a banner above the input displays <em>&quot;Listening... Speak now&quot;</em>.</li><li>Tap <strong>Pause</strong> to hold recording (<em>&quot;Dictation paused (tap resume to speak)&quot;</em>), <strong>Resume</strong> to continue, or <strong>Stop</strong> (<strong>Stop Dictation</strong>) when finished.</li><li>If no speech was detected, the banner shows <em>&quot;No speech recognized&quot;</em>.</li></ul></li></ol>
+<hr>
+<h2 id="4-message-bubble-actions-controls">💬 4. Message Bubble Actions &amp; Controls<a class="docs-anchor" href="#4-message-bubble-actions-controls" aria-label="Link to 💬 4. Message Bubble Actions &amp; Controls">#</a></h2>
+<p>Every message bubble in the conversation stream provides interactive tools:</p>
+<h3 id="user-message-actions">User Message Actions:<a class="docs-anchor" href="#user-message-actions" aria-label="Link to User Message Actions:">#</a></h3>
+<ul><li><strong>Edit prompt</strong>: Tap the edit pencil icon on your prompt. The <strong>Edit Message?</strong> dialog opens, allowing you to edit the original text and optionally add: <em>&quot;Explain why or give new instructions to AI (optional):&quot;</em>.</li><li><strong>Retry prompt</strong>: Tap the retry icon to re-send your message to the agent immediately.</li><li><strong>Copy message</strong>: Copies your prompt text to the clipboard (labeled <code>&quot;Copied Prompt&quot;</code>, displays toast <em>&quot;Copied prompt&quot;</em>).</li></ul>
+<h3 id="assistant-message-actions">Assistant Message Actions:<a class="docs-anchor" href="#assistant-message-actions" aria-label="Link to Assistant Message Actions:">#</a></h3>
+<ul><li><strong>Copy message</strong>: Tap the copy icon to copy the AI&#x27;s reply to the clipboard (labeled <code>&quot;Copied Response&quot;</code>, displays toast <em>&quot;Copied response&quot;</em>).</li><li><strong>Select text</strong>: Tap the select text icon to open the <strong>Select text</strong> sheet. This lets you highlight and copy specific sentences or paragraphs rather than the whole response.</li><li><strong>Regenerate response</strong>: Tap the refresh icon. The dialog prompts: <strong>Regenerate response?</strong> (<em>&quot;The conversation from this point on will be replaced with a new answer.&quot;</em>). Confirming discards later turns and re-runs the turn with the active model.</li><li><strong>Show Details / Show less</strong>: For lengthy responses, tool calls, and thinking processes:<ul><li>Tap <strong>Show Details ▼</strong> to expand full logs, stdout, stderr, and reasoning traces.</li><li>Tap <strong>Hide ▲</strong> (or <strong>Show less ▲</strong>) to collapse them back to a tidy view.</li></ul></li></ul>
+<hr>
+<h2 id="5-special-feed-elements-tool-calls-choices-approvals">🧠 5. Special Feed Elements: Tool Calls, Choices &amp; Approvals<a class="docs-anchor" href="#5-special-feed-elements-tool-calls-choices-approvals" aria-label="Link to 🧠 5. Special Feed Elements: Tool Calls, Choices &amp; Approvals">#</a></h2>
+<p>When an AI agent is working on your request, several special visual elements may appear in the conversation stream:</p>
+<h3 id="1-the-thinking-accordion">1. The &quot;Thinking&quot; Accordion<a class="docs-anchor" href="#1-the-thinking-accordion" aria-label="Link to 1. The &quot;Thinking&quot; Accordion">#</a></h3>
+<p>Models with extended reasoning do internal brainstorming before answering:</p>
+<ul><li><strong>What it looks like</strong>: A collapsible row labeled <strong>&quot;Thinking...&quot;</strong> while streaming, and <strong>&quot;Thought for [time]&quot;</strong> when finished.</li><li><strong>How to use it</strong>: Tap anywhere on the row to expand it and read the exact chain of thought. Tap again to collapse it.</li></ul>
+<h3 id="2-tool-call-cards-agenttoolcallcard">2. Tool Call Cards (<code>AgentToolCallCard</code>)<a class="docs-anchor" href="#2-tool-call-cards-agenttoolcallcard" aria-label="Link to 2. Tool Call Cards (AgentToolCallCard)">#</a></h3>
+<p>When the AI agent performs actions on your phone (terminal commands, file edits, web searches):</p>
+<ul><li>Displays the tool name (e.g. <code>pnpm install</code>, <code>write_to_file</code>).</li><li>Expand the card to inspect parameters and execution output.</li></ul>
+<h3 id="3-approval-cards-pendingapproval">3. Approval Cards (<code>PENDING_APPROVAL</code>)<a class="docs-anchor" href="#3-approval-cards-pendingapproval" aria-label="Link to 3. Approval Cards (PENDINGAPPROVAL)">#</a></h3>
+<p>When the app is set to ask before running commands, or when the agent asks for approval:</p>
+<ul><li>When the agent attempts an action that requires confirmation, execution pauses and an approval card appears.</li><li>Review the proposed command or file diff, then tap <strong>Approve</strong> to proceed or <strong>Deny</strong> to cancel.</li></ul>
+<h3 id="4-interactive-questionnaires-choicequestionnairecard">4. Interactive Questionnaires (<code>ChoiceQuestionnaireCard</code>)<a class="docs-anchor" href="#4-interactive-questionnaires-choicequestionnairecard" aria-label="Link to 4. Interactive Questionnaires (ChoiceQuestionnaireCard)">#</a></h3>
+<p>When an agent invokes <code>ask_question</code>:</p>
+<ul><li>Renders an interactive questionnaire card with selectable choice pills or checkboxes, plus a write-in field.</li><li>Tap your answer and tap <strong>Submit</strong>. The card answers the agent automatically.</li></ul>
+<h3 id="5-plan-mode-claude-code">5. Plan Mode (Claude Code)<a class="docs-anchor" href="#5-plan-mode-claude-code" aria-label="Link to 5. Plan Mode (Claude Code)">#</a></h3>
+<p>When Claude Code enters planning mode:</p>
+<ul><li>The UI displays the plan status and tools like <code>ExitPlanMode</code>.</li><li>Once the plan is reviewed, tap <strong>Finish</strong> to exit plan mode and begin implementation.</li></ul>
+<h3 id="6-queued-messages-card">6. Queued Messages Card<a class="docs-anchor" href="#6-queued-messages-card" aria-label="Link to 6. Queued Messages Card">#</a></h3>
+<p>If you type and send a message while the agent is busy working:</p>
+<ul><li>Your message is placed in the <strong>Queued Messages Card</strong> at the bottom of the feed.</li><li>The agent will automatically consume and address your message as soon as the current step finishes.</li></ul>
+<hr>
+<h2 id="6-slash-commands">⚡ 6. Slash Commands (<code>/</code>)<a class="docs-anchor" href="#6-slash-commands" aria-label="Link to ⚡ 6. Slash Commands (/)">#</a></h2>
+<p>Whenever you type a forward slash (<code>/</code>) into the chat input bar, an auto-complete popup list appears:</p>
+<ul><li><code>/plan</code> — Instructs the agent to break down your task into a detailed step-by-step implementation plan before making changes.</li><li><code>/goal</code> — Tells the agent to work autonomously without stopping until the task is completely finished and verified.</li><li><code>/grill-me</code> — Asks the agent to interview you with clarifying questions to make sure all project details are crystal clear.</li><li><code>/boost</code> — Activates maximum reasoning effort for tricky algorithmic or debugging problems.</li><li><code>/learn</code> — Teaches the agent a specific rule or convention you want it to remember for future chats.</li></ul>
+<hr>
+<h2 id="troubleshooting-chat-issues">🛠️ Troubleshooting Chat Issues<a class="docs-anchor" href="#troubleshooting-chat-issues" aria-label="Link to 🛠️ Troubleshooting Chat Issues">#</a></h2>
+<h3 id="symptom-live-dictation-hears-nothing-or-shows-no-speech-recognized">❌ Symptom: Live dictation hears nothing or shows &quot;No speech recognized&quot;.<a class="docs-anchor" href="#symptom-live-dictation-hears-nothing-or-shows-no-speech-recognized" aria-label="Link to ❌ Symptom: Live dictation hears nothing or shows &quot;No speech recognized&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check microphone permission and ensure dictation is not paused.</li><li><strong>How to fix</strong>:<ol><li>Grant microphone permission in Android <strong>Settings → Apps → AntiTox Code → Permissions → Microphone</strong>.</li><li>If the banner shows <em>&quot;Dictation paused (tap resume to speak)&quot;</em>, tap the <strong>Resume</strong> button.</li><li>Speak close to the phone microphone and avoid noisy background environments.</li></ol></li></ul>
+<h3 id="symptom-voice-note-recording-fails-or-cannot-send">❌ Symptom: Voice note recording fails or cannot send.<a class="docs-anchor" href="#symptom-voice-note-recording-fails-or-cannot-send" aria-label="Link to ❌ Symptom: Voice note recording fails or cannot send.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if audio recording was cancelled or storage is full.</li><li><strong>How to fix</strong>:<ol><li>Ensure you tap <strong>Send voice note</strong> or <strong>Stop &amp; Attach</strong> rather than <strong>Cancel recording</strong>.</li><li>Ensure the app has storage access to save the temporary <code>.m4a</code> audio file.</li></ol></li></ul>
+<h3 id="symptom-regenerate-response-behaves-oddly-or-duplicates-answers">❌ Symptom: Regenerate response behaves oddly or duplicates answers.<a class="docs-anchor" href="#symptom-regenerate-response-behaves-oddly-or-duplicates-answers" aria-label="Link to ❌ Symptom: Regenerate response behaves oddly or duplicates answers.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if you regenerated from an earlier message in the conversation.</li><li><strong>How to fix</strong>: Regenerating removes all messages <em>after</em> that turn and generates a fresh answer. If you want to keep the old branch, use <strong>Fork Conversation</strong> from the drawer menu first!</li></ul>
+<h3 id="symptom-the-ai-is-stuck-waiting-and-wont-proceed">❌ Symptom: The AI is stuck waiting and won&#x27;t proceed.<a class="docs-anchor" href="#symptom-the-ai-is-stuck-waiting-and-wont-proceed" aria-label="Link to ❌ Symptom: The AI is stuck waiting and won&#x27;t proceed.">#</a></h3>
+<ul><li><strong>What to check</strong>: Look through the chat feed for a <strong>PENDING_APPROVAL</strong> card or an interactive questionnaire.</li><li><strong>How to fix</strong>: The AI cannot proceed until you tap <strong>Approve</strong> on the tool card or select an option on the choice questionnaire. If no card is visible, tap the red <strong>Stop button</strong> to interrupt the agent.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../getting-started/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Getting Started &amp; First Launch</span></a><a class="docs-pager-card next" href="../agents-and-models/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">AI Agents &amp; Models</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-understanding-the-chat-screen-layout-controls">💬 1. Understanding the Chat Screen Layout &amp; Controls</a></li><li><a href="#2-the-chat-history-drawer">🗂️ 2. The Chat History Drawer</a></li><li><a href="#3-input-bar-messages-attachments-voice">✍️ 3. Input Bar: Messages, Attachments &amp; Voice</a></li><li><a href="#4-message-bubble-actions-controls">💬 4. Message Bubble Actions &amp; Controls</a></li><li><a href="#5-special-feed-elements-tool-calls-choices-approvals">🧠 5. Special Feed Elements: Tool Calls, Choices &amp; Approvals</a></li><li><a href="#6-slash-commands">⚡ 6. Slash Commands (/)</a></li><li><a href="#troubleshooting-chat-issues">🛠️ Troubleshooting Chat Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

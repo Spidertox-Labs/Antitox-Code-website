@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Edith Voice Assistant (Full Guide) — AntiTox Code Docs</title>
+  <meta name="description" content="Deep dive into Edith wake phrases, background task delegation, spoken tool-approval policies, TTS/STT setup, and privacy notes.">
+  <meta name="keywords" content="Edith full guide, wake phrases Android, spoken approvals AI agent">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/edith/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/edith/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Edith Voice Assistant (Full Guide) — AntiTox Code Docs">
+  <meta property="og:description" content="Deep dive into Edith wake phrases, background task delegation, spoken tool-approval policies, TTS/STT setup, and privacy notes.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Edith Voice Assistant (Full Guide) — AntiTox Code Docs">
+  <meta name="twitter:description" content="Deep dive into Edith wake phrases, background task delegation, spoken tool-approval policies, TTS/STT setup, and privacy notes.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Edith Voice Assistant (Full Guide)",
+      "name": "Edith Voice Assistant (Full Guide) — AntiTox Code Docs",
+      "description": "Deep dive into Edith wake phrases, background task delegation, spoken tool-approval policies, TTS/STT setup, and privacy notes.",
+      "url": "https://antitox-code.pages.dev/docs/edith/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/edith/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Edith Voice Assistant (Full Guide)",
+          "item": "https://antitox-code.pages.dev/docs/edith/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Edith Voice Assistant (Full Guide)</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/" class="active">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Edith Voice Assistant (Full Guide)</span>
+      </nav>
+      <div class="docs-section-kicker">Deep Technical Guides</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>18 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/edith.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-quick-start">1. Quick start</a></li><li><a href="#2-waking-edith">2. Waking Edith</a></li><li><a href="#3-sending-what-you-said">3. Sending what you said</a></li><li><a href="#4-when-edith-listens-again">4. When Edith listens again</a></li><li><a href="#5-talking-near-other-people">5. Talking near other people</a></li><li><a href="#6-things-edith-does-instantly">6. Things Edith does instantly</a></li><li><a href="#7-what-you-can-ask">7. What you can ask</a></li><li><a href="#8-tasks-edith-as-your-manager">8. Tasks: Edith as your manager</a></li><li><a href="#9-approvals-by-voice">9. Approvals by voice</a></li><li><a href="#10-voice-and-quiet-mode">10. Voice and quiet mode</a></li><li><a href="#11-personality-and-notes-about-you">11. Personality and notes about you</a></li><li><a href="#12-the-orb-the-card-and-the-panel">12. The orb, the card and the panel</a></li><li><a href="#13-the-edith-chat">13. The Edith chat</a></li><li><a href="#14-all-settings">14. All settings</a></li><li><a href="#15-how-it-works">15. How it works</a></li><li><a href="#16-troubleshooting">16. Troubleshooting</a></li><li><a href="#17-privacy">17. Privacy</a></li></ul></details><h1 id="edith-the-voice-assistant-of-antitox-code">Edith: the voice assistant of AntiTox Code</h1>
+<p>Edith lets you use AntiTox Code by voice, hands-free. Talk to it while you cook, walk or drive, and it opens your projects and files, answers questions, starts and watches long jobs for you, reads approvals out loud, changes settings and themes, and tells you how the app works.</p>
+<p>Edith is not a separate AI. It runs on the agent you already use, <strong>Claude Code</strong> or <strong>Antigravity</strong>, in a hidden chat of its own, and controls the app through a built-in MCP server called <code>edith_mcp</code>. It controls <strong>AntiTox Code only</strong>, not the rest of your phone (that is what the separate Android MCP is for).</p>
+<p>Edith is <strong>off by default</strong>. Nothing listens until you turn it on.</p>
+<hr>
+<h2 id="contents">Contents<a class="docs-anchor" href="#contents" aria-label="Link to Contents">#</a></h2>
+<ol><li><a href="#1-quick-start">Quick start</a></li><li><a href="#2-waking-edith">Waking Edith</a></li><li><a href="#3-sending-what-you-said">Sending what you said</a></li><li><a href="#4-when-edith-listens-again">When Edith listens again</a></li><li><a href="#5-talking-near-other-people">Talking near other people</a></li><li><a href="#6-things-edith-does-instantly">Things Edith does instantly</a></li><li><a href="#7-what-you-can-ask">What you can ask</a></li><li><a href="#8-tasks-edith-as-your-manager">Tasks: Edith as your manager</a></li><li><a href="#9-approvals-by-voice">Approvals by voice</a></li><li><a href="#10-voice-and-quiet-mode">Voice and quiet mode</a></li><li><a href="#11-personality-and-notes-about-you">Personality and notes about you</a></li><li><a href="#12-the-orb-the-card-and-the-panel">The orb, the card and the panel</a></li><li><a href="#13-the-edith-chat">The Edith chat</a></li><li><a href="#14-all-settings">All settings</a></li><li><a href="#15-how-it-works">How it works</a></li><li><a href="#16-troubleshooting">Troubleshooting</a></li><li><a href="#17-privacy">Privacy</a></li></ol>
+<hr>
+<h2 id="1-quick-start">1. Quick start<a class="docs-anchor" href="#1-quick-start" aria-label="Link to 1. Quick start">#</a></h2>
+<ol><li>Open <strong>Settings → Edith</strong> and switch on <strong>Turn on Edith</strong>.</li><li>Under <strong>Which agent runs Edith</strong>, pick <strong>Claude Code</strong> or <strong>Antigravity</strong>, and optionally a model. A fast model feels best for voice: Edith hands big jobs to separate task chats anyway.</li><li>Work through the <strong>Setup</strong> card:<ul><li><strong>Add the Edith MCP server</strong> (required). These are the tools Edith controls the app with.</li><li><strong>Let Edith&#x27;s tools run without asking</strong> (Claude Code only). Otherwise every spoken answer would need an approval.</li><li><strong>Allow the microphone.</strong></li><li><strong>Install the Edith skill</strong> (optional). The full guide is already sent with the first message of every Edith chat.</li></ul></li><li>A small orb appears on the edge of the screen. <strong>Tap it and talk.</strong> End with <strong>&quot;send it&quot;</strong> or tap <strong>Send</strong>.</li></ol>
+<p>To use Edith with the screen off, turn on <strong>Hands-free mode</strong> (section 2).</p>
+<hr>
+<h2 id="2-waking-edith">2. Waking Edith<a class="docs-anchor" href="#2-waking-edith" aria-label="Link to 2. Waking Edith">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Trigger</th><th>How</th><th>Notes</th></tr></thead><tbody><tr><td><strong>The orb</strong></td><td>Tap the orb on the edge of the screen.</td><td>Long-press it to open the Edith panel.</td></tr><tr><td><strong>Quick Settings tile</strong></td><td>Pull down the notification shade, edit the tiles, add <strong>Edith</strong>. Tap it to talk.</td><td>Works from any app. With hands-free on, it starts listening right away; otherwise it opens AntiTox Code and listens.</td></tr><tr><td><strong>Notification</strong></td><td>With hands-free on, the Edith notification has <strong>Talk / Send / Stop</strong>.</td><td></td></tr><tr><td><strong>Headset or Bluetooth button</strong></td><td>One press talks (or sends while listening); two presses stop.</td><td>Needs hands-free mode. Works while no music app has taken the media button.</td></tr><tr><td><strong>Wake phrase</strong></td><td>Say &quot;Hey Edith&quot; (or your own phrases).</td><td>Needs hands-free mode and <strong>Trigger: Wake phrase too</strong>.</td></tr></tbody></table></div>
+<p><strong>Hands-free mode</strong> (Settings → Edith → Waking Edith) keeps a small microphone service running, so the wake phrase and the headset button work with the screen off or another app open. A notification shows what Edith is doing and how many tasks are running.</p>
+<p><strong>Wake phrase options</strong></p>
+<ul><li>Several phrases, separated by commas: <code>hey edith, ok edith</code>.</li><li><strong>Whole phrase</strong> (default) or <strong>The name alone</strong> (&quot;Edith, open my project&quot;).</li><li>Common mishearings of &quot;Edith&quot; count too (edis, edth, adith, idith, edeth…).</li><li>Say it together with the request: &quot;Hey Edith, what&#x27;s running?&quot; starts right away.</li><li>The wake phrase uses Android&#x27;s speech recognizer continuously, which costs battery.</li></ul>
+<hr>
+<h2 id="3-sending-what-you-said">3. Sending what you said<a class="docs-anchor" href="#3-sending-what-you-said" aria-label="Link to 3. Sending what you said">#</a></h2>
+<p>By default <strong>nothing is sent while you pause to think</strong>. You decide when Edith gets your words:</p>
+<ul><li><strong>Say a send phrase at the end:</strong> &quot;open the intelli project, <strong>send it</strong>&quot;.</li><li><strong>Tap Send</strong> on the card, press the headset button, or use <strong>Send</strong> in the notification.</li><li>Or switch on <strong>Send automatically when I pause</strong>.</li></ul>
+<h3 id="send-phrases">Send phrases<a class="docs-anchor" href="#send-phrases" aria-label="Link to Send phrases">#</a></h3>
+<p>End with one of these and your message is sent at once (the phrase itself is not sent):</p>
+<blockquote><p>send it · send it now · send now · send this · send that · send the message · go ahead and send · send it edith · edith send · that&#x27;s it send it · send · over · do it · that&#x27;s it · send kar do · send kardo · bhej do · bhejo · bhej de</p></blockquote>
+<h3 id="cancel-phrases">Cancel phrases<a class="docs-anchor" href="#cancel-phrases" aria-label="Link to Cancel phrases">#</a></h3>
+<p>End with one of these and nothing is sent:</p>
+<blockquote><p>cancel that · cancel this · cancel the message · scratch that · never mind · nevermind · forget it · forget that · don&#x27;t send · don&#x27;t send it · do not send · do not send it · rehne do · chhod do · chod do · mat bhejo · cancel kar do</p></blockquote>
+<p>Both lists are yours. In <strong>Settings → Edith → Listening and sending</strong> you can remove any phrase (tap ×), add a word or a whole sentence, or reset to the defaults. You can also ask Edith to change them: &quot;add &#x27;chalo bhejo&#x27; as a send phrase&quot;.</p>
+<h3 id="how-edith-avoids-mistakes">How Edith avoids mistakes<a class="docs-anchor" href="#how-edith-avoids-mistakes" aria-label="Link to How Edith avoids mistakes">#</a></h3>
+<p>A phrase only counts when it really is a command:</p>
+<ul><li><strong>Only at the very end</strong> of what you said.</li><li><strong>Not when it belongs to your sentence:</strong> &quot;write an email to Bob <strong>and send it</strong>&quot;, &quot;<strong>can you</strong> do it&quot;, &quot;<strong>to</strong> send&quot; stay part of the message.</li><li><strong>Never after a negation:</strong> &quot;don&#x27;t send it&quot; cancels; it never sends.</li><li><strong>Short or everyday phrases</strong> (&quot;send&quot;, &quot;over&quot;, &quot;do it&quot;, &quot;that&#x27;s it&quot;) only count when you say them <strong>on their own after a short pause</strong>. &quot;Fix the bug do it&quot; said in one breath stays one message; &quot;Fix the bug. … Do it.&quot; sends.</li><li>When a send and a cancel phrase both fit, the longer one wins; a tie <strong>cancels</strong>, so nothing is sent by mistake.</li><li>Said alone, &quot;never mind&quot; stops Edith, and &quot;do it&quot; right after Edith asked you something is sent as your answer.</li><li>When a send phrase is cut off, the model is told which one. If it was really part of your request, it can still act on it.</li></ul>
+<p>If a phrase keeps firing by mistake, remove it or replace it with a longer one (&quot;edith send it now&quot;).</p>
+<h3 id="auto-send-on-pause">Auto-send on pause<a class="docs-anchor" href="#auto-send-on-pause" aria-label="Link to Auto-send on pause">#</a></h3>
+<p>Switch on <strong>Send automatically when I pause</strong> to send after a pause:</p>
+<ul><li><strong>Smart pause</strong> (default): Edith waits longer when you sound unfinished (&quot;…and&quot;, &quot;…the&quot;, &quot;…because&quot;) and less for short answers.</li><li><strong>Fixed pause</strong>: always the same pause (0.8–3.5 s, default 1.5 s).</li></ul>
+<p>A thin bar fills on the card during the pause. Tap <strong>Wait</strong> to keep talking without it being sent.</p>
+<p><strong>Answers to Edith&#x27;s own questions</strong> (&quot;yes&quot;, &quot;the second one&quot;) send by themselves after a short pause even with auto-send off. You can switch this off.</p>
+<p>The longest single message is 90 seconds by default (20–240 s); whatever was heard is sent then.</p>
+<hr>
+<h2 id="4-when-edith-listens-again">4. When Edith listens again<a class="docs-anchor" href="#4-when-edith-listens-again" aria-label="Link to 4. When Edith listens again">#</a></h2>
+<p>After Edith speaks, the microphone can open again for your reply. <strong>Settings → Edith → After Edith speaks, listen for your reply:</strong></p>
+<ul><li><strong>When it expects an answer</strong> (default): the model decides. After &quot;Done. Want me to run it?&quot; the microphone opens; after &quot;Saved the file.&quot; it does not. A question always opens it.</li><li><strong>Always:</strong> after every answer while you are talking to Edith.</li><li><strong>Never:</strong> only when you tap or wake Edith.</li></ul>
+<p><strong>Wait for a reply</strong> (3–20 s, default 8 s): if you say nothing at all in that time, the microphone closes with a soft tone.</p>
+<hr>
+<h2 id="5-talking-near-other-people">5. Talking near other people<a class="docs-anchor" href="#5-talking-near-other-people" aria-label="Link to 5. Talking near other people">#</a></h2>
+<p><strong>Settings → Edith → Talking to other people nearby:</strong></p>
+<ul><li><strong>Smart</strong> (default): when the microphone reopened by itself, Edith ignores filler (&quot;um&quot;, &quot;hmm&quot;) and anything the model can tell was said to someone else, the TV or background noise.</li><li><strong>Strict:</strong> during those follow-up moments Edith only reacts when you say its name, or answer its question.</li><li><strong>Off:</strong> everything heard is for Edith.</li></ul>
+<hr>
+<h2 id="6-things-edith-does-instantly">6. Things Edith does instantly<a class="docs-anchor" href="#6-things-edith-does-instantly" aria-label="Link to 6. Things Edith does instantly">#</a></h2>
+<p>These are handled on the phone, without asking the AI, so they are immediate:</p>
+<div class="table-wrap"><table><thead><tr><th>Say</th><th>What happens</th></tr></thead><tbody><tr><td>&quot;stop&quot;, &quot;cancel&quot;, &quot;quiet&quot;, &quot;be quiet&quot;, &quot;never mind&quot;</td><td>Stops speaking, listening and Edith&#x27;s current turn (tasks keep running).</td></tr><tr><td>&quot;thanks&quot;, &quot;thank you&quot;, &quot;that&#x27;s all&quot;, &quot;bye&quot;, &quot;go to sleep&quot;</td><td>Ends the conversation (&quot;Anytime.&quot;).</td></tr><tr><td>&quot;ok&quot;, &quot;great&quot;, &quot;got it&quot;, &quot;perfect&quot;, &quot;sounds good&quot;</td><td>Ends the conversation silently.</td></tr><tr><td>&quot;repeat that&quot;, &quot;say that again&quot;, &quot;what did you say&quot;, &quot;pardon&quot;</td><td>Repeats the last answer.</td></tr><tr><td>&quot;speak slower&quot;, &quot;slow down&quot;, &quot;speak faster&quot;, &quot;speed up&quot;</td><td>Changes the speaking speed and asks if it is better.</td></tr><tr><td>&quot;quiet mode&quot;, &quot;text only&quot;, &quot;mute yourself&quot; / &quot;quiet mode off&quot;, &quot;unmute&quot;</td><td>Shows answers instead of speaking them, and back.</td></tr><tr><td>&quot;start again&quot;, &quot;new session&quot;, &quot;fresh start&quot;, &quot;reset&quot;</td><td>Starts a new Edith chat (with a short recap). &quot;forget everything&quot; starts without the recap.</td></tr></tbody></table></div>
+<hr>
+<h2 id="7-what-you-can-ask">7. What you can ask<a class="docs-anchor" href="#7-what-you-can-ask" aria-label="Link to 7. What you can ask">#</a></h2>
+<p>Anything you would ask the agent itself, plus direct control of Intelli. Some examples:</p>
+<p><strong>The app</strong></p>
+<ul><li>&quot;Open the intelli project and MainActivity.&quot;</li><li>&quot;Show the terminal.&quot; · &quot;Go to the browser and open github.com.&quot;</li><li>&quot;Search the code for <code>onCreate</code>.&quot;</li><li>&quot;Switch to dark mode.&quot; · &quot;Use the Obsidian theme.&quot; · &quot;Make the chat text bigger.&quot;</li><li>&quot;Open the Edith settings.&quot; · &quot;Show me the MCP settings.&quot;</li></ul>
+<p><strong>Chats and models</strong></p>
+<ul><li>&quot;What&#x27;s running?&quot; · &quot;What did the build chat say last?&quot;</li><li>&quot;Find my chat about the login bug.&quot;</li><li>&quot;Switch this chat to Opus.&quot; · &quot;Set effort to high.&quot; · &quot;Turn thinking off.&quot; · &quot;Plan mode.&quot;</li><li>&quot;Rename this chat to Release prep.&quot; · &quot;Delete that chat.&quot; (Edith asks first.)</li></ul>
+<p><strong>Help and setup</strong></p>
+<ul><li>&quot;How do I add an MCP server?&quot; · &quot;Where is the backup setting?&quot; · &quot;How does server mode work?&quot;</li><li>&quot;Which MCP servers do I have?&quot; · &quot;Is Claude signed in?&quot; · &quot;Is everything online?&quot;</li><li>&quot;How much usage do I have left?&quot; (both the 5-hour and the 7-day window, for Claude Code and Antigravity)</li></ul>
+<p><strong>Everyday</strong></p>
+<ul><li>&quot;Set a timer for 12 minutes for the pasta.&quot; · &quot;What timers are running?&quot;</li><li>&quot;What&#x27;s the weather in Kathmandu?&quot; (with the agent&#x27;s web tools)</li><li>&quot;Remember that I prefer short answers.&quot; (Edith&#x27;s memory note)</li></ul>
+<p><strong>Edith itself</strong></p>
+<ul><li>&quot;Turn on auto send.&quot; · &quot;Make the orb tiny.&quot; · &quot;Keep the screen on only while you&#x27;re active.&quot;</li><li>&quot;Talk as a woman.&quot; (persona) · &quot;Speak a bit faster.&quot;</li></ul>
+<p>App settings (theme, font size, floating bubble and switcher, new-chat agent) can only be changed by voice after you allow it: <strong>Settings → Edith → Approvals by voice → Let Edith change app settings</strong>. Edith&#x27;s own options can always be changed by voice. Approval and security policies never can.</p>
+<hr>
+<h2 id="8-tasks-edith-as-your-manager">8. Tasks: Edith as your manager<a class="docs-anchor" href="#8-tasks-edith-as-your-manager" aria-label="Link to 8. Tasks: Edith as your manager">#</a></h2>
+<p>Big jobs don&#x27;t block the conversation. Say &quot;fix the failing tests and tell me when it&#x27;s done&quot; and Edith starts a <strong>task</strong>: a separate chat that the phone watches for you. You can keep talking about other things.</p>
+<p>Edith tells you when a task:</p>
+<ul><li><strong>finishes</strong> (with the gist of the result),</li><li><strong>fails</strong> (what went wrong, and a suggestion),</li><li><strong>shows no progress</strong> for a while (10 minutes by default),</li><li><strong>needs an approval</strong>, or</li><li><strong>asks a question</strong> (multiple choice), which you can answer by voice.</li></ul>
+<p>You can ask about it and steer it at any time:</p>
+<ul><li>&quot;How&#x27;s the build going?&quot;</li><li>&quot;Tell it to also run the lint.&quot; · &quot;No, use the other API instead.&quot; (changes course, interrupting if needed)</li><li>&quot;Stop the build.&quot; · &quot;Show me that chat.&quot;</li></ul>
+<p>Tasks are listed in the <strong>Edith panel</strong> (long-press the orb) with their state (starting, running, waiting for approval, asking a question, no progress, done, failed, stopped) and <strong>Open / Stop / Dismiss</strong> buttons. They stay listed after the app restarts; tasks that finished while it was closed are reported.</p>
+<p><strong>Settings → Edith → Manager and tasks:</strong></p>
+<ul><li><strong>When a task finishes, fails or gets stuck:</strong> <strong>Edith decides</strong> (default; the model reads the result, tells you and follows up) or <strong>Just tell me</strong> (a short announcement, no model turn).</li><li><strong>Approvals inside tasks:</strong> <strong>Use my approval rules</strong> (default) or <strong>Edith decides</strong> (it approves what clearly serves the task&#x27;s goal and asks you about anything risky or unclear).</li><li><strong>Report a task with no progress after:</strong> Never / 5 / 10 / 20 / 45 minutes.</li></ul>
+<p>Tasks can run on either agent. Each Claude Code task keeps its own live connection, so its approvals and questions reach you even while another chat is on screen.</p>
+<hr>
+<h2 id="9-approvals-by-voice">9. Approvals by voice<a class="docs-anchor" href="#9-approvals-by-voice" aria-label="Link to 9. Approvals by voice">#</a></h2>
+<p>When an agent wants to run a command or edit a file, Edith can read it out and wait for <strong>yes</strong> or <strong>no</strong> (&quot;yes to all&quot; approves the other safe requests too). <strong>Settings → Edith → Approvals by voice:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Policy</th><th>What happens</th></tr></thead><tbody><tr><td><strong>Ask me each time</strong> (default)</td><td>Every request is read out and needs a yes.</td></tr><tr><td><strong>Auto: read-only</strong></td><td>Reading files and searching is approved; the rest is read out.</td></tr><tr><td><strong>Auto: except risky</strong></td><td>Everything is approved except risky actions (deleting, force pushing, installing from the web, <code>sudo</code>…), which are read out with a warning.</td></tr><tr><td><strong>Auto: everything</strong></td><td>Nothing is asked (asks you to confirm before turning this on).</td></tr></tbody></table></div>
+<ul><li>Edith&#x27;s own tools never need approval.</li><li>Approvals of the Edith chat and of tasks are always handled. Approvals of the <strong>chat on screen</strong> are only handled while hands-free mode is on.</li><li>If your answer is unclear, nothing is approved.</li></ul>
+<hr>
+<h2 id="10-voice-and-quiet-mode">10. Voice and quiet mode<a class="docs-anchor" href="#10-voice-and-quiet-mode" aria-label="Link to 10. Voice and quiet mode">#</a></h2>
+<p><strong>Settings → Edith → Voice output:</strong></p>
+<ul><li><strong>Engine:</strong> this device&#x27;s text-to-speech (default, with a voice picker), <strong>Google Cloud</strong> (API key, voice name), or any <strong>OpenAI-compatible</strong> speech API (base URL, model, voice, API key). If an online voice fails, Edith falls back to the device.</li><li><strong>Speed</strong> and <strong>pitch</strong>, and a <strong>Test voice</strong> button.</li><li><strong>Quiet mode:</strong> answers are shown on the card instead of spoken (meetings, night).</li><li><strong>Speak progress updates:</strong> a short spoken line while a long step runs.</li></ul>
+<p><strong>Speech recognition</strong> (Listening and sending): <strong>Same as agent</strong> (default), <strong>Claude</strong>, <strong>Antigravity</strong> or <strong>This device</strong> (Android&#x27;s recognizer, no sign-in needed), plus the language. If the agent&#x27;s dictation fails, Edith switches to the device recognizer for the rest of the session.</p>
+<hr>
+<h2 id="11-personality-and-notes-about-you">11. Personality and notes about you<a class="docs-anchor" href="#11-personality-and-notes-about-you" aria-label="Link to 11. Personality and notes about you">#</a></h2>
+<p><strong>Settings → Edith → Personality and you:</strong></p>
+<ul><li><strong>Edith speaks as:</strong> Not set / <strong>Female</strong> / <strong>Male</strong> / <strong>Neutral</strong>. This is the grammatical gender Edith uses for itself, which matters in languages like Hindi (&quot;main kar <strong>rahi</strong> hoon&quot; / &quot;main kar <strong>raha</strong> hoon&quot;). Pick a matching voice under Voice output.</li><li><strong>About you and extra instructions:</strong> anything Edith should always know, for example <em>&quot;Call me Alex. Reply in Hinglish. I mostly work on the intelli project.&quot;</em></li></ul>
+<p>Both are sent with the first message of every Edith chat. When you change them, the open chat is told with your next message.</p>
+<p>This is different from <strong>Edith&#x27;s memory note</strong> (in the Edith chat card), which Edith writes itself (&quot;remember that…&quot;).</p>
+<hr>
+<h2 id="12-the-orb-the-card-and-the-panel">12. The orb, the card and the panel<a class="docs-anchor" href="#12-the-orb-the-card-and-the-panel" aria-label="Link to 12. The orb, the card and the panel">#</a></h2>
+<ul><li><strong>Idle:</strong> a small arc-reactor orb rests on the edge of the screen. <strong>Drag it anywhere</strong>; it snaps to the nearest edge and remembers the position. A violet ring shows running tasks; an amber dot means something needs you.</li><li><strong>Working:</strong> a slim status line shows what Edith is doing (&quot;Checking the build…&quot;), with a stop button.</li><li><strong>Listening or speaking:</strong> the full card opens, with flowing waves, what Edith heard or said, the send hint and the buttons (Cancel / Wait / Send while listening; Stop / Reply while speaking).</li><li><strong>Full-screen style</strong> (optional): listening and speaking take the whole screen.</li></ul>
+<p><strong>The Edith panel</strong> (long-press the orb):</p>
+<ul><li>Quick switches: hands-free, voice or quiet, auto-send, wake phrase, keep screen on.</li><li>Your <strong>tasks</strong> with open / stop / dismiss.</li><li>The <strong>conversation</strong>.</li><li>A box to <strong>type to Edith</strong> when you can&#x27;t talk.</li><li>Shortcuts: Edith settings, new session, stop all.</li></ul>
+<p><strong>Settings → Edith → Screen and look:</strong></p>
+<ul><li><strong>Keep the screen on:</strong> While Edith is on (default) / While it&#x27;s active / Never. Running chats of both agents keep the screen on anyway.</li><li><strong>Orb while idle:</strong> Tiny / Small (default) / Normal / Hidden (only shown while Edith is active).</li><li>Floating card or full screen, vibration when listening starts, show what Edith is doing, show what it heard and said.</li><li>Tones when the microphone opens and closes (Listening and sending).</li></ul>
+<hr>
+<h2 id="13-the-edith-chat">13. The Edith chat<a class="docs-anchor" href="#13-the-edith-chat" aria-label="Link to 13. The Edith chat">#</a></h2>
+<p>Edith talks to a normal chat of its agent. It is hidden from the chat list, but you can open it under the <strong>Edith</strong> filter in the chat list.</p>
+<ul><li><strong>The first message</strong> of every Edith chat carries the whole guide: the rules, every Edith tool with its parameters, your persona and notes, the memory note and what is on screen. The model acts right away instead of searching for tools or reading config files.</li><li><strong>Every later message</strong> carries a short note with fresh context: the screen, the open project and file, the chat on screen, tasks, waiting approvals and timers. You can turn this off (<strong>Send live context with every message</strong>).</li></ul>
+<p><strong>When a new Edith chat starts</strong></p>
+<ul><li>The first time you talk to Edith, or after you switch its agent.</li><li>When you ask for it (&quot;start again&quot;, &quot;new session&quot;), or press <strong>Start a fresh chat now</strong> (settings) or <strong>New session</strong> (panel).</li><li>When the Edith chat was deleted: the next message simply starts a new one.</li><li>By your rules (both <strong>Never</strong> by default, so Edith never forgets mid-task):<ul><li><strong>Start a fresh chat after idle time:</strong> 5 / 15 / 30 min, 1 h, 3 h.</li><li><strong>Start a fresh chat after this many messages:</strong> 10 / 20 / 40 / 80. A chat is only replaced when you send the next message, never while it is working.</li></ul></li></ul>
+<p>With <strong>Carry the conversation over</strong> (default on), a new chat starts with the memory note and the last lines of the old conversation.</p>
+<p><strong>Speaking while Edith is still working</strong> (Listening and sending): <strong>Corrections interrupt</strong> (default: &quot;no, wait…&quot;, &quot;actually…&quot;, &quot;instead…&quot; stop the current turn and switch to your new words), <strong>Wait for it</strong>, or <strong>Always interrupt</strong>.</p>
+<hr>
+<h2 id="14-all-settings">14. All settings<a class="docs-anchor" href="#14-all-settings" aria-label="Link to 14. All settings">#</a></h2>
+<p>Everything lives in <strong>Settings → Edith</strong>. Defaults in bold.</p>
+<div class="table-wrap"><table><thead><tr><th>Section</th><th>Setting</th><th>Options</th></tr></thead><tbody><tr><td>Edith</td><td>Turn on Edith</td><td>on / <strong>off</strong></td></tr><tr><td>Which agent runs Edith</td><td>Agent, model</td><td><strong>Claude Code</strong> / Antigravity; <strong>default model</strong> or any</td></tr><tr><td>Personality and you</td><td>Edith speaks as</td><td><strong>Not set</strong> / Female / Male / Neutral</td></tr><tr><td></td><td>About you and extra instructions</td><td>free text</td></tr><tr><td>Setup</td><td>Edith MCP server, tool permission, microphone, skill</td><td>one-tap buttons</td></tr><tr><td>Waking Edith</td><td>Trigger</td><td><strong>Button / tile / headset</strong> / Wake phrase too</td></tr><tr><td></td><td>Wake phrase, match</td><td><strong>hey edith</strong>; <strong>Whole phrase</strong> / The name alone</td></tr><tr><td></td><td>Hands-free mode</td><td>on / <strong>off</strong> (always off after a restart)</td></tr><tr><td></td><td>Headset button</td><td><strong>on</strong> / off</td></tr><tr><td>Listening and sending</td><td>Send automatically when I pause</td><td>on / <strong>off</strong></td></tr><tr><td></td><td>Pause style, pause length</td><td><strong>Smart</strong> / Fixed; <strong>1.5 s</strong> (0.8–3.5)</td></tr><tr><td></td><td>Answers to Edith&#x27;s questions send by themselves</td><td><strong>on</strong> / off</td></tr><tr><td></td><td>Send with a phrase, Cancel with a phrase</td><td><strong>on</strong> / off, editable lists</td></tr><tr><td></td><td>After Edith speaks, listen for your reply</td><td><strong>When it expects an answer</strong> / Always / Never</td></tr><tr><td></td><td>Wait for a reply</td><td><strong>8 s</strong> (3–20)</td></tr><tr><td></td><td>Longest single message</td><td><strong>90 s</strong> (20–240)</td></tr><tr><td></td><td>Talking to other people nearby</td><td>Off / <strong>Smart</strong> / Strict</td></tr><tr><td></td><td>Speaking while Edith is still working</td><td><strong>Corrections interrupt</strong> / Wait for it / Always interrupt</td></tr><tr><td></td><td>Tones when the microphone opens and closes</td><td><strong>on</strong> / off</td></tr><tr><td></td><td>Speech recognition, language</td><td><strong>Same as agent</strong> / Claude / Antigravity / This device; <strong>en</strong></td></tr><tr><td>Voice output</td><td>Quiet mode</td><td>on / <strong>off</strong></td></tr><tr><td></td><td>Engine, voice, language</td><td><strong>This device</strong> / Google Cloud / OpenAI-compatible</td></tr><tr><td></td><td>Speed, pitch</td><td><strong>1.0x</strong>, <strong>1.0</strong></td></tr><tr><td></td><td>Speak progress updates</td><td>on / <strong>off</strong></td></tr><tr><td>Manager and tasks</td><td>When a task finishes, fails or gets stuck</td><td><strong>Edith decides</strong> / Just tell me</td></tr><tr><td></td><td>Approvals inside tasks</td><td><strong>Use my approval rules</strong> / Edith decides</td></tr><tr><td></td><td>Report a task with no progress after</td><td>Never / 5 / <strong>10</strong> / 20 / 45 min</td></tr><tr><td></td><td>Say when any other chat finishes (+ not for the chat on screen)</td><td>on / <strong>off</strong></td></tr><tr><td></td><td>Also read the start of the reply</td><td>on / <strong>off</strong></td></tr><tr><td></td><td>Warn when the 5-hour usage is almost gone</td><td>on / <strong>off</strong></td></tr><tr><td>Approvals by voice</td><td>Policy</td><td><strong>Ask me each time</strong> / Auto: read-only / Auto: except risky / Auto: everything</td></tr><tr><td></td><td>Let Edith change app settings</td><td>on / <strong>off</strong></td></tr><tr><td>Screen and look</td><td>Keep the screen on</td><td><strong>While Edith is on</strong> / While it&#x27;s active / Never</td></tr><tr><td></td><td>Orb while idle</td><td>Tiny / <strong>Small</strong> / Normal / Hidden</td></tr><tr><td></td><td>Style</td><td><strong>Floating card</strong> / Full screen</td></tr><tr><td></td><td>Vibrate, show what Edith is doing, show what it heard and said</td><td><strong>on</strong></td></tr><tr><td>Edith chat</td><td>Send live context with every message</td><td><strong>on</strong> / off</td></tr><tr><td></td><td>Fresh chat after idle time / after messages</td><td><strong>Never</strong> / …</td></tr><tr><td></td><td>Carry the conversation over</td><td><strong>on</strong> / off</td></tr><tr><td></td><td>Edith memory</td><td>free text (Edith edits it too)</td></tr></tbody></table></div>
+<hr>
+<h2 id="15-how-it-works">15. How it works<a class="docs-anchor" href="#15-how-it-works" aria-label="Link to 15. How it works">#</a></h2>
+<ul><li><strong><code>edith_mcp</code></strong> is an MCP server built into the app, served on the phone at <code>http://127.0.0.1:&lt;bridge port&gt;/edith</code>. Its tools cover:<ul><li><strong>voice:</strong> speak, ask, show a status line, ignore side talk, repeat the guide;</li><li><strong>tasks:</strong> start, list, get, reply, answer, stop, open, close;</li><li><strong>chats:</strong> list, search, read, send, start, stop, open, rename, fork, delete;</li><li><strong>models and chat controls:</strong> model, effort, thinking, permission mode;</li><li><strong>settings:</strong> read and change settings, read the configuration, open a settings page, app help;</li><li><strong>approvals:</strong> list and resolve;</li><li><strong>IDE:</strong> projects, open and close files, open tabs, code search;</li><li><strong>screens and the browser</strong>, <strong>usage</strong>, <strong>health</strong>, <strong>timers</strong>, <strong>memory</strong>.</li></ul></li><li>Every message carries a short hidden note; you only see your own words in the Edith chat.</li><li>If the model finds no <code>edith_mcp</code> tools, it does not look for workarounds. It answers a fixed marker, and the app tells you how to add the server (a notice with a <strong>Set up</strong> button and a warning in Settings → Edith).</li><li>Antigravity approvals of chats that are not on screen (the Edith chat and tasks) are answered through the hub.</li></ul>
+<hr>
+<h2 id="16-troubleshooting">16. Troubleshooting<a class="docs-anchor" href="#16-troubleshooting" aria-label="Link to 16. Troubleshooting">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody><tr><td>&quot;My app tools aren&#x27;t connected&quot;</td><td>Settings → Edith → Setup → <strong>Add</strong> the Edith MCP server for the agent that runs Edith, then say &quot;start again&quot;.</td></tr><tr><td>Edith doesn&#x27;t hear me</td><td>Allow the microphone (Setup), or set Speech recognition to <strong>This device</strong>.</td></tr><tr><td>What I say is never sent</td><td>Auto-send is off by default: end with &quot;send it&quot;, tap Send, or switch on <strong>Send automatically when I pause</strong>.</td></tr><tr><td>A phrase sends or cancels by mistake</td><td>Remove it in Listening and sending, or use a longer sentence.</td></tr><tr><td>Edith is silent</td><td>Check quiet mode is off and the voice works (<strong>Test voice</strong>).</td></tr><tr><td>Wake phrase doesn&#x27;t work</td><td>Turn on hands-free mode and set Trigger to <strong>Wake phrase too</strong>.</td></tr><tr><td>Headset button does nothing</td><td>Needs hands-free mode; a music app may be holding the button (pause or close it).</td></tr><tr><td>Every answer asks for approval (Claude Code)</td><td>Setup → <strong>Let Edith&#x27;s tools run without asking</strong>.</td></tr><tr><td>Edith forgot what we discussed</td><td>A new chat started (rotation rules, &quot;start again&quot;, deleted chat). The last lines carry over if <strong>Carry the conversation over</strong> is on; use the memory note for lasting facts.</td></tr><tr><td>Chats don&#x27;t answer</td><td>Ask &quot;is everything online?&quot;, or check Settings → Servers.</td></tr></tbody></table></div>
+<hr>
+<h2 id="17-privacy">17. Privacy<a class="docs-anchor" href="#17-privacy" aria-label="Link to 17. Privacy">#</a></h2>
+<ul><li>Edith is off until you turn it on, and the microphone only opens when you trigger it, or for a few seconds after Edith asked you something.</li><li>Hands-free mode (wake phrase, headset button) keeps a microphone service running and always shows a notification. It is off again after every restart of the app.</li><li>What you say goes to the speech recognizer you chose (your agent&#x27;s dictation, or Android&#x27;s recognizer, which may use Google&#x27;s servers) and then to your agent, like a normal chat message.</li><li>Online voices (Google Cloud, OpenAI-compatible) receive the text Edith speaks.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../server-mode-and-remote-access/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Server Mode &amp; Remote Access</span></a><a class="docs-pager-card next" href="../chroot/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Ubuntu Chroot Environment</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-quick-start">1. Quick start</a></li><li><a href="#2-waking-edith">2. Waking Edith</a></li><li><a href="#3-sending-what-you-said">3. Sending what you said</a></li><li><a href="#4-when-edith-listens-again">4. When Edith listens again</a></li><li><a href="#5-talking-near-other-people">5. Talking near other people</a></li><li><a href="#6-things-edith-does-instantly">6. Things Edith does instantly</a></li><li><a href="#7-what-you-can-ask">7. What you can ask</a></li><li><a href="#8-tasks-edith-as-your-manager">8. Tasks: Edith as your manager</a></li><li><a href="#9-approvals-by-voice">9. Approvals by voice</a></li><li><a href="#10-voice-and-quiet-mode">10. Voice and quiet mode</a></li><li><a href="#11-personality-and-notes-about-you">11. Personality and notes about you</a></li><li><a href="#12-the-orb-the-card-and-the-panel">12. The orb, the card and the panel</a></li><li><a href="#13-the-edith-chat">13. The Edith chat</a></li><li><a href="#14-all-settings">14. All settings</a></li><li><a href="#15-how-it-works">15. How it works</a></li><li><a href="#16-troubleshooting">16. Troubleshooting</a></li><li><a href="#17-privacy">17. Privacy</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

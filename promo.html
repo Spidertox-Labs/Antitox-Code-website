@@ -4,23 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AntiTox Code Promo Reel — Android Mobile IDE by SpiderTox Labs</title>
-<meta name="description" content="Interactive promo walkthrough of AntiTox Code: Antigravity, Claude Code, OpenCode, Codex, native Linux terminal, code editor, and browser MCP on Android.">
-<meta name="keywords" content="AntiTox Code, AntiTox Code, ai.intelli, Android IDE, Claude Code Android, OpenCode Android, Codex Android, Antigravity agy, Termux Linux">
+<meta name="description" content="Interactive promo walkthrough of AntiTox Code: Antigravity, Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), native Linux terminal, code editor, and 10 MCP servers on Android.">
+<meta name="keywords" content="AntiTox Code, ai.intelli, Android IDE, Claude Code Android, OpenCode Android, Codex Android, DeepSeek Harness, Antigravity agy, Termux Linux">
 <meta name="author" content="KRISHNA (spidertox)">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0d14">
 <link rel="canonical" href="https://antitox-code.pages.dev/promo">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://antitox-code.pages.dev/promo">
+<meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
 <meta property="og:title" content="AntiTox Code Promo Reel">
-<meta property="og:description" content="Four AI coding agents and a real Linux workspace in your pocket — real device screenshots in an interactive 9:16 story.">
+<meta property="og:description" content="Five AI coding agents and a real Linux workspace in your pocket — real device screenshots in an interactive 9:16 story.">
 <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="AntiTox Code Promo Reel — Android Mobile IDE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AntiTox Code Promo Reel">
+<meta name="twitter:description" content="Five AI coding agents and a real Linux workspace in your pocket — real device screenshots in an interactive 9:16 story.">
+<meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+<meta name="twitter:image:alt" content="AntiTox Code Promo Reel — Android Mobile IDE">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "AntiTox Code Promo Reel",
-  "alternateName": ["AntiTox Code", "AntiTox Code by SpiderTox Labs", "AntiTox", "Intelli AI", "Intelli", "ai.intelli"],
-  "keywords": "AntiTox Code, AntiTox Code, ai.intelli, Android IDE",
+  "alternateName": ["AntiTox Code by SpiderTox Labs", "AntiTox", "Intelli AI", "ai.intelli"],
+  "keywords": "AntiTox Code, ai.intelli, Android IDE, Claude Code Android, DeepSeek Harness",
   "url": "https://antitox-code.pages.dev/promo"
 }
 </script>
@@ -39,9 +50,9 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#eef
 .bars b{display:block;height:100%;width:0;background:#ffb547}
 .sc{position:absolute;inset:0;padding:150px 72px 0;display:flex;flex-direction:column;animation:fin .4s both}
 .mid{justify-content:center;padding-top:0}
-h1{font-size:96px;line-height:1.02;font-weight:800;letter-spacing:-3px;animation:wipe .8s steps(18) both}
-h1::after{content:"";display:inline-block;width:.42em;height:.8em;margin-left:.14em;background:#ffb547;vertical-align:-.02em;animation:blink 1s steps(1) infinite}
-.mid h1{font-size:150px}
+h1,.slide-h1{font-size:96px;line-height:1.02;font-weight:800;letter-spacing:-3px;animation:wipe .8s steps(18) both}
+h1::after,.slide-h1::after{content:"";display:inline-block;width:.42em;height:.8em;margin-left:.14em;background:#ffb547;vertical-align:-.02em;animation:blink 1s steps(1) infinite}
+.mid h1,.mid .slide-h1{font-size:150px}
 .sub{margin-top:30px;max-width:920px;font:500 36px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#9fb0c9;animation:wipe .9s .5s steps(30) both}
 .amb{color:#ffb547}
 .lg{width:240px;height:240px;border-radius:56px;margin-bottom:64px;--r:0deg;animation:rise 1s both}
@@ -65,7 +76,7 @@ h1::after{content:"";display:inline-block;width:.42em;height:.8em;margin-left:.1
 </style>
 </head>
 <body>
-<div id="st"><div class="bars" id="bars"></div><div id="v"><div class="sc mid"><h1>AntiTox Code</h1><p class="sub">Formerly Intelli AI — four AI coding agents &amp; a real Linux workspace, in your pocket.</p></div></div></div>
+<div id="st"><div class="bars" id="bars"></div><div id="v"><div class="sc mid"><h1>AntiTox Code</h1><p class="sub">Formerly Intelli AI — five AI coding agents &amp; a real Linux workspace, in your pocket.</p></div></div></div>
 <div class="hud" id="hud">
   <a href="./">&larr; Back to AntiTox Code</a>
   <span class="hint" id="hudHint">Tap sides or arrows &middot; Space to pause</span>
@@ -74,10 +85,10 @@ h1::after{content:"";display:inline-block;width:.42em;height:.8em;margin-left:.1
 <script>
 const R='readme/',st=document.getElementById('st'),v=document.getElementById('v'),bars=document.getElementById('bars'),hud=document.getElementById('hud'),hudPauseBtn=document.getElementById('hudPauseBtn');
 const P=(i,t,s,w)=>({i:R+i,t,s,w,d:4200}),L=(t,s,r)=>({t,s,r,d:5200});
-let appVersion='2.0.7';
+let appVersion='2.0.17';
 const S=[{k:0,t:'AntiTox Code',d:4600},
 P('hero.webp','One workspace, five surfaces','Code editor, browser preview, agent chat, terminal and model picker.',1),
-P('screens/agent_picker.webp','Four AI coding agents in one app','Claude Code, Antigravity, OpenCode and Codex.'),
+P('screens/agent_picker.webp','Five AI coding agents in one app','Claude Code, Antigravity, OpenCode, Codex and DeepSeek Harness (dsh).'),
 P('screens/chat_agent_working.webp','Watch the agent think','Reasoning, to-dos and file edits render natively, not as raw terminal text.'),
 P('screens/model_picker_usage.webp','See your plan quota live','5-hour and weekly usage gauges sit inside the model picker.'),
 P('screens/code_editor.webp','Edit code in tabs','Syntax highlighting, line numbers, undo and redo, run in terminal.'),
@@ -89,9 +100,9 @@ L('Made for daily coding','',[['10 built-in MCP servers','Browser, terminal, And
 P('screens/themes_light.webp','Pick your look','Light and dark themes: Porcelain, Lavender, Sky and Mint.'),
 {k:2,t:'Get AntiTox Code',d:5600}];
 const logo=`<img class="lg" src="${R}icon.png" alt="AntiTox Code">`;
-const html=o=>o.k===0?`<div class="sc mid">${logo}<h1>AntiTox Code</h1><p class="sub">Formerly Intelli AI — four AI coding agents &amp; a real Linux workspace, in your pocket.<br>ai.intelli, version ${appVersion}</p></div>`
-:o.k===2?`<div class="sc mid">${logo}<h1>Get AntiTox Code</h1><p class="sub">Free and open source under GNU GPLv3.<br>Android ARM64, ARMv7 and x86_64.</p><p class="sub amb" style="animation-delay:1.2s">antitox-code.pages.dev</p><p class="sub" style="animation-delay:1.8s">Made by KRISHNA (spidertox)</p></div>`
-:`<div class="sc"><h1>${o.t}</h1>${o.s?`<p class="sub">${o.s}</p>`:''}${o.r?`<div class="rows">${o.r.map((x,i)=>`<div class="rw" style="animation-delay:${.6+i*.5}s"><h2>${x[0]}</h2><span>${x[1]}</span></div>`).join('')}</div>`:`<div class="ph${o.w?' wd':''}"><img src="${o.i}" alt="${o.t}" onerror="this.style.opacity=0"></div>`}</div>`;
+const html=o=>o.k===0?`<div class="sc mid">${logo}<h1>AntiTox Code</h1><p class="sub">Formerly Intelli AI — five AI coding agents &amp; a real Linux workspace, in your pocket.<br>ai.intelli, version ${appVersion}</p></div>`
+:o.k===2?`<div class="sc mid">${logo}<h2 class="slide-h1">Get AntiTox Code</h2><p class="sub">Free and open source under GNU GPLv3.<br>Android ARM64, ARMv7 and x86_64.</p><p class="sub amb" style="animation-delay:1.2s">antitox-code.pages.dev</p><p class="sub" style="animation-delay:1.8s">Made by KRISHNA (spidertox)</p></div>`
+:`<div class="sc"><h2 class="slide-h1">${o.t}</h2>${o.s?`<p class="sub">${o.s}</p>`:''}${o.r?`<div class="rows">${o.r.map((x,i)=>`<div class="rw" style="animation-delay:${.6+i*.5}s"><h2>${x[0]}</h2><span>${x[1]}</span></div>`).join('')}</div>`:`<div class="ph${o.w?' wd':''}"><img src="${o.i}" alt="${o.t}" onerror="this.style.opacity=0"></div>`}</div>`;
 bars.innerHTML=S.map(()=>'<i><b></b></i>').join('');
 const qs=location.search;
 const isClean=/clean/.test(qs);

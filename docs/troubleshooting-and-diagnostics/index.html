@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Troubleshooting &amp; Diagnostics — AntiTox Code Docs</title>
+  <meta name="description" content="Fix connection, agent generation, terminal, Edith voice, and APK update issues using AntiTox Code&#x27;s built-in diagnostics.">
+  <meta name="keywords" content="AntiTox Code troubleshooting, Android IDE error fix, bridge diagnostics">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Troubleshooting &amp; Diagnostics — AntiTox Code Docs">
+  <meta property="og:description" content="Fix connection, agent generation, terminal, Edith voice, and APK update issues using AntiTox Code&#x27;s built-in diagnostics.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Troubleshooting &amp; Diagnostics — AntiTox Code Docs">
+  <meta name="twitter:description" content="Fix connection, agent generation, terminal, Edith voice, and APK update issues using AntiTox Code&#x27;s built-in diagnostics.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Troubleshooting & Diagnostics",
+      "name": "Troubleshooting & Diagnostics — AntiTox Code Docs",
+      "description": "Fix connection, agent generation, terminal, Edith voice, and APK update issues using AntiTox Code's built-in diagnostics.",
+      "url": "https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Troubleshooting & Diagnostics",
+          "item": "https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Troubleshooting &amp; Diagnostics</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/" class="active">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Troubleshooting &amp; Diagnostics</span>
+      </nav>
+      <div class="docs-section-kicker">Reference</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>7 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/14-troubleshooting-and-diagnostics.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#quick-diagnostic-health-check-what-healthy-looks-like">🚦 Quick Diagnostic Health Check: What Healthy Looks Like</a></li><li><a href="#1-connection-server-issues">🔌 1. Connection &amp; Server Issues</a></li><li><a href="#2-ai-generation-issues">🤖 2. AI &amp; Generation Issues</a></li><li><a href="#3-terminal-linux-issues">⌨️ 3. Terminal &amp; Linux Issues</a></li><li><a href="#4-edith-voice-assistant-issues">🎙️ 4. Edith &amp; Voice Assistant Issues</a></li><li><a href="#5-app-updates-update-failures">🔄 5. App Updates &amp; Update Failures</a></li><li><a href="#6-settings-visibility-issues">⚙️ 6. Settings &amp; Visibility Issues</a></li><li><a href="#7-using-antitox-codes-built-in-diagnostics-tools">📊 7. Using AntiTox Code&#x27;s Built-in Diagnostics Tools</a></li></ul></details><h1 id="14-self-help-troubleshooting-diagnostics">14 — Self-Help, Troubleshooting &amp; Diagnostics</h1>
+<p>When something in AntiTox Code doesn’t work as expected, you don’t need to be a developer to diagnose and fix it. This guide provides plain-language troubleshooting steps for the most common issues, along with instructions on how to use AntiTox Code&#x27;s built-in diagnostic tools.</p>
+<hr>
+<h2 id="quick-diagnostic-health-check-what-healthy-looks-like">🚦 Quick Diagnostic Health Check: What Healthy Looks Like<a class="docs-anchor" href="#quick-diagnostic-health-check-what-healthy-looks-like" aria-label="Link to 🚦 Quick Diagnostic Health Check: What Healthy Looks Like">#</a></h2>
+<p>Before troubleshooting, check the status indicators across the app:</p>
+<ul><li>🟢 <strong>Top Bar Dot (Green)</strong>: The AI daemon is running normally and connected.</li><li>🟡 <strong>Top Bar Dot (Yellow)</strong>: The agent is busy thinking or executing a multi-step task.</li><li>🔴 <strong>Top Bar Dot (Red)</strong>: The app is disconnected from the local daemon or remote server.</li></ul>
+<hr>
+<h2 id="1-connection-server-issues">🔌 1. Connection &amp; Server Issues<a class="docs-anchor" href="#1-connection-server-issues" aria-label="Link to 🔌 1. Connection &amp; Server Issues">#</a></h2>
+<h3 id="symptom-red-status-dot-or-failed-to-connect-to-daemon">❌ Symptom: Red status dot or &quot;Failed to connect to daemon&quot;.<a class="docs-anchor" href="#symptom-red-status-dot-or-failed-to-connect-to-daemon" aria-label="Link to ❌ Symptom: Red status dot or &quot;Failed to connect to daemon&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether the background Android service is active.</li><li><strong>How to fix</strong>:<ol><li>Swipe down your Android notification shade: check if the persistent <strong>&quot;AntiTox Code Service&quot;</strong> notification is visible. If not, open Android <strong>Settings → Apps → AntiTox Code → Battery</strong> and set to <strong>Unrestricted</strong>.</li><li>If you are running locally on your phone, open <strong>Settings → Servers &amp; Connectivity</strong> and make sure <strong>Remote Mode</strong> is turned <strong>OFF</strong>.</li><li>Open <strong>Android Settings → Apps → AntiTox Code → Storage → &quot;Manage space&quot; → Intelli Space Manager</strong>, tap <strong>Clear Temporary Cache</strong>, force-close the app from your Android Recent Apps switcher, and reopen it.</li></ol></li></ul>
+<h3 id="symptom-remote-server-mode-says-connection-refused-or-host-unreachable">❌ Symptom: Remote Server Mode says &quot;Connection Refused&quot; or &quot;Host Unreachable&quot;.<a class="docs-anchor" href="#symptom-remote-server-mode-says-connection-refused-or-host-unreachable" aria-label="Link to ❌ Symptom: Remote Server Mode says &quot;Connection Refused&quot; or &quot;Host Unreachable&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Verify Wi-Fi network and firewall settings on your host machine.</li><li><strong>How to fix</strong>:<ol><li>Verify that your phone and your computer are on the exact same Wi-Fi network. Phones on cellular data (5G/LTE) cannot connect to local addresses like <code>192.168.x.x</code>.</li><li>Check firewall rules on your computer to ensure ports <code>50051</code> (gRPC) and <code>8080</code> (IDE Bridge) allow inbound connections.</li></ol></li></ul>
+<hr>
+<h2 id="2-ai-generation-issues">🤖 2. AI &amp; Generation Issues<a class="docs-anchor" href="#2-ai-generation-issues" aria-label="Link to 🤖 2. AI &amp; Generation Issues">#</a></h2>
+<h3 id="symptom-the-agent-is-stuck-in-an-endless-thinking-loop-or-wont-finish">❌ Symptom: The agent is stuck in an endless thinking loop or won&#x27;t finish.<a class="docs-anchor" href="#symptom-the-agent-is-stuck-in-an-endless-thinking-loop-or-wont-finish" aria-label="Link to ❌ Symptom: The agent is stuck in an endless thinking loop or won&#x27;t finish.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether the agent is waiting on a long command or slow network request.</li><li><strong>How to fix</strong>: Look at the bottom-right corner of the chat input bar. While an agent is generating, the Send button turns into a <strong>Red Square (Stop button)</strong>. Tap it to halt execution immediately. Then ask the agent: <em>&quot;What step were you working on?&quot;</em> to diagnose the bottleneck.</li></ul>
+<h3 id="symptom-error-429-rate-limit-exceeded-or-quota-exhausted">❌ Symptom: &quot;Error 429: Rate Limit Exceeded&quot; or &quot;Quota Exhausted&quot;.<a class="docs-anchor" href="#symptom-error-429-rate-limit-exceeded-or-quota-exhausted" aria-label="Link to ❌ Symptom: &quot;Error 429: Rate Limit Exceeded&quot; or &quot;Quota Exhausted&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check your token usage details by opening the top bar info icon (<strong>Chat Telemetry &amp; Tokens</strong>).</li><li><strong>How to fix</strong>:<ol><li>Open the Model Selector bottom sheet by tapping the model pill at the top of Chat.</li><li>Tap the refresh icon to re-check your 5-hour and 7-day quota windows.</li><li>Select a faster or lighter model from your available model list, or wait a few minutes for the rate limit window to refresh.</li></ol></li></ul>
+<hr>
+<h2 id="3-terminal-linux-issues">⌨️ 3. Terminal &amp; Linux Issues<a class="docs-anchor" href="#3-terminal-linux-issues" aria-label="Link to ⌨️ 3. Terminal &amp; Linux Issues">#</a></h2>
+<h3 id="symptom-a-terminal-command-is-frozen-typing-does-nothing">❌ Symptom: A terminal command is frozen, typing does nothing.<a class="docs-anchor" href="#symptom-a-terminal-command-is-frozen-typing-does-nothing" aria-label="Link to ❌ Symptom: A terminal command is frozen, typing does nothing.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if the command is waiting for confirmation or trapped in a loop.</li><li><strong>How to fix</strong>:<ol><li>Tap the virtual <strong>CTRL</strong> key above your keyboard, then press <strong>C</strong> (<code>CTRL+C</code>). This sends an interrupt signal to stop the stuck program.</li><li>If still unresponsive, open a new terminal session tab by tapping <strong>(+) New Session</strong> at the top of the terminal screen, and close the stuck tab with <code>exit</code>.</li></ol></li></ul>
+<h3 id="symptom-no-space-left-on-device-error-in-the-terminal">❌ Symptom: &quot;No space left on device&quot; error in the terminal.<a class="docs-anchor" href="#symptom-no-space-left-on-device-error-in-the-terminal" aria-label="Link to ❌ Symptom: &quot;No space left on device&quot; error in the terminal.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check available internal storage in your phone&#x27;s Android Settings.</li><li><strong>How to fix</strong>: Ensure you have at least 1 GB of free phone storage. Go to <strong>Android Settings → Apps → AntiTox Code → Storage → &quot;Manage space&quot; → Intelli Space Manager</strong> and tap <strong>Clear Temporary Cache</strong>.</li></ul>
+<hr>
+<h2 id="4-edith-voice-assistant-issues">🎙️ 4. Edith &amp; Voice Assistant Issues<a class="docs-anchor" href="#4-edith-voice-assistant-issues" aria-label="Link to 🎙️ 4. Edith &amp; Voice Assistant Issues">#</a></h2>
+<h3 id="symptom-edith-does-not-hear-you-or-the-voice-orb-stays-cyan">❌ Symptom: Edith does not hear you or the voice orb stays cyan.<a class="docs-anchor" href="#symptom-edith-does-not-hear-you-or-the-voice-orb-stays-cyan" aria-label="Link to ❌ Symptom: Edith does not hear you or the voice orb stays cyan.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check Android microphone permissions and speech recognition state.</li><li><strong>How to fix</strong>:<ol><li>Open Android <strong>Settings → Apps → AntiTox Code → Permissions → Microphone</strong> and set it to <strong>Allow</strong>.</li><li>Test speech recognition on the Chat screen by tapping the small microphone icon in the text input bar. If voice dictation works there, your microphone is healthy.</li><li>Wake phrase detection (&quot;Hey Edith&quot;) requires the phone screen to be on unless background listening is enabled in <strong>Settings → Edith → Waking Edith</strong>.</li></ol></li></ul>
+<h3 id="symptom-edith-speaks-with-no-sound">❌ Symptom: Edith speaks with no sound.<a class="docs-anchor" href="#symptom-edith-speaks-with-no-sound" aria-label="Link to ❌ Symptom: Edith speaks with no sound.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check media volume and TTS settings.</li><li><strong>How to fix</strong>:<ol><li>Ensure your phone’s media volume slider is turned up (not Ring or Notification volume).</li><li>Open <strong>Settings → Edith → Voice output</strong> and tap <strong>Test Voice</strong>. If you hear nothing, change the voice engine or language setting.</li></ol></li></ul>
+<hr>
+<h2 id="5-app-updates-update-failures">🔄 5. App Updates &amp; Update Failures<a class="docs-anchor" href="#5-app-updates-update-failures" aria-label="Link to 🔄 5. App Updates &amp; Update Failures">#</a></h2>
+<h3 id="symptom-an-update-is-available-but-the-download-fails-or-the-installer-errors">❌ Symptom: An update is available, but the download fails or the installer errors.<a class="docs-anchor" href="#symptom-an-update-is-available-but-the-download-fails-or-the-installer-errors" aria-label="Link to ❌ Symptom: An update is available, but the download fails or the installer errors.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check internet connection and Android &quot;Install unknown apps&quot; permission.</li><li><strong>How to fix</strong>:<ol><li>In the <strong>App Update Dialog</strong>, check the download progress bar.</li><li>If the package installer fails to launch, grant AntiTox Code permission to install APKs in Android <strong>Settings → Apps → AntiTox Code → Install unknown apps</strong>.</li><li>Alternatively, tap the browser link inside the update dialog to download the latest APK directly from GitHub Releases.</li></ol></li></ul>
+<hr>
+<h2 id="6-settings-visibility-issues">⚙️ 6. Settings &amp; Visibility Issues<a class="docs-anchor" href="#6-settings-visibility-issues" aria-label="Link to ⚙️ 6. Settings &amp; Visibility Issues">#</a></h2>
+<h3 id="symptom-a-settings-page-i-read-about-is-missing">❌ Symptom: A settings page I read about is missing.<a class="docs-anchor" href="#symptom-a-settings-page-i-read-about-is-missing" aria-label="Link to ❌ Symptom: A settings page I read about is missing.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check your installed app build type and active operating mode:<ul><li><strong>Backups &amp; Restore</strong>: Only appears when local Linux tools are installed AND you are in local mode. In remote/server mode, Backups is hidden because backups apply to the phone&#x27;s local environment.</li><li><strong>Utilities</strong>: Does not exist as a page in the UI because its former tools (GitHub, ADB Connect, and Android Automation) now each have their own prominent top-level rows.</li><li><strong>Terminal Row</strong>: Shows <em>&quot;SSH&quot;</em> when SSH mode or remote server mode is on, and <em>&quot;Local&quot;</em> otherwise.</li><li><strong>Diagnostics Row</strong>: Shows <em>&quot;HUD on&quot;</em> while the floating diagnostics HUD is enabled.</li></ul></li></ul>
+<hr>
+<h2 id="7-using-antitox-codes-built-in-diagnostics-tools">📊 7. Using AntiTox Code&#x27;s Built-in Diagnostics Tools<a class="docs-anchor" href="#7-using-antitox-codes-built-in-diagnostics-tools" aria-label="Link to 📊 7. Using AntiTox Code&#x27;s Built-in Diagnostics Tools">#</a></h2>
+<p>AntiTox Code provides dedicated diagnostic instrumentation under <strong>Settings → Diagnostics &amp; Performance</strong> (<em>&quot;Live network connections, active streams &amp; thread HUD&quot;</em>):</p>
+<h3 id="1-floating-diagnostics-hud">1. Floating Diagnostics HUD<a class="docs-anchor" href="#1-floating-diagnostics-hud" aria-label="Link to 1. Floating Diagnostics HUD">#</a></h3>
+<ul><li><strong>How to turn on</strong>: Open <strong>Settings → Diagnostics &amp; Performance</strong> and toggle <strong>Floating Diagnostics HUD</strong> to ON (displays badge: <strong>HUD on</strong>).</li><li><strong>What you will see</strong>: A draggable floating pill overlay showing real-time health metrics. Tap the floating pill to expand the detailed panel, which displays:<ul><li><strong>Thread Groups: ...</strong>: Live summary of active worker thread groups across the app.</li><li><strong>AgyGrpc Hub:</strong>: Live streams, active RPCs, queue depth, and connection pool state (<code>Run=... | Q=... | Pool=... (... idle)</code>).</li><li><strong>IDE Bridge:</strong>: Live HTTP bridge calls, active queue, and connection pool state (<code>Run=... | Q=... | Pool=... (... idle)</code>).</li><li><strong>Blocked Socket Reads:</strong>: Thread traces currently waiting on blocking network socket reads.</li><li>Tap <strong>Hide HUD</strong> at the bottom-right of the expanded panel to dismiss the overlay.</li></ul></li></ul>
+<h3 id="2-network-inspector-live-logs">2. Network Inspector (Live Logs)<a class="docs-anchor" href="#2-network-inspector-live-logs" aria-label="Link to 2. Network Inspector (Live Logs)">#</a></h3>
+<ul><li><strong>Title</strong>: <strong>Network Inspector (Live Logs)</strong> (<em>&quot;Inspect IDE Bridge HTTP &amp; AGY Daemon gRPC calls in real-time&quot;</em>).</li><li><strong>Zero-Overhead Toggle</strong>: Toggling the inspector prompts a <strong>Restart Required</strong> confirmation dialog (<em>&quot;Enabling Network Inspector requires restarting the app so OkHttp can attach live routing interceptors. Restart now?&quot;</em> or <em>&quot;Disabling Network Inspector requires restarting the app to restore 100% native network performance with zero debug interceptors. Restart now?&quot;</em>) with buttons <strong>Restart App</strong> and <strong>Cancel</strong>.</li><li><strong>Floating Network Bubble</strong>: When enabled, toggle <strong>Floating Network Bubble</strong> (<em>&quot;Show on-screen draggable pill with live call count &amp; streams&quot;</em>) to show an on-screen pill with live call counts.</li><li><strong>How to use</strong>: Tap <strong>Open Network Inspector (N calls recorded)</strong>.</li><li><strong>Filters &amp; Search</strong>:<ul><li>Filter by category chips: <strong>All</strong>, <strong>gRPC Daemon</strong>, <strong>IDE Bridge</strong>, <strong>Streams</strong>, and <strong>Errors</strong>.</li><li>Search field with hint: <em>&quot;Filter by endpoint, route, or status...&quot;</em>.</li><li>View full request method, URL path, latency duration, status codes, and payloads.</li><li>Tap <strong>Clear logs</strong> to reset the captured log buffer.</li><li>Empty states: <em>&quot;No network calls captured yet&quot;</em> (when nothing has been logged) or <em>&quot;No matching calls found&quot;</em> (when search filters match nothing).</li></ul></li></ul>
+<h3 id="3-browser-diagnostic-logs">3. Browser Diagnostic Logs<a class="docs-anchor" href="#3-browser-diagnostic-logs" aria-label="Link to 3. Browser Diagnostic Logs">#</a></h3>
+<ul><li>While using the built-in browser, tap the bottom telemetry indicator to view live logs:<ul><li>Tap <strong>Show Diagnostic Logs (N)</strong> to expand the recent console log entries and error traces.</li><li>Tap <strong>Hide Diagnostic Logs</strong> to collapse them.</li></ul></li></ul>
+<h3 id="4-how-to-report-a-bug">4. How to Report a Bug<a class="docs-anchor" href="#4-how-to-report-a-bug" aria-label="Link to 4. How to Report a Bug">#</a></h3>
+<p>If you encounter an issue that cannot be resolved:</p>
+<ol><li>Open <strong>Settings → Diagnostics &amp; Performance</strong>.</li><li>Review the <strong>Current Telemetry Snapshot</strong> and <strong>Network Inspector (Live Logs)</strong> for failed calls (red status badges).</li><li>In Chat, tap the server icon to view <strong>Local Server Logs</strong> (or <strong>Server Logs (SSH)</strong> when in remote mode).</li><li>Note the error message and failed status codes, and open an issue on the AntiTox Code GitHub repository.</li></ol>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../settings-reference/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Complete Settings Reference</span></a><a class="docs-pager-card next" href="../feature-coverage/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Feature Coverage Matrix</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#quick-diagnostic-health-check-what-healthy-looks-like">🚦 Quick Diagnostic Health Check: What Healthy Looks Like</a></li><li><a href="#1-connection-server-issues">🔌 1. Connection &amp; Server Issues</a></li><li><a href="#2-ai-generation-issues">🤖 2. AI &amp; Generation Issues</a></li><li><a href="#3-terminal-linux-issues">⌨️ 3. Terminal &amp; Linux Issues</a></li><li><a href="#4-edith-voice-assistant-issues">🎙️ 4. Edith &amp; Voice Assistant Issues</a></li><li><a href="#5-app-updates-update-failures">🔄 5. App Updates &amp; Update Failures</a></li><li><a href="#6-settings-visibility-issues">⚙️ 6. Settings &amp; Visibility Issues</a></li><li><a href="#7-using-antitox-codes-built-in-diagnostics-tools">📊 7. Using AntiTox Code&#x27;s Built-in Diagnostics Tools</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

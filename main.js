@@ -284,6 +284,18 @@ document.addEventListener('DOMContentLoaded', () => {
       note: 'Protocol: codex app-server  |  Settings > Codex',
       img: 'readme/screens/chat_agent_summary.webp',
       alt: 'Agent turn summary with tool steps and token telemetry inside AntiTox Code'
+    },
+    dsh: {
+      title: 'DeepSeek Harness (dsh)',
+      lead: 'Built-in DeepSeek Harness agent supporting 24 providers or your own OpenAI, Anthropic, or Gemini-compatible API endpoint.',
+      points: [
+        'Works with DeepSeek, OpenRouter, Kimi, GLM, and custom OpenAI/Anthropic endpoints with replay-masked keys',
+        'Clean CLI uninstall that keeps your chats, settings, and provider logins intact',
+        'Shares the same Linux terminal, multi-tab editor, message queue, and MCP servers'
+      ],
+      note: 'Protocol: dsh  |  Settings > Agents',
+      img: 'readme/screens/agent_picker.webp',
+      alt: 'DeepSeek Harness and multi-agent picker inside AntiTox Code'
     }
   };
 
@@ -367,7 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Rooted Phones · Real Ubuntu',
       title: 'Real Ubuntu 22.04 / 24.04 / 26.04 with glibc, apt, and sudo.',
       desc: 'On Magisk, KernelSU, or APatch devices, install genuine Ubuntu rootfs on /data with SHA-256 verification. Mounts live inside a private namespace by default so outside apps cannot browse Ubuntu internals, while OTG USB drives and Linux toolchains run at bare-metal speed.',
-      docHref: 'guide.html?doc=chroot',
+      docHref: 'docs/chroot/',
       docLabel: 'Read Ubuntu chroot guide →',
       facts: [
         ['Root needed', 'Yes (Magisk / KernelSU / APatch)'],
@@ -380,7 +392,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Server Mode · Remote VPS',
       title: 'Run heavy repos and agents on your VPS; keep the phone light.',
       desc: 'Connect directly or through an encrypted SSH tunnel to agy_ide_bridge running on any Linux server. Chats, file explorer, terminal sessions, and builds execute on the remote machine while Android acts purely as a low-latency workspace.',
-      docHref: 'guide.html?doc=remote-server',
+      docHref: 'docs/remote-server/',
       docLabel: 'Read Server mode setup →',
       facts: [
         ['Transport', 'HTTP / Wire gRPC or SSH Tunnel'],
@@ -393,7 +405,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'Connect to PC · VS Code',
       title: 'Pair with Intelli for VS Code and continue desktop chats anywhere.',
       desc: 'Start an Antigravity, Claude Code, Codex, or OpenCode session in VS Code on Windows, macOS, or Linux, and control it live from your phone over scoped SSH keys paired via a 6-digit SPAKE2 exchange—no exposed ports or stored passwords.',
-      docHref: 'guide.html?doc=connect-to-pc-protocol',
+      docHref: 'docs/connect-to-pc-protocol/',
       docLabel: 'Read pairing protocol spec →',
       facts: [
         ['Discovery', 'mDNS Nearby PCs or host'],

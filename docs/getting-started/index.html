@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Getting Started &amp; First Launch — AntiTox Code Docs</title>
+  <meta name="description" content="Install AntiTox Code on Android, grant permissions, pick AI coding agents, set up the native Linux environment, and start coding without root.">
+  <meta name="keywords" content="AntiTox Code setup, install Android IDE, Claude Code Android setup, Termux Linux onboarding">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/getting-started/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/getting-started/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Getting Started &amp; First Launch — AntiTox Code Docs">
+  <meta property="og:description" content="Install AntiTox Code on Android, grant permissions, pick AI coding agents, set up the native Linux environment, and start coding without root.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Getting Started &amp; First Launch — AntiTox Code Docs">
+  <meta name="twitter:description" content="Install AntiTox Code on Android, grant permissions, pick AI coding agents, set up the native Linux environment, and start coding without root.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Getting Started & First Launch",
+      "name": "Getting Started & First Launch — AntiTox Code Docs",
+      "description": "Install AntiTox Code on Android, grant permissions, pick AI coding agents, set up the native Linux environment, and start coding without root.",
+      "url": "https://antitox-code.pages.dev/docs/getting-started/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/getting-started/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Getting Started & First Launch",
+          "item": "https://antitox-code.pages.dev/docs/getting-started/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Getting Started &amp; First Launch</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/" class="active">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Getting Started &amp; First Launch</span>
+      </nav>
+      <div class="docs-section-kicker">Getting Started</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>10 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/01-getting-started-and-onboarding.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-welcome-to-antitox-code-permissions-apppermissionsdialog">🚀 1. Welcome to AntiTox Code &amp; Permissions (AppPermissionsDialog)</a></li><li><a href="#2-step-1-choose-your-agents-agentssetupui">🤖 2. Step 1: Choose Your Agents (AgentsSetupUi)</a></li><li><a href="#3-setting-up-the-local-linux-environment-fullscreenlocaltoolsinstaller">📦 3. Setting Up the Local Linux Environment (FullScreenLocalToolsInstaller)</a></li><li><a href="#4-terminal-app-setup-terminallauncheronboardingdialog">🔘 4. Terminal App Setup (TerminalLauncherOnboardingDialog)</a></li><li><a href="#5-navigating-with-the-floating-app-switcher">🧭 5. Navigating with the Floating App Switcher</a></li><li><a href="#6-android-system-floating-bubble-floating-chat">🫧 6. Android System Floating Bubble (Floating Chat)</a></li><li><a href="#7-app-updates-appupdatedialog">🔄 7. App Updates (AppUpdateDialog)</a></li><li><a href="#troubleshooting-first-launch-issues">🛠️ Troubleshooting &amp; First-Launch Issues</a></li></ul></details><h1 id="01-getting-started-first-launch">01 — Getting Started &amp; First Launch</h1>
+<p>This guide walks you through opening AntiTox Code for the first time, granting system permissions, choosing your coding agents, setting up the local Linux environment, and configuring your launcher icon.</p>
+<hr>
+<h2 id="1-welcome-to-antitox-code-permissions-apppermissionsdialog">🚀 1. Welcome to AntiTox Code &amp; Permissions (<code>AppPermissionsDialog</code>)<a class="docs-anchor" href="#1-welcome-to-antitox-code-permissions-apppermissionsdialog" aria-label="Link to 🚀 1. Welcome to AntiTox Code &amp; Permissions (AppPermissionsDialog)">#</a></h2>
+<p>When you open AntiTox Code for the first time, a full-screen prompt titled <strong>Welcome to AntiTox Code</strong> appears (<em>&quot;Allow a few things so AntiTox Code can run in the background and work with your files.&quot;</em>).</p>
+<p>At the top, a progress indicator displays:</p>
+<ul><li><strong>Permissions</strong>: <em>&quot;$allowedCount of 3 allowed&quot;</em></li></ul>
+<p>Below the progress bar are the three permission options:</p>
+<ol><li><strong>Notifications</strong> (<em>&quot;Keeps the background service running and shows progress&quot;</em>):<ul><li><strong>Required</strong>. AntiTox Code runs background services (such as AI generation, local development servers, and shell commands). Without this permission, Android may terminate AntiTox Code&#x27;s background process when you switch apps or lock your phone.</li><li>Tap <strong>Allow</strong>. If not yet granted, a prompt reads <em>&quot;Allow notifications to continue&quot;</em>. Once granted, the button switches to <strong>Allowed</strong> with a checkmark.</li></ul></li><li><strong>Files</strong> (<em>&quot;Open projects and files on your storage&quot;</em>):<ul><li><strong>Optional</strong>. Allows the AI agents, the built-in IDE, and the File Explorer to open, edit, and save project files in your device storage and Downloads directory. Tap <strong>Allow</strong> to grant access.</li></ul></li><li><strong>Microphone</strong> (<em>&quot;Dictate messages and voice notes&quot;</em>):<ul><li><strong>Optional</strong>. Enables live voice dictation and voice note recording in chat. Tap <strong>Allow</strong> to grant access.</li></ul></li></ol>
+<ul><li><strong>Footnote</strong>: <em>&quot;You can change these anytime in Android settings.&quot;</em></li><li><strong>Action</strong>: Tap <strong>Continue</strong> (enabled as soon as Notifications permission is granted).</li></ul>
+<hr>
+<h2 id="2-step-1-choose-your-agents-agentssetupui">🤖 2. Step 1: Choose Your Agents (<code>AgentsSetupUi</code>)<a class="docs-anchor" href="#2-step-1-choose-your-agents-agentssetupui" aria-label="Link to 🤖 2. Step 1: Choose Your Agents (AgentsSetupUi)">#</a></h2>
+<p>Next, the first setup step appears with a progress indicator reading <strong>STEP 1 OF 2</strong>:</p>
+<ul><li><strong>Title</strong>: <strong>Choose your agents</strong></li><li><strong>Subtitle</strong>: <em>&quot;Tick the coding agents you want to use. The app runs only the ones you pick; you can change this later in Settings → Agents.&quot;</em></li></ul>
+<h3 id="available-agent-options">Available Agent Options:<a class="docs-anchor" href="#available-agent-options" aria-label="Link to Available Agent Options:">#</a></h3>
+<p>Nothing is preselected by default. You can choose any combination of the three supported agents:</p>
+<ul><li><strong>Antigravity</strong>: <em>&quot;Google&#x27;s coding agent through the agy hub: Gemini and Claude models on your Google plan.&quot;</em></li><li><strong>Claude Code</strong>: <em>&quot;Anthropic&#x27;s Claude Code CLI on this device: your Claude subscription or Anthropic Console account.&quot;</em></li><li><strong>OpenCode</strong>: <em>&quot;Open-source coding agent: 200+ providers with your own keys, any OpenAI-compatible API, and free models.&quot;</em></li></ul>
+<h3 id="selection-rules-buttons">Selection Rules &amp; Buttons:<a class="docs-anchor" href="#selection-rules-buttons" aria-label="Link to Selection Rules &amp; Buttons:">#</a></h3>
+<ul><li>If no agent is selected: The bottom button is disabled and reads <strong>Pick at least one agent</strong>.</li><li>If one agent is ticked: The button reads <strong>Continue with &lt;agent&gt;</strong> (e.g. <em>&quot;Continue with Antigravity&quot;</em>).</li><li>If several agents are ticked: The button reads <strong>Continue with N agents</strong> (e.g. <em>&quot;Continue with 2 agents&quot;</em>), and an informational note appears: <em>&quot;With several agents on, pick the agent for each new chat on the empty chat screen.&quot;</em></li><li>When you tap continue, an <strong>Applying agents</strong> modal appears (<em>&quot;Stopping the local server, then restarting the app…&quot;</em>) with a spinner while the runtime reconfigures.</li></ul>
+<h3 id="changing-agents-later">Changing Agents Later:<a class="docs-anchor" href="#changing-agents-later" aria-label="Link to Changing Agents Later:">#</a></h3>
+<p>You can reconfigure your active agents at any time in <strong>Settings → Agents</strong>:</p>
+<ul><li>Select or unselect agents.</li><li>If unchanged, the button displays <strong>No changes</strong>.</li><li>If modified, the button displays <strong>Apply and restart app</strong>.</li><li>Tapping it opens the confirmation dialog: <strong>Restart to apply?</strong> (<em>&quot;The local server stops and the app restarts with the new agents, so nothing of a turned-off agent keeps running. Replies in progress stop, and a chat of a turned-off agent is closed.&quot;</em>).</li><li>Tap <strong>Restart app</strong> to proceed (button shows a spinner and <strong>Restarting…</strong>), or <strong>Cancel</strong> to keep current settings.</li></ul>
+<hr>
+<h2 id="3-setting-up-the-local-linux-environment-fullscreenlocaltoolsinstaller">📦 3. Setting Up the Local Linux Environment (<code>FullScreenLocalToolsInstaller</code>)<a class="docs-anchor" href="#3-setting-up-the-local-linux-environment-fullscreenlocaltoolsinstaller" aria-label="Link to 📦 3. Setting Up the Local Linux Environment (FullScreenLocalToolsInstaller)">#</a></h2>
+<p>AntiTox Code checks whether the local Linux runtime is installed on your phone.</p>
+<h3 id="titles-options">Titles &amp; Options:<a class="docs-anchor" href="#titles-options" aria-label="Link to Titles &amp; Options:">#</a></h3>
+<ul><li>Title: <strong>Set up your Linux environment</strong></li><li>Subtitle: <em>&quot;AntiTox Code runs its terminal, IDE and agents on a local Linux system. Choose how to install it.&quot;</em></li><li><strong>Option 1: Full environment</strong> (Tag: <em>&quot;Recommended · ~350 MB&quot;</em>): <em>&quot;Verified rootfs with the tools and environment preconfigured.&quot;</em></li><li><strong>Option 2: Minimal</strong> (Tag: <em>&quot;~33 MB&quot;</em>): <em>&quot;Clean Termux base for your device architecture: core utilities and the package manager.&quot;</em></li><li><strong>Option 3: From a ZIP file</strong>: <em>&quot;A bootstrap backup or custom rootfs on this phone.&quot;</em> (Tap <strong>Choose file</strong> / <strong>Choose another file</strong> to select an archive). This is also how you move from the old <code>com.termux</code> build of AntiTox Code: restore the backup made there (Settings → Backups &amp; Restore → Back up environment). Its <code>com.termux</code> paths are rewritten for <code>ai.intelli</code> while it is restored.</li></ul>
+<p>The Linux system is made of Termux packages, rewritten for AntiTox Code&#x27;s package name (<code>ai.intelli</code>) as they are installed. For a full Ubuntu, run <code>pkg install proot-distro &amp;&amp; proot-distro install ubuntu</code> in the terminal.</p>
+<h3 id="installation-flow-buttons">Installation Flow &amp; Buttons:<a class="docs-anchor" href="#installation-flow-buttons" aria-label="Link to Installation Flow &amp; Buttons:">#</a></h3>
+<ul><li>Tap <strong>Install (~350 MB)</strong>, <strong>Install minimal (~33 MB)</strong>, <strong>Install from ZIP</strong>, or <strong>Install Ubuntu base</strong> (standalone).</li><li><strong>Finding the latest release</strong>: <em>&quot;Checking for the latest verified archive.&quot;</em></li><li><strong>Ready to install</strong>: <em>&quot;Review the details and confirm.&quot;</em> Displays <strong>Release</strong>, <strong>Architecture</strong>, <strong>Download size</strong>, and package URL. Tap <strong>Confirm &amp; install</strong>, or tap <strong>Change source</strong> to pick another option.</li><li><strong>Installing</strong>: <em>&quot;This takes a few minutes. You can keep using the app meanwhile.&quot;</em> (Progresses through Downloading, Extracting, Configuring, and Verifying). Tap <strong>Continue in background</strong> to let installation proceed while you use the app.</li><li><strong>Setup didn&#x27;t finish</strong>: If an error occurs, the screen shows <em>&quot;You can try again, or install from a ZIP file instead.&quot;</em> with buttons <strong>Try again</strong>, <strong>Change source</strong>, and <strong>Skip</strong>.</li><li><strong>You&#x27;re all set</strong>: Once complete, the screen confirms <em>&quot;The shell, core tools and AGY tools are installed.&quot;</em> (or <em>&quot;Ubuntu, bash, glibc and AGY tools are installed.&quot;</em> in standalone). Tap <strong>Get started</strong> to finish.</li><li><strong>Skip Button</strong>: Located in the top right corner. It allows bypassing local installation if you only plan to connect AntiTox Code to an external computer (see <a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a>). It is automatically hidden while downloading, extracting, or after success.</li><li><strong>Installer Logs</strong>: Tap <strong>Show details</strong> / <strong>Hide details</strong> to inspect live download and extraction stdout logs.</li></ul>
+<h3 id="32-bit-processor-notice">32-Bit Processor Notice:<a class="docs-anchor" href="#32-bit-processor-notice" aria-label="Link to 32-Bit Processor Notice:">#</a></h3>
+<p>If your phone has an older 32-bit processor:</p>
+<ul><li>Title: <strong>Not available on this phone</strong></li><li>Description: <em>&quot;Your phone has a 32-bit processor. The local Linux environment (terminal, IDE backend and agents running on the phone) needs a 64-bit one, so it can&#x27;t be installed here.&quot;</em></li><li>Card: <strong>You can still use AntiTox Code</strong>:<ul><li><em>&quot;Server mode: run the agents on a computer or server and connect to it&quot;</em></li><li><em>&quot;SSH: work in a terminal on another machine&quot;</em></li></ul></li><li>Action: Tap <strong>Continue to AntiTox Code</strong>.</li></ul>
+<hr>
+<h2 id="4-terminal-app-setup-terminallauncheronboardingdialog">🔘 4. Terminal App Setup (<code>TerminalLauncherOnboardingDialog</code>)<a class="docs-anchor" href="#4-terminal-app-setup-terminallauncheronboardingdialog" aria-label="Link to 🔘 4. Terminal App Setup (TerminalLauncherOnboardingDialog)">#</a></h2>
+<p>When step 2 of setup appears (or if triggered from settings), the dialog titled <strong>Terminal App Setup</strong> opens (<em>&quot;Choose how you want to open the Linux command line on your device.&quot;</em>):</p>
+<ul><li><strong>HOME SCREEN PREVIEW Card</strong>:<ul><li>Shows the main <strong>AntiTox Code</strong> app icon labeled <em>&quot;Chat &amp; IDE&quot;</em>.</li><li>Beside it, the terminal app preview icon:<ul><li>When the toggle is OFF: Shows <strong>Hidden</strong> in red with <em>&quot;In-App only&quot;</em> underneath.</li><li>When the toggle is ON: Shows <strong>Termux</strong> or <strong>AntiTerm</strong> with <em>&quot;Terminal&quot;</em> underneath.</li></ul></li></ul></li><li><strong>Toggle: Standalone Terminal App Icon</strong>:<ul><li>Description: <em>&quot;Places a dedicated icon in your app launcher for 1-tap terminal access&quot;</em>.</li><li>OFF by default.</li></ul></li><li><strong>Icon Style Picker (<code>Select Icon &amp; App Name:</code>)</strong>:<ul><li>Visible when the toggle is enabled:<ul><li><strong>AntiTerm</strong>: <em>&quot;Modern unified icon matching AntiTox Code&quot;</em> (styled to match the app).</li><li><strong>Termux</strong>: <em>&quot;Classic terminal &gt;_ prompt icon &amp; familiar name&quot;</em> (traditional black Termux icon).</li></ul></li></ul></li><li><strong>Actions</strong>:<ul><li>Tap <strong>Save &amp; Continue</strong>.</li><li><strong>Footnote</strong>: <em>&quot;You can change this anytime in Settings.&quot;</em></li></ul></li><li><strong>Settings Location</strong>: You can change this anytime under <strong>Settings → Terminal &amp; Shell</strong> via <strong>Separate Terminal App Icon</strong> and <strong>Launcher Icon &amp; Name Style</strong>.</li></ul>
+<hr>
+<h2 id="5-navigating-with-the-floating-app-switcher">🧭 5. Navigating with the Floating App Switcher<a class="docs-anchor" href="#5-navigating-with-the-floating-app-switcher" aria-label="Link to 🧭 5. Navigating with the Floating App Switcher">#</a></h2>
+<p>After completing onboarding, you arrive at the <strong>Chat</strong> screen. A compact, floating dock hovers on your screen:</p>
+<ul><li><strong>What it is</strong>: The <strong>Floating App Switcher</strong> (<code>FloatingSwitcherWidget</code>), providing 1-tap navigation between all AntiTox Code workspaces:<ul><li>💬 <strong>Chat</strong>: Returns to your conversation with the AI.</li><li>💻 <strong>IDE</strong>: Opens the code editor, project files, and Git tab.</li><li>⌨️ <strong>Terminal</strong>: Opens your Linux command prompt.</li><li>🌐 <strong>Browser</strong>: Opens the web preview browser to test websites or web apps.</li><li>📝 <strong>Notes</strong>: Opens your quick notes and to-do lists.</li><li>📁 <strong>Files</strong>: Opens the built-in file explorer to browse folders on your phone.</li></ul></li><li><strong>Moving it out of the way</strong>: Touch and drag the switcher anywhere along the edges of your screen.</li><li><strong>Auto-Collapse</strong>: After a few seconds of inactivity, the switcher smoothly shrinks into a compact bubble icon so it never obstructs your view. Tap the bubble to expand the full dock again.</li></ul>
+<hr>
+<h2 id="6-android-system-floating-bubble-floating-chat">🫧 6. Android System Floating Bubble (Floating Chat)<a class="docs-anchor" href="#6-android-system-floating-bubble-floating-chat" aria-label="Link to 🫧 6. Android System Floating Bubble (Floating Chat)">#</a></h2>
+<p>Beyond the in-app switcher dock, AntiTox Code includes an Android system-level <strong>Floating Bubble</strong>:</p>
+<ul><li><strong>What it is</strong>: An overlay bubble that hovers on top of <em>any</em> Android application on your device (browser, documentation viewer, chat, or social media).</li><li><strong>Permission</strong>: Requires Android&#x27;s <strong>Display over other apps</strong> permission.</li><li><strong>Interactions</strong>:<ul><li><strong>Drag to Move</strong>: Touch and drag the bubble to reposition it along any edge of the screen.</li><li><strong>Dismiss</strong>: Drag the bubble downward into the <strong>(X)</strong> dismiss target at the bottom center of the screen to close it.</li><li><strong>Open Floating Chat</strong>: Tap the bubble to open <code>FloatingChatActivity</code>, a floating pop-up window containing live chat and terminal sessions without leaving your current app.</li></ul></li></ul>
+<hr>
+<h2 id="7-app-updates-appupdatedialog">🔄 7. App Updates (<code>AppUpdateDialog</code>)<a class="docs-anchor" href="#7-app-updates-appupdatedialog" aria-label="Link to 🔄 7. App Updates (AppUpdateDialog)">#</a></h2>
+<p>When a newer version of AntiTox Code is released:</p>
+<ul><li>A prompt titled <strong>&quot;New update available&quot;</strong> appears showing the newest version tag, release date, and a scrollable <strong>&quot;What&#x27;s new&quot;</strong> release changelog.</li><li><strong>Actions</strong>:<ul><li><strong>Update now</strong>: Downloads the APK directly with live progress (<em>&quot;Downloading update…&quot;</em>) and prompts Android Package Installer (<em>&quot;Installing update…&quot;</em>) to update the app in-place.</li><li><strong>GitHub</strong>: Opens the GitHub release page in your external browser to review source diffs or download manually.</li><li><strong>Later</strong>: Postpones the update and dismisses the dialog.</li></ul></li></ul>
+<hr>
+<h2 id="troubleshooting-first-launch-issues">🛠️ Troubleshooting &amp; First-Launch Issues<a class="docs-anchor" href="#troubleshooting-first-launch-issues" aria-label="Link to 🛠️ Troubleshooting &amp; First-Launch Issues">#</a></h2>
+<h3 id="symptom-only-one-setup-step-appeared-during-onboarding">❌ Symptom: Only one setup step appeared during onboarding.<a class="docs-anchor" href="#symptom-only-one-setup-step-appeared-during-onboarding" aria-label="Link to ❌ Symptom: Only one setup step appeared during onboarding.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether one of the steps was previously completed.</li><li><strong>Explanation</strong>: The onboarding header displays <strong>STEP 1 OF 2</strong> only when both the agent choice and the terminal icon setup are pending. If one was already completed earlier, AntiTox Code shows only the remaining step as a single, unnumbered step.</li></ul>
+<h3 id="symptom-i-picked-the-wrong-agents-during-first-launch">❌ Symptom: I picked the wrong agents during first launch.<a class="docs-anchor" href="#symptom-i-picked-the-wrong-agents-during-first-launch" aria-label="Link to ❌ Symptom: I picked the wrong agents during first launch.">#</a></h3>
+<ul><li><strong>How to fix</strong>:<ol><li>Open <strong>Settings → Agents</strong>.</li><li>Tick or untick your desired agents (<strong>Antigravity</strong>, <strong>Claude Code</strong>, or <strong>OpenCode</strong>).</li><li>Tap <strong>Apply and restart app</strong>.</li><li>Confirm the prompt: <strong>Restart to apply?</strong> by tapping <strong>Restart app</strong>. AntiTox Code will cleanly restart the internal servers with your new agent selection.</li></ol></li></ul>
+<h3 id="symptom-i-skipped-local-tools-setup-by-mistake">❌ Symptom: I skipped local tools setup by mistake.<a class="docs-anchor" href="#symptom-i-skipped-local-tools-setup-by-mistake" aria-label="Link to ❌ Symptom: I skipped local tools setup by mistake.">#</a></h3>
+<ul><li><strong>How to fix</strong>:<ol><li>Open <strong>Settings → Terminal &amp; Shell</strong>.</li><li>Under <strong>Embedded Linux Rootfs</strong>, tap <strong>Download &amp; Install Local Tools</strong>.</li><li>Tap it to re-open the full-screen installer and complete the setup.</li></ol></li></ul>
+<h3 id="symptom-the-notification-permission-prompt-does-not-appear-or-background-tasks-stop-when-the-screen-turns-off">❌ Symptom: The notification permission prompt does not appear, or background tasks stop when the screen turns off.<a class="docs-anchor" href="#symptom-the-notification-permission-prompt-does-not-appear-or-background-tasks-stop-when-the-screen-turns-off" aria-label="Link to ❌ Symptom: The notification permission prompt does not appear, or background tasks stop when the screen turns off.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check Android battery optimization settings. Android may be aggressively putting AntiTox Code to sleep.</li><li><strong>How to fix</strong>:<ol><li>Open your phone’s system <strong>Settings → Apps → AntiTox Code</strong>.</li><li>Tap <strong>Battery</strong> (or <strong>App battery usage</strong>).</li><li>Select <strong>Unrestricted</strong> (or turn off <em>Battery Optimization</em>).</li><li>Ensure <strong>Notifications</strong> are set to <strong>Allowed</strong>.</li></ol></li></ul>
+<h3 id="symptom-local-tools-download-fails-or-freezes-at-99">❌ Symptom: Local tools download fails or freezes at 99%.<a class="docs-anchor" href="#symptom-local-tools-download-fails-or-freezes-at-99" aria-label="Link to ❌ Symptom: Local tools download fails or freezes at 99%.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check available phone storage and internet stability.</li><li><strong>How to fix</strong>:<ol><li>Check your phone storage in Android Settings to ensure you have at least 2 GB of free space.</li><li>Tap <strong>Retry</strong> on the installer screen.</li><li>If it remains stuck, restart the app, tap <strong>Skip for now</strong>, open <strong>Android Settings → Apps → AntiTox Code → Storage → &quot;Manage space&quot; → Intelli Space Manager</strong>, tap <strong>Clear Temporary Cache</strong>, and then go to <strong>Settings → Terminal &amp; Shell → Download &amp; Install Local Tools</strong>.</li></ol></li></ul>
+<h3 id="symptom-the-screen-is-completely-blank-on-first-launch">❌ Symptom: The screen is completely blank on first launch.<a class="docs-anchor" href="#symptom-the-screen-is-completely-blank-on-first-launch" aria-label="Link to ❌ Symptom: The screen is completely blank on first launch.">#</a></h3>
+<ul><li><strong>What to check</strong>: The app may still be extracting internal startup assets into its private app directory.</li><li><strong>How to fix</strong>: Wait 15 seconds. If it does not load, swipe AntiTox Code away from your Android Recent Apps list and open it once more.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><div></div><a class="docs-pager-card next" href="../chat-and-conversations/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Chat &amp; AI Conversations</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-welcome-to-antitox-code-permissions-apppermissionsdialog">🚀 1. Welcome to AntiTox Code &amp; Permissions (AppPermissionsDialog)</a></li><li><a href="#2-step-1-choose-your-agents-agentssetupui">🤖 2. Step 1: Choose Your Agents (AgentsSetupUi)</a></li><li><a href="#3-setting-up-the-local-linux-environment-fullscreenlocaltoolsinstaller">📦 3. Setting Up the Local Linux Environment (FullScreenLocalToolsInstaller)</a></li><li><a href="#4-terminal-app-setup-terminallauncheronboardingdialog">🔘 4. Terminal App Setup (TerminalLauncherOnboardingDialog)</a></li><li><a href="#5-navigating-with-the-floating-app-switcher">🧭 5. Navigating with the Floating App Switcher</a></li><li><a href="#6-android-system-floating-bubble-floating-chat">🫧 6. Android System Floating Bubble (Floating Chat)</a></li><li><a href="#7-app-updates-appupdatedialog">🔄 7. App Updates (AppUpdateDialog)</a></li><li><a href="#troubleshooting-first-launch-issues">🛠️ Troubleshooting &amp; First-Launch Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

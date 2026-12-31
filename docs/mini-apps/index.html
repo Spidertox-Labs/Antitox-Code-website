@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Mini Apps — AntiTox Code Docs</title>
+  <meta name="description" content="Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.">
+  <meta name="keywords" content="AntiTox Code Mini Apps, agapp, build phone mini apps AI">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/mini-apps/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/mini-apps/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Mini Apps — AntiTox Code Docs">
+  <meta property="og:description" content="Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mini Apps — AntiTox Code Docs">
+  <meta name="twitter:description" content="Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Mini Apps",
+      "name": "Mini Apps — AntiTox Code Docs",
+      "description": "Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.",
+      "url": "https://antitox-code.pages.dev/docs/mini-apps/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/mini-apps/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mini Apps",
+          "item": "https://antitox-code.pages.dev/docs/mini-apps/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Mini Apps</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/" class="active">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Mini Apps</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>11 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/18-mini-apps.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-the-mini-apps-screen">🧭 1. The Mini Apps screen</a></li><li><a href="#2-asking-an-agent-to-build-an-app">🤖 2. Asking an agent to build an app</a></li><li><a href="#3-running-apps">📱 3. Running apps</a></li><li><a href="#4-app-info">ℹ️ 4. App info</a></li><li><a href="#5-permission-prompts">🔐 5. Permission prompts</a></li><li><a href="#6-installing-and-updating-apps">📦 6. Installing and updating apps</a></li><li><a href="#7-sharing-apps">📤 7. Sharing apps</a></li><li><a href="#8-developer-mode">🛠️ 8. Developer mode</a></li><li><a href="#9-your-developer-key-and-its-backup">🔑 9. Your developer key and its backup</a></li><li><a href="#10-removing-apps">🗑️ 10. Removing apps</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></details><h1 id="18-mini-apps">18 — Mini Apps</h1>
+<p><strong>Mini apps</strong> are small apps that run inside AntiTox Code but look and behave like real Android apps: each opens full screen, has its own card in Recents, can have its own home-screen icon, and uses native dialogs, notifications, reminders, files and storage. An agent can build one for you in a few minutes from a sentence like <em>&quot;make me a habit tracker with a daily reminder&quot;</em>, and you can install apps other people made from a single <code>.agapp</code> file, the way you install an APK.</p>
+<p>Like Android apps, mini apps only get what you allow: each one asks before it uses the internet, your folders, notifications or other permissions, and you can change your answers at any time in <strong>App info</strong>.</p>
+<blockquote><p>Developers: the full technical guide (manifest, permissions, API, signing) is in the <code>mini_app_docs</code> folder of the AntiTox Code repository. Agents with the Mini App Developer MCP get it from the MCP.</p></blockquote>
+<hr>
+<h2 id="quick-start">🚀 Quick start<a class="docs-anchor" href="#quick-start" aria-label="Link to 🚀 Quick start">#</a></h2>
+<ol><li><strong>Open Mini Apps</strong>: open the chat drawer and tap the <strong>Mini Apps</strong> icon (the grid of squares, next to the Themes palette). AntiTox Code comes with sample apps to try: Habits, Pocket Notes, Focus, Gallery, Sky, Explorer, Dev Toolbox and Showcase.</li><li><strong>Connect the Mini App Developer MCP</strong> to your agent: in the agent&#x27;s MCP settings, tap the <strong>Mini App Developer</strong> tile in <em>Quick presets</em> (<a href="#-2-asking-an-agent-to-build-an-app">section 2</a>).</li><li><strong>Ask in chat</strong>, for example <code>/mini_app a water reminder that notifies me every 2 hours</code>, or just <em>&quot;Build me a mini app that …&quot;</em>.</li><li><strong>Open the new app</strong> in Mini Apps. Changes the agent makes show up in the open app straight away.</li></ol>
+<hr>
+<h2 id="1-the-mini-apps-screen">🧭 1. The Mini Apps screen<a class="docs-anchor" href="#1-the-mini-apps-screen" aria-label="Link to 🧭 1. The Mini Apps screen">#</a></h2>
+<p>Every mini app is an icon in a grid. <strong>Tap</strong> an app to open it; <strong>long-press</strong> it for <strong>App info</strong>.</p>
+<p>Under each icon:</p>
+<div class="table-wrap"><table><thead><tr><th>Label</th><th>Meaning</th></tr></thead><tbody><tr><td><code>1.0.0</code></td><td>An installed app (from a signed package) and its version</td></tr><tr><td><code>DEV · 1.0.0</code></td><td>A development app: a folder in <code>~/mini-apps</code> that an agent (or you) is working on</td></tr><tr><td><code>modified</code> (red)</td><td>An installed app whose files were changed after installing: it won&#x27;t open</td></tr></tbody></table></div>
+<p>Icons in the top bar:</p>
+<div class="table-wrap"><table><thead><tr><th>Icon</th><th>What it does</th></tr></thead><tbody><tr><td><code>&lt;/&gt;</code> <strong>Developer mode</strong></td><td>Turns development apps on or off (<a href="#-8-developer-mode">section 8</a>)</td></tr><tr><td>Install icon</td><td><strong>Install from a file</strong> or <strong>Install from a link</strong> (<a href="#-6-installing-and-updating-apps">section 6</a>)</td></tr><tr><td>Key icon <strong>Developer key</strong></td><td>Your key for signing apps you share (<a href="#-9-your-developer-key-and-its-backup">section 9</a>)</td></tr><tr><td>Refresh</td><td>Looks for new or changed apps (this also happens every time you come back to the screen)</td></tr></tbody></table></div>
+<p>If you have a developer key that isn&#x27;t backed up, a red card says <strong>Your developer key isn&#x27;t backed up</strong> with a <strong>Back up</strong> button.</p>
+<p>With no apps at all the screen says <em>&quot;No mini apps yet&quot;</em> and suggests asking an agent to build one.</p>
+<p>A folder in <code>~/mini-apps</code> that isn&#x27;t a working app (for example its <code>manifest.json</code> has a mistake, or two folders use the same id) is listed in red on this screen with the reason, also when there are no apps yet.</p>
+<hr>
+<h2 id="2-asking-an-agent-to-build-an-app">🤖 2. Asking an agent to build an app<a class="docs-anchor" href="#2-asking-an-agent-to-build-an-app" aria-label="Link to 🤖 2. Asking an agent to build an app">#</a></h2>
+<p>Any agent can write a mini app: it is just a folder of web files in <code>~/mini-apps/&lt;name&gt;/</code>. The <strong>Mini App Developer</strong> MCP makes this much better: the agent can read the mini app guide, create the app, open it on your phone, read its errors, look at screenshots, fix problems, and sign and install it, all by itself.</p>
+<p><strong>Add the preset once</strong> in the MCP settings of the agent you use. It is a tile in <em>Quick presets</em>:</p>
+<div class="table-wrap"><table><thead><tr><th>Agent</th><th>Where</th></tr></thead><tbody><tr><td>Antigravity</td><td>Settings → Antigravity → MCP Servers → <strong>Mini App Developer</strong></td></tr><tr><td>Claude Code</td><td>Settings → Claude Code → MCP → <strong>Mini App Developer</strong></td></tr><tr><td>Codex</td><td>Settings → Codex → MCP → <strong>Mini App Developer</strong></td></tr><tr><td>OpenCode</td><td>Settings → OpenCode → MCP servers → <strong>Mini App Developer</strong></td></tr></tbody></table></div>
+<p>Then start a new chat (or reload the agent&#x27;s tools) so the agent sees it.</p>
+<p><strong>Use the <code>/mini_app</code> slash command</strong>: type <code>/mini_app</code> followed by what the app should do. It tells the agent to build a mini app with the Mini App Developer MCP. Like the other built-in commands, it is listed in <strong>Settings → Slash Commands</strong>, where you can change it.</p>
+<p>Good requests say what the app is for and what it needs:</p>
+<ul><li><em>&quot;/mini_app a shopping list I can share with WhatsApp&quot;</em></li><li><em>&quot;/mini_app a gallery for my Camera folder, read only&quot;</em></li><li><em>&quot;/mini_app a weather app for my city with a rain alert in the morning&quot;</em></li></ul>
+<p>The agent should ask only for the permissions the app really needs. You will see them when the app first opens.</p>
+<hr>
+<h2 id="3-running-apps">📱 3. Running apps<a class="docs-anchor" href="#3-running-apps" aria-label="Link to 📱 3. Running apps">#</a></h2>
+<ul><li><strong>Open</strong> an app from the grid, from Recents, or from its home-screen icon. An app that is already running comes back exactly where you left it.</li><li><strong>Back</strong> on the app&#x27;s first screen puts it in the background, like a normal app, so it reopens instantly.</li><li><strong>Recents:</strong> each mini app has its own card, with its name, icon and color.</li><li><strong>Home-screen icon:</strong> App info → <strong>Add to home screen</strong>. If your launcher can&#x27;t, you see <em>&quot;This launcher can&#x27;t add shortcuts&quot;</em>.</li><li><strong>Development apps</strong> show <code>DEV</code> on their start screen and a small round <strong>developer bubble</strong> (<code>⋯</code>) you can drag anywhere. It opens a menu: <strong>Reload</strong>, <strong>Console</strong> (the app&#x27;s messages and errors), <strong>DevTools (elements, network, storage)</strong>, <strong>App info &amp; permissions</strong>, <strong>Add to home screen</strong> and <strong>Close app</strong>. You mostly need it when something looks wrong: the <strong>Console</strong> shows what failed.</li></ul>
+<hr>
+<h2 id="4-app-info">ℹ️ 4. App info<a class="docs-anchor" href="#4-app-info" aria-label="Link to ℹ️ 4. App info">#</a></h2>
+<p>Long-press an app in Mini Apps (or developer bubble → <strong>App info &amp; permissions</strong>).</p>
+<div class="table-wrap"><table><thead><tr><th>Part</th><th>What you see and can do</th></tr></thead><tbody><tr><td>Header</td><td>Name, version and id; <em>&quot;Installed · signed by &lt;developer&gt; · &lt;key&gt;&quot;</em> or <em>&quot;Development app (unsigned) · ~/mini-apps/&lt;folder&gt;&quot;</em></td></tr><tr><td><strong>Permissions</strong></td><td>One switch per permission, e.g. <strong>Internet</strong> (<em>&quot;Only: api.example.com&quot;</em>), <strong>Folder /sdcard/Download</strong> (<em>&quot;Read only&quot;</em>), <strong>Notifications</strong>. Required ones are marked <strong>Required</strong>. An app without permissions says <em>&quot;This app asks for no permissions. It can only use its own storage.&quot;</em></td></tr><tr><td><strong>Folders you picked</strong></td><td>Folders you gave the app from the folder picker, each with <strong>Remove</strong></td></tr><tr><td><strong>Background</strong></td><td>Scheduled reminders, background tasks with their last run and <strong>Run now</strong>, how many of the 48 daily background runs were used, and warnings with a <strong>Fix</strong> / <strong>Allow</strong> button when Android may delay them</td></tr><tr><td><strong>Storage</strong></td><td>Where the app&#x27;s code and data are; which apps it shares data with</td></tr><tr><td><strong>Clear data</strong></td><td>Deletes the app&#x27;s storage, databases, files, logs, reminders and background tasks. The app stays.</td></tr><tr><td><strong>Reset permissions</strong></td><td>Forgets all your permission answers; the app asks again next time</td></tr><tr><td><strong>Add to home screen</strong></td><td>A launcher icon for the app</td></tr><tr><td><strong>Uninstall</strong></td><td>Installed apps only: removes the app and all its data</td></tr><tr><td><strong>Share app</strong></td><td>Installed apps only: sends the original signed package</td></tr><tr><td><strong>Export signed package</strong></td><td>Development apps only: signs the app with your developer key so you can share it</td></tr></tbody></table></div>
+<p>Turning off a required permission asks first (<em>&quot;&lt;App&gt; needs this&quot;</em>, <strong>Turn off</strong> / <strong>Keep</strong>): without it the app won&#x27;t open.</p>
+<hr>
+<h2 id="5-permission-prompts">🔐 5. Permission prompts<a class="docs-anchor" href="#5-permission-prompts" aria-label="Link to 🔐 5. Permission prompts">#</a></h2>
+<ul><li><strong>First launch:</strong> a dialog titled <strong>&lt;App&gt; wants to</strong> lists what the app asks for, each with a switch. Turn off what you don&#x27;t want and tap <strong>Continue</strong>, or <strong>Deny all</strong>. <em>&quot;You can change these later in App info.&quot;</em></li><li><strong>Later:</strong> an app can ask again for one permission: <strong>Allow &lt;App&gt; to use this?</strong> with <strong>Allow</strong> / <strong>Don&#x27;t allow</strong>.</li><li><strong>Camera and microphone:</strong> asked the first time the app uses them, for example when it opens the camera to take a photo; Android may then ask for AntiTox Code&#x27;s own camera or microphone permission.</li><li><strong>Required permissions:</strong> some apps can&#x27;t work without a permission. In the permission dialog, the button to refuse then reads <strong>Don&#x27;t allow (app can&#x27;t run)</strong>. If you don&#x27;t allow it, the app shows <strong>&lt;App&gt; can&#x27;t run without</strong> with <strong>Review permissions</strong> and <strong>Close</strong>.</li><li><strong>All your files, or your whole home or storage folder:</strong> these switches start off and need you to <strong>type a confirmation phrase</strong> under a red warning before they turn on. Only do this for an app you trust completely; a narrower folder is almost always enough.</li><li><strong>When an app is updated</strong> and asks for more (another website, another folder, more access), you are asked again for just that. If it asks for less, your answers stay.</li></ul>
+<p>A mini app can never reach other apps&#x27; data, AntiTox Code&#x27;s own settings and keys, or hidden folders like <code>~/.ssh</code>, whatever you allow.</p>
+<hr>
+<h2 id="6-installing-and-updating-apps">📦 6. Installing and updating apps<a class="docs-anchor" href="#6-installing-and-updating-apps" aria-label="Link to 📦 6. Installing and updating apps">#</a></h2>
+<p>Apps from other people come as one <strong><code>.agapp</code></strong> file. Get it any way you like and open it:</p>
+<ul><li><strong>Tap the file</strong> in WhatsApp, Telegram, Gmail, Files or your browser&#x27;s downloads, and pick <strong>Mini app installer</strong> if Android asks.</li><li>In AntiTox Code&#x27;s <strong>Files</strong>, tap the file → <strong>Install mini app</strong>.</li><li><strong>Share</strong> the file to <strong>Mini app</strong>.</li><li>In Mini Apps: install icon → <strong>Install from a file</strong>, or <strong>Install from a link</strong> and paste an <code>https://</code> link to the <code>.agapp</code> (for example from a GitHub release).</li></ul>
+<p>The installer shows who signed the app (<strong>Signed by &lt;developer&gt;</strong> and a key code), the version, and the permissions it will ask for. Tap <strong>Install</strong>, then <strong>Open</strong> or <strong>Done</strong>.</p>
+<p><strong>Updates</strong> work the same way: open the newer file and the installer says <strong>Update</strong>. Your data and permission choices are kept. An older version shows <strong>Downgrade</strong> in red and needs your OK.</p>
+<p>The installer refuses a package when:</p>
+<ul><li>it is signed by a <strong>different developer</strong> than the installed app (only the original developer can update it; you would have to uninstall first, which deletes its data);</li><li>a <strong>development app with the same id</strong> is in <code>~/mini-apps</code> (rename or delete that folder first);</li><li>its files were <strong>changed after signing</strong>, or it isn&#x27;t a valid package.</li></ul>
+<p>An installed app is checked every time it loads: if its files are changed afterwards, it is labeled <strong>modified</strong> and won&#x27;t open until you reinstall it from its developer.</p>
+<hr>
+<h2 id="7-sharing-apps">📤 7. Sharing apps<a class="docs-anchor" href="#7-sharing-apps" aria-label="Link to 📤 7. Sharing apps">#</a></h2>
+<ul><li><strong>An app you installed:</strong> App info → <strong>Share app</strong>. It sends the exact package you installed, still signed by its developer.</li><li><strong>An app you (or your agent) made:</strong> App info → <strong>Export signed package</strong>. AntiTox Code signs it with your developer key, saves it in <code>~/mini-apps-dist/</code>, and opens the share sheet. You need a developer key first (<a href="#-9-your-developer-key-and-its-backup">section 9</a>).</li></ul>
+<p>Before sharing a new version, make sure its version number was raised (ask the agent to bump it).</p>
+<hr>
+<h2 id="8-developer-mode">🛠️ 8. Developer mode<a class="docs-anchor" href="#8-developer-mode" aria-label="Link to 🛠️ 8. Developer mode">#</a></h2>
+<p>The <code>&lt;/&gt;</code> icon in Mini Apps turns <strong>Developer mode</strong> on or off. It is on by default.</p>
+<ul><li><strong>On:</strong> development apps (the <code>DEV</code> ones in <code>~/mini-apps</code>) run, with the developer bubble.</li><li><strong>Off:</strong> only installed, signed apps run. Development apps are dimmed and say they need Developer mode.</li></ul>
+<p>If you only use apps from other people, you can turn it off.</p>
+<hr>
+<h2 id="9-your-developer-key-and-its-backup">🔑 9. Your developer key and its backup<a class="docs-anchor" href="#9-your-developer-key-and-its-backup" aria-label="Link to 🔑 9. Your developer key and its backup">#</a></h2>
+<p>To share apps you made, AntiTox Code signs them with <strong>your developer key</strong>. People who install your app can then only update it with a package signed by the same key, so nobody else can replace your app.</p>
+<p><strong>Create the key:</strong> Mini Apps → key icon → <strong>Create</strong>, and enter your name or team (shown to people who install your apps).</p>
+<p><strong>Back it up right away.</strong> The key lives inside Intelli. If you uninstall AntiTox Code, clear its data or lose the phone without a backup, <strong>your apps can never be updated again</strong>. AntiTox Code asks you to back up right after creating the key (<strong>Back up your new key</strong>):</p>
+<ol><li>Choose a password (8 characters or more) and type it twice.</li><li>Tap <strong>Back up</strong>. AntiTox Code saves a locked <code>.agkey</code> file in your phone&#x27;s <strong>Download/Intelli</strong> folder. That folder stays even if AntiTox Code is uninstalled.</li><li>The share sheet opens: also save a copy in Google Drive or email it to yourself.</li></ol>
+<p>Until the key is backed up, Mini Apps shows <strong>Your developer key isn&#x27;t backed up</strong>. Tap <strong>Back up</strong> there, or use the key icon → <strong>Back up now</strong>.</p>
+<p>The password is typed only on your phone. The AI agent never sees your key or your password, even when it asks AntiTox Code to show you the backup screen. Nobody can recover a forgotten password, so keep it somewhere safe.</p>
+<p><strong>Restore the key</strong> on a new phone or after reinstalling AntiTox Code: Mini Apps → key icon → <strong>Import</strong>, pick the <code>.agkey</code> file and type its password. Importing replaces the key on this phone. The same file also lets a developer sign apps on a PC.</p>
+<hr>
+<h2 id="10-removing-apps">🗑️ 10. Removing apps<a class="docs-anchor" href="#10-removing-apps" aria-label="Link to 🗑️ 10. Removing apps">#</a></h2>
+<ul><li><strong>Installed apps:</strong> App info → <strong>Uninstall</strong>. The app and all its data (storage, files, reminders, background tasks, notifications) are removed, and its home-screen icon stops working.</li><li><strong>Development apps:</strong> delete their folder in <code>~/mini-apps</code> (or ask the agent to). Use <strong>Clear data</strong> first if you also want their data gone. A sample app you delete doesn&#x27;t come back.</li></ul>
+<hr>
+<h2 id="troubleshooting">🛠️ Troubleshooting<a class="docs-anchor" href="#troubleshooting" aria-label="Link to 🛠️ Troubleshooting">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody><tr><td>A new app doesn&#x27;t show in Mini Apps</td><td>Tap Refresh. If its folder is listed in red, that line says what is wrong (usually its <code>manifest.json</code>): tell the agent, or ask it to check the app (the Mini App Developer MCP can validate it).</td></tr><tr><td>A <code>DEV</code> app says it needs Developer mode</td><td>Tap <code>&lt;/&gt;</code> in Mini Apps to turn Developer mode on.</td></tr><tr><td><em>&quot;&lt;App&gt; can&#x27;t run without …&quot;</em></td><td>Tap <strong>Review permissions</strong> and allow what it needs, or turn it on in App info.</td></tr><tr><td>A feature doesn&#x27;t work and the app says it isn&#x27;t allowed</td><td>Turn the permission on in App info, or tap <strong>Reset permissions</strong> to be asked again.</td></tr><tr><td>Reminders come late</td><td>App info → Background → <strong>Fix</strong> to give AntiTox Code <em>Alarms &amp; reminders</em> access, and <strong>Allow</strong> to stop battery optimization.</td></tr><tr><td>Background updates don&#x27;t happen</td><td>Battery saver skips them; check App info → Background for the last run and its reason.</td></tr><tr><td>The app shows <strong>modified</strong></td><td>Its files were changed after installing. Uninstall it and install it again from the developer.</td></tr><tr><td><em>&quot;This package is signed by a different developer…&quot;</em></td><td>Only the original developer can update the app. Uninstall the old one first if you trust the new one (its data is deleted).</td></tr><tr><td><em>&quot;A development app with the id … is in ~/mini-apps/…&quot;</em></td><td>Rename or delete that development folder, then install.</td></tr><tr><td>Lost the developer key</td><td>Restore it from your <code>.agkey</code> backup (Import). Without a backup, apps you shared can&#x27;t be updated.</td></tr><tr><td>Something looks broken in an app you&#x27;re building</td><td>Developer bubble → <strong>Console</strong> shows the errors; tell the agent what it says.</td></tr></tbody></table></div>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../android-development/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Building Android Apps on the Phone</span></a><a class="docs-pager-card next" href="../mcp-servers-and-tools/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">MCP Servers &amp; Tools</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#quick-start">🚀 Quick start</a></li><li><a href="#1-the-mini-apps-screen">🧭 1. The Mini Apps screen</a></li><li><a href="#2-asking-an-agent-to-build-an-app">🤖 2. Asking an agent to build an app</a></li><li><a href="#3-running-apps">📱 3. Running apps</a></li><li><a href="#4-app-info">ℹ️ 4. App info</a></li><li><a href="#5-permission-prompts">🔐 5. Permission prompts</a></li><li><a href="#6-installing-and-updating-apps">📦 6. Installing and updating apps</a></li><li><a href="#7-sharing-apps">📤 7. Sharing apps</a></li><li><a href="#8-developer-mode">🛠️ 8. Developer mode</a></li><li><a href="#9-your-developer-key-and-its-backup">🔑 9. Your developer key and its backup</a></li><li><a href="#10-removing-apps">🗑️ 10. Removing apps</a></li><li><a href="#troubleshooting">🛠️ Troubleshooting</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

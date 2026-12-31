@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MCP Servers &amp; Tools — AntiTox Code Docs</title>
+  <meta name="description" content="Enable 10 built-in MCP servers (Browser, Terminal, Android Automation, Edith, Notes, REA, Stitch, Themes) and install custom MCP servers.">
+  <meta name="keywords" content="MCP servers Android, Model Context Protocol mobile, Browser MCP, Android Automation MCP">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/mcp-servers-and-tools/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/mcp-servers-and-tools/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="MCP Servers &amp; Tools — AntiTox Code Docs">
+  <meta property="og:description" content="Enable 10 built-in MCP servers (Browser, Terminal, Android Automation, Edith, Notes, REA, Stitch, Themes) and install custom MCP servers.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MCP Servers &amp; Tools — AntiTox Code Docs">
+  <meta name="twitter:description" content="Enable 10 built-in MCP servers (Browser, Terminal, Android Automation, Edith, Notes, REA, Stitch, Themes) and install custom MCP servers.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "MCP Servers & Tools",
+      "name": "MCP Servers & Tools — AntiTox Code Docs",
+      "description": "Enable 10 built-in MCP servers (Browser, Terminal, Android Automation, Edith, Notes, REA, Stitch, Themes) and install custom MCP servers.",
+      "url": "https://antitox-code.pages.dev/docs/mcp-servers-and-tools/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/mcp-servers-and-tools/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MCP Servers & Tools",
+          "item": "https://antitox-code.pages.dev/docs/mcp-servers-and-tools/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">MCP Servers &amp; Tools</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/" class="active">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>MCP Servers &amp; Tools</span>
+      </nav>
+      <div class="docs-section-kicker">Automation &amp; Tools</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/09-mcp-servers-and-tools.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-what-is-an-mcp-server">💡 1. What is an MCP Server?</a></li><li><a href="#2-quick-presets-built-in-integrations">⚡ 2. Quick Presets &amp; Built-In Integrations</a></li><li><a href="#3-cascade-mcp-marketplace-1-click-installs">🛒 3. Cascade MCP Marketplace (1-Click Installs)</a></li><li><a href="#4-adding-editing-custom-servers">➕ 4. Adding &amp; Editing Custom Servers</a></li><li><a href="#5-server-list-tool-inspection-deletion">📋 5. Server List, Tool Inspection &amp; Deletion</a></li><li><a href="#troubleshooting-mcp-issues">🛠️ Troubleshooting MCP Issues</a></li></ul></details><h1 id="09-tools-mcp-servers">09 — Tools &amp; MCP Servers</h1>
+<p>AntiTox Code features deep integration with the open-source <strong>Model Context Protocol (MCP)</strong>. MCP standardizes how AI agents communicate with local processes and remote services, giving agents the ability to run shell commands, automate mobile apps, browse the web, read files, and trigger assistant actions.</p>
+<hr>
+<h2 id="1-what-is-an-mcp-server">💡 1. What is an MCP Server?<a class="docs-anchor" href="#1-what-is-an-mcp-server" aria-label="Link to 💡 1. What is an MCP Server?">#</a></h2>
+<p>Large Language Models on their own can only generate text based on training data. An <strong>MCP Server</strong> acts as a bridge between the AI model and external tools:</p>
+<ul><li>The server declares what functions or tools it can perform (for example, taking a browser screenshot or running a bash command).</li><li>The agent calls these functions with arguments when reasoning through your prompt.</li><li>AntiTox Code routes the requests to the local bridge or process, enforces user permissions, and sends the structured response back to the agent.</li></ul>
+<p>AntiTox Code manages MCP configurations through the global <code>mcp_config.json</code> file and provides a clean graphical interface in <strong>Settings → MCP Servers</strong>. At the top of the screen, you will see the overview: <em>&quot;Configure local process (Stdio) or remote (SSE) MCP servers&quot;</em>.</p>
+<hr>
+<h2 id="2-quick-presets-built-in-integrations">⚡ 2. Quick Presets &amp; Built-In Integrations<a class="docs-anchor" href="#2-quick-presets-built-in-integrations" aria-label="Link to ⚡ 2. Quick Presets &amp; Built-In Integrations">#</a></h2>
+<p>In the <strong>Quick Presets &amp; Templates</strong> section, AntiTox Code provides nine pre-configured, one-tap server templates, plus <strong>REA</strong>:</p>
+<div class="table-wrap"><table><thead><tr><th>Preset Name</th><th>Subtitle / Function</th><th>Transport &amp; Connection</th></tr></thead><tbody><tr><td><strong>Custom Plugin MCP</strong></td><td><em>Pick an installed plugin</em></td><td>Opens a picker allowing you to select and expose the MCP tools bundled with an installed plugin</td></tr><tr><td><strong>Plugin Developer</strong></td><td><em>Build &amp; test AntiTox Code plugins</em></td><td>Local bridge <code>/extension_developer</code> for creating and testing custom AntiTox Code plugins</td></tr><tr><td><strong>Browser</strong></td><td><em>Control the in-app browser</em></td><td>Local bridge <code>/browser</code> (<code>browser_mcp</code>) for navigating web pages, clicking elements, filling inputs, and evaluating JavaScript</td></tr><tr><td><strong>Terminal</strong></td><td><em>Run commands in the terminal</em></td><td>Local bridge <code>/terminal</code> (<code>terminal_mcp</code>) for running shell commands and inspecting build processes</td></tr><tr><td><strong>Android</strong></td><td><em>Tap, type &amp; read this phone</em></td><td>Local bridge <code>/android</code> (<code>android_automation_mcp</code>) for device automation, screen reading, and UI interaction</td></tr><tr><td><strong>Notes &amp; To-dos</strong></td><td><em>Read &amp; edit your notes</em></td><td>Local bridge <code>/notes</code> (<code>notes_mcp</code>) for searching, reading, creating, and modifying local user notes</td></tr><tr><td><strong>Edith</strong></td><td><em>Voice control of this app</em></td><td>Local bridge <code>/edith</code> (<code>edith_mcp</code>) for voice-driven tool invocation, project creation, and task management</td></tr><tr><td><strong>Theme</strong></td><td><em>Create &amp; switch app themes</em></td><td>Local bridge <code>/theme</code> (<code>theme_mcp</code>) for generating, previewing, and applying custom app color schemes</td></tr><tr><td><strong>Stitch</strong></td><td><em>Google Stitch UI design · API key</em></td><td>Remote SSE endpoint (<code>https://stitch.googleapis.com/mcp</code>) for generating UI prototypes using Google Stitch (requires entering your <code>X-Goog-Api-Key</code> in HTTP headers)</td></tr><tr><td><strong>REA</strong></td><td><em>Reverse engineering · APK &amp; native</em></td><td>Local Stdio server (<code>rea-mcp</code>) for analyzing APKs, Flutter, React Native and native code. Opens a dialog to choose how the agent sees its tools and which tool groups it may use; needs REA installed in <strong>Settings → REA</strong> first. The same preset is in Claude Code&#x27;s and OpenCode&#x27;s MCP settings. See <a href="../reverse-engineering-rea/">16 — Reverse Engineering with REA</a>.</td></tr></tbody></table></div>
+<p>Tapping any preset tile opens the editor with all required arguments pre-filled, making it easy to configure or activate in seconds. If a preset is already active, its tile displays an added badge.</p>
+<hr>
+<h2 id="3-cascade-mcp-marketplace-1-click-installs">🛒 3. Cascade MCP Marketplace (1-Click Installs)<a class="docs-anchor" href="#3-cascade-mcp-marketplace-1-click-installs" aria-label="Link to 🛒 3. Cascade MCP Marketplace (1-Click Installs)">#</a></h2>
+<p>Below the header card, tap <strong>Browse MCP Catalog / Marketplace (1-Click)</strong> to open the <strong>Cascade MCP Catalog</strong> dialog:</p>
+<ul><li><strong>Search Bar</strong>: Type into the search input (<em>&quot;Search MCP packages (e.g. Firebase, BigQuery, Firestore)...&quot;</em>) to find community and enterprise integrations.</li><li><strong>Package Details</strong>: Each entry in the marketplace displays:<ul><li>Package title and unique package identifier (<code>ID: ...</code>).</li><li>Trust level pill (e.g. verified or community badges).</li><li>Clear plain-language description of what capabilities the package adds.</li><li>Connection mode indicator: <strong>⚡ Stdio</strong> (showing CLI command and template arguments) or <strong>🌐 Remote</strong> (showing the SSE endpoint URL).</li></ul></li><li><strong>README Documentation</strong>: Tap <strong>README</strong> on any package card to open a full markdown preview of the documentation, setup requirements, and available tools without leaving the app.</li><li><strong>1-Click Install</strong>: Tap the terracotta <strong>Install</strong> button. AntiTox Code downloads the package configuration and writes it to your configuration file. When completed, the button updates to a green checkmark with an <strong>Installed</strong> badge.</li></ul>
+<hr>
+<h2 id="4-adding-editing-custom-servers">➕ 4. Adding &amp; Editing Custom Servers<a class="docs-anchor" href="#4-adding-editing-custom-servers" aria-label="Link to ➕ 4. Adding &amp; Editing Custom Servers">#</a></h2>
+<p>To add any custom local or remote MCP server:</p>
+<ol><li>Tap the <strong>Add Server</strong> button under the overview card.</li><li>The <strong>Add MCP Server</strong> dialog opens (or <strong>Edit MCP Server</strong> when tapping an existing item in the list).</li><li>Select your configuration mode at the top:<ul><li><strong>Stdio</strong>: For local processes, Node.js scripts, Python utilities, and command-line binaries.</li><li><strong>SSE</strong>: For remote HTTP Server-Sent Events endpoints (e.g. cloud services or web hooks).</li><li><strong>Raw</strong>: For directly pasting or inspecting the raw JSON configuration block with a <strong>Format</strong> button.</li></ul></li></ol>
+<h3 id="stdio-mode-fields">Stdio Mode Fields<a class="docs-anchor" href="#stdio-mode-fields" aria-label="Link to Stdio Mode Fields">#</a></h3>
+<ul><li><strong>Server Name \</strong>*: Unique identifier for the server (e.g. <code>filesystem</code>, <code>github</code>, or <code>postgres</code>).</li><li><strong>Command \</strong>*: Executable command (e.g. <code>npx</code>, <code>python3</code>, <code>node</code>, or <code>uvx</code>).</li><li><strong>Arguments (space separated)</strong>: Command flags and target directory (e.g. <code>-y @modelcontextprotocol/server-filesystem .</code>).</li><li><strong>Working Directory (optional)</strong>: Directory where the process will execute (e.g. <code>~/projects/my-app</code>).</li><li><strong>Environment Variables (KEY=VALUE per line)</strong>: API keys or configuration settings needed by the process (e.g. <code>API_KEY=xyz</code> or <code>DEBUG=true</code>).</li></ul>
+<h3 id="sse-mode-fields">SSE Mode Fields<a class="docs-anchor" href="#sse-mode-fields" aria-label="Link to SSE Mode Fields">#</a></h3>
+<ul><li><strong>Server Name \</strong>*: Name identifying the remote tool server.</li><li><strong>SSE Endpoint URL \</strong>*: Full HTTP/HTTPS address (e.g. <code>https://stitch.googleapis.com/mcp</code> or <code>http://127.0.0.1:8000/sse</code>).</li><li><strong>HTTP Headers (Header: Value per line)</strong>: Authentication and authorization headers (e.g. <code>Authorization: Bearer token</code> or <code>X-Goog-Api-Key: AQ...</code>).</li></ul>
+<p><em>(Note: MCP in AntiTox Code connects via local process Stdio or remote SSE HTTP streams; raw WebSockets are not used by the standard dialog).</em></p>
+<ol><li>Tap <strong>Save</strong>.</li></ol>
+<hr>
+<h2 id="5-server-list-tool-inspection-deletion">📋 5. Server List, Tool Inspection &amp; Deletion<a class="docs-anchor" href="#5-server-list-tool-inspection-deletion" aria-label="Link to 📋 5. Server List, Tool Inspection &amp; Deletion">#</a></h2>
+<p>The <strong>Configured Servers</strong> section lists all active connections:</p>
+<ul><li><strong>Header</strong>: Shows total active servers and cumulative tool count (e.g. <em>&quot;Configured Servers (4)&quot;</em> and <em>&quot;28 tools available&quot;</em>).</li><li><strong>Server Card</strong>: Each item displays the server name, connection status badge, transport type, and a collapsible list of all exposed tools with their input schema descriptions.</li><li><strong>Removing a Server</strong>: Tap the trash / delete icon next to any configured server to display the confirmation dialog:<ul><li>Title: <strong>Remove MCP Server?</strong></li><li>Message: <em>&quot;Are you sure you want to remove \&quot;[name]\&quot; from global mcp_config.json? The server and its tools will be disconnected.&quot;</em></li><li>Tap <strong>Remove</strong> to delete the server, or <strong>Cancel</strong> to abort.</li></ul></li></ul>
+<hr>
+<h2 id="troubleshooting-mcp-issues">🛠️ Troubleshooting MCP Issues<a class="docs-anchor" href="#troubleshooting-mcp-issues" aria-label="Link to 🛠️ Troubleshooting MCP Issues">#</a></h2>
+<h3 id="symptom-the-server-shows-an-error-or-fails-to-start-in-stdio-mode">❌ Symptom: The server shows an error or fails to start in Stdio mode.<a class="docs-anchor" href="#symptom-the-server-shows-an-error-or-fails-to-start-in-stdio-mode" aria-label="Link to ❌ Symptom: The server shows an error or fails to start in Stdio mode.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if the command binary exists in Termux (e.g. <code>node</code>, <code>python</code>, or <code>uvx</code>).</li><li><strong>How to fix</strong>:<ol><li>Open the <strong>Terminal</strong> screen.</li><li>Run <code>which &lt;command&gt;</code> (for example, <code>which npx</code> or <code>which python3</code>).</li><li>If missing, install it via Termux (e.g. <code>pkg install nodejs</code> or <code>pkg install python</code>).</li><li>Ensure arguments do not contain syntax errors or invalid paths.</li></ol></li></ul>
+<h3 id="symptom-remote-sse-server-displays-connection-timeout-or-http-error">❌ Symptom: Remote SSE server displays connection timeout or HTTP error.<a class="docs-anchor" href="#symptom-remote-sse-server-displays-connection-timeout-or-http-error" aria-label="Link to ❌ Symptom: Remote SSE server displays connection timeout or HTTP error.">#</a></h3>
+<ul><li><strong>What to check</strong>: Verify the server URL and HTTP headers.</li><li><strong>How to fix</strong>:<ol><li>Open <strong>Settings → MCP Servers</strong> and tap the server to edit.</li><li>Verify that the <strong>SSE Endpoint URL</strong> is reachable from your phone network.</li><li>In <strong>HTTP Headers</strong>, make sure each header is formatted as <code>HeaderName: HeaderValue</code> on its own line and check that your API key or token has not expired.</li><li>Tap <strong>Save</strong> to reconnect.</li></ol></li></ul>
+<h3 id="symptom-a-tool-call-from-the-agent-is-rejected-or-blocked">❌ Symptom: A tool call from the agent is rejected or blocked.<a class="docs-anchor" href="#symptom-a-tool-call-from-the-agent-is-rejected-or-blocked" aria-label="Link to ❌ Symptom: A tool call from the agent is rejected or blocked.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check your agent command approval policies in <strong>Settings → Commands &amp; Permissions</strong>.</li><li><strong>How to fix</strong>:<ol><li>If approval mode is set to require confirmation for all commands, watch for approval bottom sheets or toast alerts when the AI attempts a tool call.</li><li>Tap <strong>Approve</strong> on the prompt to allow the action to proceed.</li></ol></li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../mini-apps/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Mini Apps</span></a><a class="docs-pager-card next" href="../plugins-and-skills/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Skills, Plugins &amp; Slash Commands</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-what-is-an-mcp-server">💡 1. What is an MCP Server?</a></li><li><a href="#2-quick-presets-built-in-integrations">⚡ 2. Quick Presets &amp; Built-In Integrations</a></li><li><a href="#3-cascade-mcp-marketplace-1-click-installs">🛒 3. Cascade MCP Marketplace (1-Click Installs)</a></li><li><a href="#4-adding-editing-custom-servers">➕ 4. Adding &amp; Editing Custom Servers</a></li><li><a href="#5-server-list-tool-inspection-deletion">📋 5. Server List, Tool Inspection &amp; Deletion</a></li><li><a href="#troubleshooting-mcp-issues">🛠️ Troubleshooting MCP Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

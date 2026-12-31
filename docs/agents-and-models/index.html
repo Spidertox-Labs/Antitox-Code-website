@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AI Agents &amp; Models — AntiTox Code Docs</title>
+  <meta name="description" content="Configure Antigravity (agy), Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), and ACP agents with custom providers and live plan quotas.">
+  <meta name="keywords" content="Claude Code Android, OpenCode Android, Codex Android, Antigravity agy, DeepSeek Harness dsh, AI agents">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/agents-and-models/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/agents-and-models/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="AI Agents &amp; Models — AntiTox Code Docs">
+  <meta property="og:description" content="Configure Antigravity (agy), Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), and ACP agents with custom providers and live plan quotas.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Agents &amp; Models — AntiTox Code Docs">
+  <meta name="twitter:description" content="Configure Antigravity (agy), Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), and ACP agents with custom providers and live plan quotas.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "AI Agents & Models",
+      "name": "AI Agents & Models — AntiTox Code Docs",
+      "description": "Configure Antigravity (agy), Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), and ACP agents with custom providers and live plan quotas.",
+      "url": "https://antitox-code.pages.dev/docs/agents-and-models/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/agents-and-models/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Agents & Models",
+          "item": "https://antitox-code.pages.dev/docs/agents-and-models/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">AI Agents &amp; Models</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/" class="active">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>AI Agents &amp; Models</span>
+      </nav>
+      <div class="docs-section-kicker">Getting Started</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>8 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/03-agents-and-models.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-the-three-ai-agents-explained">🤖 1. The Three AI Agents Explained</a></li><li><a href="#2-how-to-switch-agents">🔄 2. How to Switch Agents</a></li><li><a href="#3-how-models-thinking-and-reasoning-effort-work">🎛️ 3. How Models, Thinking, and Reasoning Effort Work</a></li><li><a href="#4-custom-api-providers">🌐 4. Custom API Providers</a></li><li><a href="#5-accounts-usage-dialog">👤 5. Accounts &amp; Usage Dialog</a></li><li><a href="#6-permission-modes-approvals">🛡️ 6. Permission Modes &amp; Approvals</a></li><li><a href="#troubleshooting-agent-model-issues">🛠️ Troubleshooting Agent &amp; Model Issues</a></li></ul></details><h1 id="03-ai-agents-models">03 — AI Agents &amp; Models</h1>
+<p>AntiTox Code is unique because it is not tied to a single AI engine. It provides integrated access to three distinct coding agent systems: <strong>Antigravity</strong>, <strong>Claude Code</strong>, and <strong>OpenCode</strong>, along with live model selection, reasoning budget controls, and security approval levels.</p>
+<hr>
+<h2 id="1-the-three-ai-agents-explained">🤖 1. The Three AI Agents Explained<a class="docs-anchor" href="#1-the-three-ai-agents-explained" aria-label="Link to 🤖 1. The Three AI Agents Explained">#</a></h2>
+<p>When starting a conversation or looking at the top bar, you will see the <strong>Agent Picker</strong> with three options:</p>
+<h3 id="1-antigravity-agy-color-blue">1. Antigravity (<code>AGY</code>) — Color: Blue 🔵<a class="docs-anchor" href="#1-antigravity-agy-color-blue" aria-label="Link to 1. Antigravity (AGY) — Color: Blue 🔵">#</a></h3>
+<ul><li><strong>Engine</strong>: Built around Google DeepMind&#x27;s Advanced Agentic Coding engine and the Antigravity CLI (<code>agy</code>).</li><li><strong>Best for</strong>: Deep algorithmic thinking, complex codebase navigation, multi-agent teamwork, and heavy reasoning tasks.</li><li><strong>Models</strong>: Fetched dynamically from your Antigravity connection. Models are grouped into categories (such as Gemini models, Argon models, or Claude/GPT models depending on your account).</li><li><strong>Special features</strong>: Native subagent spawning, interactive artifacts, and live background task monitoring.</li></ul>
+<h3 id="2-claude-code-claude-color-terra-cotta-orange">2. Claude Code (<code>CLAUDE</code>) — Color: Terra Cotta / Orange 🟠<a class="docs-anchor" href="#2-claude-code-claude-color-terra-cotta-orange" aria-label="Link to 2. Claude Code (CLAUDE) — Color: Terra Cotta / Orange 🟠">#</a></h3>
+<ul><li><strong>Engine</strong>: Developed by Anthropic, running the official Claude Code CLI.</li><li><strong>Best for</strong>: Rapid code editing, precise refactoring, git commit workflows, and understanding large codebases.</li><li><strong>Models</strong>: Fetched live from your Anthropic account or your custom Anthropic-compatible providers.</li><li><strong>Special features</strong>: Deep terminal command synthesis, compact diff generation, and official Anthropic CLI compatibility.</li></ul>
+<h3 id="3-opencode-opencode-color-emerald-green">3. OpenCode (<code>OPENCODE</code>) — Color: Emerald Green 🟢<a class="docs-anchor" href="#3-opencode-opencode-color-emerald-green" aria-label="Link to 3. OpenCode (OPENCODE) — Color: Emerald Green 🟢">#</a></h3>
+<ul><li><strong>Engine</strong>: An open-source, flexible agent provider.</li><li><strong>Best for</strong>: Self-hosted AI models (e.g. Ollama running on your computer or local network), private cloud endpoints, DeepSeek, OpenAI, or any custom OpenAI-compatible API.</li><li><strong>Models</strong>: Configured by you or retrieved directly from your custom server endpoint.</li><li><strong>Special features</strong>: Completely custom base URLs, custom API keys, and privacy-first local model hosting.</li></ul>
+<hr>
+<h2 id="2-how-to-switch-agents">🔄 2. How to Switch Agents<a class="docs-anchor" href="#2-how-to-switch-agents" aria-label="Link to 🔄 2. How to Switch Agents">#</a></h2>
+<ol><li>Look at the top bar of the <strong>Chat</strong> screen.</li><li>Tap the name of the agent you want to talk to: <strong>Antigravity</strong>, <strong>Claude Code</strong>, or <strong>OpenCode</strong>.</li><li>The accent color of the app highlights your choice (Blue for Antigravity, Orange for Claude Code, Green for OpenCode).</li><li>Each agent maintains its own separate chat history, context, and active sessions.</li></ol>
+<blockquote><p>💡 <strong>Tip</strong>: If you only use one agent and want to hide the picker to save screen space, go to <strong>Settings → Agents</strong> and uncheck the agents you do not use. When only one agent is active, the picker automatically hides.</p></blockquote>
+<hr>
+<h2 id="3-how-models-thinking-and-reasoning-effort-work">🎛️ 3. How Models, Thinking, and Reasoning Effort Work<a class="docs-anchor" href="#3-how-models-thinking-and-reasoning-effort-work" aria-label="Link to 🎛️ 3. How Models, Thinking, and Reasoning Effort Work">#</a></h2>
+<p>Model lists are <strong>never hardcoded</strong> in Intelli. They are fetched dynamically in real time from the active agent backend. Each agent handles thinking and reasoning effort in its own way:</p>
+<h3 id="a-antigravity-models-thinking-effort">A. Antigravity Models &amp; Thinking Effort<a class="docs-anchor" href="#a-antigravity-models-thinking-effort" aria-label="Link to A. Antigravity Models &amp; Thinking Effort">#</a></h3>
+<ol><li>Tap the model selector pill in the top bar of the Chat screen.</li><li>The <strong>Select model</strong> bottom sheet opens, showing models grouped into family sections with live quota tracking (<strong>5h</strong> and <strong>7d</strong> windows showing remaining percentages and countdown timers).</li><li><strong>Thinking Effort Selection</strong>: Models that support variable internal thinking are grouped together. On tiered model cards, you will see direct <strong>Thinking Effort</strong> pills:<ul><li><strong>High</strong></li><li><strong>Medium</strong></li><li><strong>Low</strong> Tapping one of these pills selects that specific thinking tier variant for your model immediately.</li></ul></li></ol>
+<h3 id="b-claude-chats-controls-strip-model-sheet">B. Claude Chats: Controls Strip &amp; Model Sheet<a class="docs-anchor" href="#b-claude-chats-controls-strip-model-sheet" aria-label="Link to B. Claude Chats: Controls Strip &amp; Model Sheet">#</a></h3>
+<p>Above the keyboard in any Claude chat, a horizontal controls strip provides immediate access to thinking, effort, and live usage:</p>
+<ul><li><strong>Thinking Chip</strong>: Tap the <strong>Thinking</strong> / <strong>No thinking</strong> chip to toggle Claude&#x27;s extended reasoning on or off.</li><li><strong>Effort Chip</strong>: Displays <strong>Effort · [Level]</strong> (e.g. <code>Default</code>, <code>Low</code>, <code>Medium</code>, <code>High</code>, <code>Extra high</code>). Tap to open the effort menu and choose how hard Claude ponders each problem.</li><li><strong>Prompt Cache Chip</strong>: Shows live status (e.g. <code>Cache 4m</code> when warm or <code>Cache cold</code>). Tap to inspect time remaining on the cache.</li><li><strong>Context Window Chip</strong>: Shows current context consumption (e.g. <code>Context 24%</code>).</li><li><strong>Claude Model Sheet</strong>: Tapping the model in the top bar opens Claude&#x27;s model picker:<ul><li>Choose between official Claude models and custom providers.</li><li>Set <strong>Effort</strong> with the segmented selector (Default, Low, Medium, High, Extra high).</li><li><strong>Fast mode</strong>: Displays the current status as <strong>Fast mode · On</strong> or <strong>Fast mode · Off</strong> (<em>&quot;Send /fast in the chat to toggle&quot;</em>).</li></ul></li></ul>
+<h3 id="c-opencode-model-providers-sheet">C. OpenCode: Model &amp; Providers Sheet<a class="docs-anchor" href="#c-opencode-model-providers-sheet" aria-label="Link to C. OpenCode: Model &amp; Providers Sheet">#</a></h3>
+<ol><li>Tap the model pill in OpenCode chat to open the <strong>Select model</strong> sheet.</li><li>Models are grouped by provider. Type in the <strong>Search models or providers</strong> box to quickly filter.</li><li>Tap <strong>Connect providers or add an OpenAI-compatible endpoint</strong> to open provider setup.</li></ol>
+<hr>
+<h2 id="4-custom-api-providers">🌐 4. Custom API Providers<a class="docs-anchor" href="#4-custom-api-providers" aria-label="Link to 🌐 4. Custom API Providers">#</a></h2>
+<p>Both Claude Code and OpenCode allow you to connect external, self-hosted, or third-party AI endpoints.</p>
+<h3 id="1-claude-custom-providers-settings-claude-code-custom-providers">1. Claude Custom Providers (<code>Settings → Claude Code → Custom providers</code>)<a class="docs-anchor" href="#1-claude-custom-providers-settings-claude-code-custom-providers" aria-label="Link to 1. Claude Custom Providers (Settings → Claude Code → Custom providers)">#</a></h3>
+<p>Connect any external endpoint speaking the Anthropic Messages API (e.g. OpenRouter, Moonshot Kimi, DeepSeek, or a local proxy):</p>
+<ol><li>Tap <strong>Add a provider</strong>.</li><li>Select a preset (such as <strong>OpenRouter</strong>, <strong>Kimi</strong>, <strong>DeepSeek</strong>) or choose <strong>Custom</strong> (<em>&quot;Any endpoint that speaks the Anthropic Messages API.&quot;</em>).</li><li>Enter the connection settings:<ul><li><strong>Base URL</strong>: The API root (e.g. <code>https://openrouter.ai/api</code>).</li><li><strong>API key</strong>: Your secret key.</li><li><strong>Auth Mode</strong>: Choose between <strong>Bearer token</strong> (<code>Authorization: Bearer &lt;key&gt;</code>) or <strong>x-api-key header</strong>.</li><li>Tap <strong>Apply &amp; fetch</strong> to test connectivity. AntiTox Code will ping the endpoint and display <strong>Connected · N ms</strong> (or <strong>Connection failed</strong> with the HTTP error code).</li></ul></li><li>Tap <strong>Choose from the provider&#x27;s models</strong> or tap <strong>Add model</strong> to specify model IDs.</li><li>In <strong>Advanced</strong>, optionally configure <strong>Context window (tokens)</strong> and a <strong>Background model (optional)</strong> for generating chat titles and summaries.</li><li><strong>Switching Providers in Active Chats (<code>ClaudeProviderSwitchDialog</code>)</strong>: If you switch an active conversation between Claude&#x27;s official account and a custom provider, AntiTox Code warns you with <em>&quot;⚠️ Switch provider in this chat?&quot;</em>. Because switching restarts Claude Code and resends the entire conversation without cache (incurring extra costs), AntiTox Code gives you the choice to <strong>Start a new chat with it</strong>, <strong>Cancel</strong>, or wait 3 seconds and choose <strong>Switch anyway</strong>.</li></ol>
+<h3 id="2-opencode-custom-providers-settings-opencode-custom-providers">2. OpenCode Custom Providers (<code>Settings → OpenCode → Custom providers</code>)<a class="docs-anchor" href="#2-opencode-custom-providers-settings-opencode-custom-providers" aria-label="Link to 2. OpenCode Custom Providers (Settings → OpenCode → Custom providers)">#</a></h3>
+<p>Connect OpenAI-compatible endpoints or local servers (such as Ollama):</p>
+<ol><li>In OpenCode settings, tap <strong>Add a custom provider</strong> (or tap <strong>Connect providers or add an OpenAI-compatible endpoint</strong> in the model picker).</li><li>Enter the details:<ul><li><strong>Base URL</strong>: The full endpoint URL (e.g. <code>http://192.168.1.50:11434/v1</code> for a local Ollama server, or <code>https://api.openai.com/v1</code>).</li><li><strong>API key (optional for local servers)</strong>: Enter your API key, or leave blank for local Ollama servers that do not require authentication. When editing an existing provider, the field displays <em>&quot;API key (blank keeps the saved one)&quot;</em>.</li></ul></li><li>Tap <strong>Fetch from endpoint</strong> to query the server&#x27;s available models list automatically, or tap <strong>Add model</strong> to manually enter a model name.</li><li>Tap <strong>Connect</strong> (or <strong>Add account</strong> / <strong>Add another account</strong>). Connected providers appear under <strong>Custom providers</strong> with indicators like <strong>Free models</strong> or number of models connected.</li></ol>
+<hr>
+<h2 id="5-accounts-usage-dialog">👤 5. Accounts &amp; Usage Dialog<a class="docs-anchor" href="#5-accounts-usage-dialog" aria-label="Link to 👤 5. Accounts &amp; Usage Dialog">#</a></h2>
+<p>Each agent authenticates separately:</p>
+<ol><li>Open the Chat History Drawer (tap <strong>☰</strong> in the top-left corner of Chat).</li><li>Tap your user profile or accounts button at the bottom of the drawer.</li><li>The dialog displays account status, active subscription tiers, email addresses, and CLI versions for Antigravity, Claude Code, and OpenCode, with fast shortcuts to sign out or manage settings.</li></ol>
+<hr>
+<h2 id="6-permission-modes-approvals">🛡️ 6. Permission Modes &amp; Approvals<a class="docs-anchor" href="#6-permission-modes-approvals" aria-label="Link to 🛡️ 6. Permission Modes &amp; Approvals">#</a></h2>
+<p>AI agents need to run terminal commands, create files, and inspect code. To protect your phone, AntiTox Code provides comprehensive security policies and interactive approval cards:</p>
+<h3 id="global-security-policies-settings-commands-permissions">Global Security &amp; Policies (Settings → Commands &amp; Permissions)<a class="docs-anchor" href="#global-security-policies-settings-commands-permissions" aria-label="Link to Global Security &amp; Policies (Settings → Commands &amp; Permissions)">#</a></h3>
+<p><em>Subtitle: &quot;Controls terminal command execution and file access outside working directory.&quot;</em></p>
+<p>The <strong>Commands &amp; Permissions</strong> row badge in Settings displays your active policy: <strong>&quot;Ask first&quot;</strong>, <strong>&quot;Smart safety&quot;</strong>, <strong>&quot;Auto-run&quot;</strong>, or <strong>&quot;All off&quot;</strong>.</p>
+<p>Under <strong>Security Presets</strong>, choose between four distinct preset cards:</p>
+<ul><li><strong>&quot;🛡️ Default Mode&quot;</strong> (badge <strong>&quot;Recommended&quot;</strong>):<ul><li><em>&quot;Terminal commands require confirmation. Files outside workspace require confirmation.&quot;</em></li></ul></li><li><strong>&quot;💻 Full Machine Mode&quot;</strong> (badge <strong>&quot;Open Files&quot;</strong>):<ul><li><em>&quot;Terminal commands require confirmation. Full read/write access to all files on device.&quot;</em></li></ul></li><li><strong>&quot;⚡ Turbo Mode&quot;</strong> (badge <strong>&quot;Full Auto&quot;</strong>):<ul><li><em>&quot;Full auto-run: terminal commands execute immediately and all files can be accessed.&quot;</em></li></ul></li><li><strong>&quot;⚙️ Custom Granular Mode&quot;</strong> (badge <strong>&quot;Custom&quot;</strong>):<ul><li><em>&quot;Configure terminal command execution and external filesystem permissions separately.&quot;</em></li><li>Shows granular configuration chips:<ul><li><strong>Terminal Command Execution:</strong> <strong>&quot;✋ Ask Every Time&quot;</strong> or <strong>&quot;⚡ Auto-Run (Eager)&quot;</strong></li><li><strong>Files Outside Workspace:</strong> <strong>&quot;✋ Ask&quot;</strong>, <strong>&quot;✅ Allow&quot;</strong>, or <strong>&quot;🚫 Deny&quot;</strong></li></ul></li></ul></li></ul>
+<h3 id="granular-permission-grants">Granular Permission Grants:<a class="docs-anchor" href="#granular-permission-grants" aria-label="Link to Granular Permission Grants:">#</a></h3>
+<ul><li>Configure explicit rules for commands, MCP tools, and file paths:<ul><li><em>&quot;Explicit Allow, Deny, and Ask rules for commands, MCP tools, and file paths&quot;</em></li><li><strong>&quot;Add Rule&quot;</strong> button: Creates custom granular permission overrides.</li></ul></li></ul>
+<h3 id="safety-toggles">Safety Toggles:<a class="docs-anchor" href="#safety-toggles" aria-label="Link to Safety Toggles:">#</a></h3>
+<ul><li><strong>Review File Edits &amp; Writes</strong>: <em>&quot;Prompt for confirmation before assistant applies file edits or writes code to disk.&quot;</em></li><li><strong>Terminal Sandbox Isolation</strong>: <em>&quot;Enabled: Isolates commands in sandbox without host network access.&quot;</em></li></ul>
+<h3 id="per-project-overrides">Per-Project Overrides:<a class="docs-anchor" href="#per-project-overrides" aria-label="Link to Per-Project Overrides:">#</a></h3>
+<ul><li>In addition to global policies, each individual project workspace can override permissions:<ul><li>Tap <strong>&quot;Set to Inherit Global Settings&quot;</strong> to follow app defaults, or pick project-specific preset chips: <strong>&quot;Default&quot;</strong>, <strong>&quot;Machine&quot;</strong>, or <strong>&quot;Turbo&quot;</strong>.</li></ul></li></ul>
+<h3 id="claude-code-interactive-approval-cards">Claude Code Interactive Approval Cards:<a class="docs-anchor" href="#claude-code-interactive-approval-cards" aria-label="Link to Claude Code Interactive Approval Cards:">#</a></h3>
+<p>Claude Code uses dynamic in-chat approval cards rather than abstract mode names:</p>
+<ul><li><strong>Plan / Permission Cards</strong>: Choose between <strong>&quot;Approve · review each edit&quot;</strong> or <strong>&quot;Approve · auto-accept edits&quot;</strong>.</li><li><strong>Action Approval Prompts</strong>: Renders specific cards based on the tool requested:<ul><li><strong>&quot;Run a command?&quot;</strong></li><li><strong>&quot;Edit a file?&quot;</strong></li><li><strong>&quot;Create a file?&quot;</strong></li><li><strong>&quot;Read outside the project?&quot;</strong></li><li><strong>&quot;Fetch a web page?&quot;</strong></li><li><strong>&quot;Search the web?&quot;</strong></li></ul></li><li><strong>Action Buttons</strong>: Tap <strong>&quot;Allow&quot;</strong>, <strong>&quot;Always allow…&quot;</strong> (whitelists that tool for the session), or <strong>&quot;Deny&quot;</strong>.</li><li><strong>Batch Actions</strong>: When multiple actions queue up, cards offer <strong>&quot;Allow all N&quot;</strong> or <strong>&quot;Deny all N&quot;</strong>.</li><li><strong>Alternative Guidance</strong>: An optional feedback field: <em>&quot;Tell the agent what to do instead (optional)&quot;</em> lets you redirect the AI when denying or adjusting an action.</li></ul>
+<hr>
+<h2 id="troubleshooting-agent-model-issues">🛠️ Troubleshooting Agent &amp; Model Issues<a class="docs-anchor" href="#troubleshooting-agent-model-issues" aria-label="Link to 🛠️ Troubleshooting Agent &amp; Model Issues">#</a></h2>
+<h3 id="symptom-the-model-selector-sheet-is-empty-or-says-no-models-available">❌ Symptom: The Model Selector sheet is empty or says &quot;No models available&quot;.<a class="docs-anchor" href="#symptom-the-model-selector-sheet-is-empty-or-says-no-models-available" aria-label="Link to ❌ Symptom: The Model Selector sheet is empty or says &quot;No models available&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether you are signed into the agent, or tap the refresh icon.</li><li><strong>How to fix</strong>:<ol><li>Open the Chat Drawer and check your account connection.</li><li>In the Model Selector sheet, tap the refresh icon at the top to re-query the agent backend.</li><li>Verify your internet connection.</li></ol></li></ul>
+<h3 id="symptom-claude-custom-provider-test-fails-with-connection-failed">❌ Symptom: Claude custom provider test fails with &quot;Connection failed&quot;.<a class="docs-anchor" href="#symptom-claude-custom-provider-test-fails-with-connection-failed" aria-label="Link to ❌ Symptom: Claude custom provider test fails with &quot;Connection failed&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check the Base URL format and API key.</li><li><strong>How to fix</strong>:<ol><li>Ensure the Base URL does not have trailing slashes or duplicate paths (e.g. use <code>https://openrouter.ai/api</code>).</li><li>Verify if the provider expects a <strong>Bearer token</strong> or an <strong>x-api-key</strong> header.</li><li>Ensure the API key contains no leading or trailing whitespace.</li></ol></li></ul>
+<h3 id="symptom-opencode-fails-to-connect-to-local-ollama-server">❌ Symptom: OpenCode fails to connect to local Ollama server.<a class="docs-anchor" href="#symptom-opencode-fails-to-connect-to-local-ollama-server" aria-label="Link to ❌ Symptom: OpenCode fails to connect to local Ollama server.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether you used <code>localhost</code> instead of the phone-accessible network IP.</li><li><strong>How to fix</strong>:<ol><li><code>localhost</code> inside Termux/Android refers to the phone itself, not your PC. Use your computer&#x27;s local Wi-Fi IP address (e.g. <code>http://192.168.1.50:11434/v1</code>).</li><li>Make sure <code>/v1</code> is included at the end of the URL.</li><li>Ensure Ollama is configured to listen on all interfaces (<code>OLLAMA_HOST=0.0.0.0</code>) on your computer.</li></ol></li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../chat-and-conversations/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Chat &amp; AI Conversations</span></a><a class="docs-pager-card next" href="../faq-and-glossary/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">FAQ &amp; Glossary</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-the-three-ai-agents-explained">🤖 1. The Three AI Agents Explained</a></li><li><a href="#2-how-to-switch-agents">🔄 2. How to Switch Agents</a></li><li><a href="#3-how-models-thinking-and-reasoning-effort-work">🎛️ 3. How Models, Thinking, and Reasoning Effort Work</a></li><li><a href="#4-custom-api-providers">🌐 4. Custom API Providers</a></li><li><a href="#5-accounts-usage-dialog">👤 5. Accounts &amp; Usage Dialog</a></li><li><a href="#6-permission-modes-approvals">🛡️ 6. Permission Modes &amp; Approvals</a></li><li><a href="#troubleshooting-agent-model-issues">🛠️ Troubleshooting Agent &amp; Model Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

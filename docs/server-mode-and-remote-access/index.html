@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Server Mode &amp; Remote Access — AntiTox Code Docs</title>
+  <meta name="description" content="Run agy_ide_bridge and heavy builds on a VPS or home Linux box with SSH tunnels, saved profiles, port forwards, and token security.">
+  <meta name="keywords" content="AntiTox Code server mode, remote VPS coding Android, SSH tunnel mobile IDE">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/server-mode-and-remote-access/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/server-mode-and-remote-access/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Server Mode &amp; Remote Access — AntiTox Code Docs">
+  <meta property="og:description" content="Run agy_ide_bridge and heavy builds on a VPS or home Linux box with SSH tunnels, saved profiles, port forwards, and token security.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Server Mode &amp; Remote Access — AntiTox Code Docs">
+  <meta name="twitter:description" content="Run agy_ide_bridge and heavy builds on a VPS or home Linux box with SSH tunnels, saved profiles, port forwards, and token security.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Server Mode & Remote Access",
+      "name": "Server Mode & Remote Access — AntiTox Code Docs",
+      "description": "Run agy_ide_bridge and heavy builds on a VPS or home Linux box with SSH tunnels, saved profiles, port forwards, and token security.",
+      "url": "https://antitox-code.pages.dev/docs/server-mode-and-remote-access/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/server-mode-and-remote-access/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Server Mode & Remote Access",
+          "item": "https://antitox-code.pages.dev/docs/server-mode-and-remote-access/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Server Mode &amp; Remote Access</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/" class="active">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Server Mode &amp; Remote Access</span>
+      </nav>
+      <div class="docs-section-kicker">Automation &amp; Tools</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>9 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/12-server-mode-and-remote-access.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#1-where-the-server-runs-the-three-modes">🎛️ 1. Where the Server Runs: The Three Modes</a></li><li><a href="#2-saved-server-profiles">💾 2. Saved Server Profiles</a></li><li><a href="#3-server-addresses-ports">🌐 3. Server Addresses &amp; Ports</a></li><li><a href="#4-ssh-access-authentication">🔑 4. SSH Access &amp; Authentication</a></li><li><a href="#5-port-forwards-server-this-phone">🔀 5. Port Forwards (Server → This Phone)</a></li><li><a href="#6-security-tokens-proxy-access-headers">🛡️ 6. Security: Tokens &amp; Proxy Access Headers</a></li><li><a href="#7-live-server-control-logs">🕹️ 7. Live Server Control &amp; Logs</a></li><li><a href="#8-saving-changes-reopening-antitox-code">💾 8. Saving Changes &amp; Reopening AntiTox Code</a></li><li><a href="#troubleshooting-server-remote-connection-issues">🛠️ Troubleshooting Server &amp; Remote Connection Issues</a></li></ul></details><h1 id="12-server-mode-remote-access">12 — Server Mode &amp; Remote Access</h1>
+<p>AntiTox Code can operate in two modes: running locally on your phone (<strong>&quot;This phone&quot;</strong>), or running on an external computer or cloud instance (<strong>&quot;Server&quot;</strong> or <strong>&quot;SSH tunnel&quot;</strong>). This lets your phone act as a light, responsive mobile interface while your computer handles the heavy processing and compilation.</p>
+<hr>
+<h2 id="1-where-the-server-runs-the-three-modes">🎛️ 1. Where the Server Runs: The Three Modes<a class="docs-anchor" href="#1-where-the-server-runs-the-three-modes" aria-label="Link to 🎛️ 1. Where the Server Runs: The Three Modes">#</a></h2>
+<p>In <strong>Settings → Servers &amp; Connectivity</strong>, the very first card is titled <strong>&quot;Where the server runs&quot;</strong>:</p>
+<ol><li><strong>This phone</strong> (Local Mode):<ul><li><em>Description</em>: <em>&quot;The bridge and the agents run on this phone.&quot;</em></li><li>Everything runs directly inside your phone&#x27;s storage. No external server, network setup, or SSH key required.</li></ul></li><li><strong>Server</strong> (Direct / Reverse Proxy Mode):<ul><li><em>Description</em>: <em>&quot;The bridge and the agents run on your server, reached by a domain or open ports. The app manages them over SSH.&quot;</em></li><li>Best when connecting to a remote server with public domains (e.g. <code>https://bridge.example.com</code> and <code>https://hub.example.com</code> behind nginx/Apache) or direct IP addresses.</li></ul></li><li><strong>SSH tunnel</strong> (Encrypted Tunnel Mode):<ul><li><em>Description</em>: <em>&quot;On your server, reached through the SSH connection: no open ports, no domain, no reverse proxy.&quot;</em></li><li>The safest and easiest way to connect to a private PC or server: the bridge and hub listen strictly on the server&#x27;s <code>127.0.0.1</code>, and AntiTox Code forwards the ports over your encrypted SSH session.</li></ul></li></ol>
+<hr>
+<h2 id="2-saved-server-profiles">💾 2. Saved Server Profiles<a class="docs-anchor" href="#2-saved-server-profiles" aria-label="Link to 💾 2. Saved Server Profiles">#</a></h2>
+<p>You can save and switch between multiple servers (e.g., your home desktop, work workstation, and a cloud server) using <strong>Saved profiles</strong>:</p>
+<ul><li><strong>&quot;Saved profiles (n)&quot; Button</strong>: Opens a dialog listing your saved configurations with badges: <code>LOCAL</code> (shown on local endpoints), <code>SERVER</code>, or <code>SSH TUNNEL</code>.</li><li><strong>Loading a Profile</strong>: Tap any saved profile in the list to load its addresses, ports, and credentials. The app displays the confirmation banner: <code>&quot;Loaded profile \&quot;&lt;name&gt;\&quot;. Tap Save below to apply it.&quot;</code>. Its connection mode is selected automatically; tap <strong>Save Server &amp; Security Settings</strong> to apply.</li><li><strong>&quot;Save as profile&quot; Button</strong>: Opens the <strong>Save server profile</strong> or <strong>Save local profile</strong> dialog:<ul><li><strong>Profile name</strong>: Enter a friendly label (e.g., <code>Home Desktop Linux</code> or <code>AWS GPU Instance</code>).</li><li><strong>Include SSH password and key</strong>: Checkbox (off by default for security, so someone borrowing your phone cannot export your credentials).</li></ul></li><li><strong>Profile Editor Actions</strong>:<ul><li><strong>Update</strong>: Overwrites the profile with current form values.</li><li><strong>Discard Changes</strong> (in red): Discards any unsaved host, port, user, or password edits and reloads the saved profile settings.</li><li><strong>Delete</strong>: Permanently removes the saved profile.</li></ul></li><li><strong>&quot;Reset All to Defaults&quot; Button</strong>: Available in local mode to restore all URLs and binary paths to fresh installation values.</li></ul>
+<hr>
+<h2 id="3-server-addresses-ports">🌐 3. Server Addresses &amp; Ports<a class="docs-anchor" href="#3-server-addresses-ports" aria-label="Link to 🌐 3. Server Addresses &amp; Ports">#</a></h2>
+<p>The <strong>&quot;Server addresses&quot;</strong> card configures where AntiTox Code sends network traffic:</p>
+<ul><li><strong>IDE Bridge address</strong>:<ul><li>In local mode or SSH tunnel mode: defaults to <code>http://127.0.0.1:8080</code>.</li><li>In direct Server mode: enter your domain or IP (e.g. <code>https://bridge.example.com</code> or <code>http://203.0.113.5:1234</code>).</li></ul></li><li><strong>AGY Hub address</strong>:<ul><li>In local mode or SSH tunnel mode: defaults to <code>http://127.0.0.1:50051</code>.</li><li>In direct Server mode: enter your domain or IP (e.g. <code>https://hub.example.com</code> or <code>http://203.0.113.5:1235</code>).</li></ul></li><li><strong>Server Ports (in direct Server mode)</strong>:<ul><li><strong>Bridge listens on</strong>: Real port the bridge listens on at the server (default <code>8080</code>).</li><li><strong>Hub listens on</strong>: Real port the hub listens on at the server (default <code>50051</code>).</li><li><strong>Bridge bind address</strong>: <code>127.0.0.1</code> behind a reverse proxy (like nginx), or <code>0.0.0.0</code> for a direct open address.</li></ul></li><li><strong>Live Status Lines &amp; Testing</strong>:<ul><li>Displays real-time status dots (green = online, red = offline) for both <strong>Hub</strong> and <strong>Bridge</strong>.</li><li><strong>&quot;Test Hub&quot; Button</strong>: Probes the AGY Hub gRPC endpoint and displays the response latency or error message.</li><li><strong>&quot;Test Bridge&quot; Button</strong>: Probes the IDE Bridge HTTP endpoint and reports health.</li></ul></li></ul>
+<hr>
+<h2 id="4-ssh-access-authentication">🔑 4. SSH Access &amp; Authentication<a class="docs-anchor" href="#4-ssh-access-authentication" aria-label="Link to 🔑 4. SSH Access &amp; Authentication">#</a></h2>
+<p>When using <strong>Server</strong> or <strong>SSH tunnel</strong> mode, AntiTox Code manages the remote server process through SSH:</p>
+<ul><li><strong>SSH host</strong>: The server hostname or IP address (e.g., <code>192.168.1.50</code> or <code>mybox.net</code>).</li><li><strong>Port</strong>: SSH port (default <code>22</code>).</li><li><strong>User</strong>: Your Linux login username (<em>&quot;not root if you can avoid it&quot;</em>).</li><li><strong>Password (optional when a key is set)</strong>: Enter your SSH account password.</li><li><strong>Private key (recommended)</strong>:<ul><li>Text area supporting OpenSSH formatted keys (<code>-----BEGIN OPENSSH PRIVATE KEY-----</code>).</li><li>Tap <strong>&quot;Choose key file&quot;</strong> to pick a key from your phone storage, or <strong>&quot;Paste key&quot;</strong> to paste from the clipboard.</li></ul></li><li><strong>Key passphrase (if it has one)</strong>: Passphrase used to decrypt your private key.</li><li><strong>&quot;Test SSH&quot; Button</strong>: Verifies SSH connectivity and displays the remote shell confirmation.</li><li><strong>&quot;Forget host key&quot; Button</strong>: AntiTox Code pins the server&#x27;s SSH host key on first connection for security. If you reinstalled your server OS and the host key changed, tap this button to accept the new key.</li></ul>
+<h3 id="advanced-server-binary-paths">Advanced Server Binary Paths:<a class="docs-anchor" href="#advanced-server-binary-paths" aria-label="Link to Advanced Server Binary Paths:">#</a></h3>
+<p>Tapping <strong>&quot;Show&quot;</strong> under <strong>Advanced (server paths and ports)</strong> exposes:</p>
+<ul><li><strong>Bridge binary on the server</strong>: Path to <code>agy_ide_bridge</code> on the server.</li><li><strong>agy binary on the server</strong>: Path to the <code>agy</code> CLI executable.</li><li><strong>claude binary on the server</strong>: Path to <code>claude</code> CLI.</li><li><strong>opencode binary on the server</strong>: Path to <code>opencode</code> CLI.</li><li><strong>Bridge folder (in the server home)</strong>: Directory where AntiTox Code stores server runtime files (default: <code>~/.intelli-server</code>).</li></ul>
+<hr>
+<h2 id="5-port-forwards-server-this-phone">🔀 5. Port Forwards (Server → This Phone)<a class="docs-anchor" href="#5-port-forwards-server-this-phone" aria-label="Link to 🔀 5. Port Forwards (Server → This Phone)">#</a></h2>
+<p>The <strong>&quot;Port forwards (server → this phone)&quot;</strong> card lets you access web apps running on the server directly in your phone&#x27;s browser:</p>
+<ul><li><strong>What it does</strong>: If you run <code>npm run dev</code> or a Python web app on the server (e.g., on port 5173), this feature forwards that port over the SSH connection to your phone&#x27;s <code>http://127.0.0.1:5173</code>.</li><li><strong>How to add a port forward</strong>:<ol><li><strong>Server port</strong>: Enter the port running on the server (e.g., <code>5173</code>).</li><li><strong>Phone port</strong>: The port on your phone (leave blank to match the server port, or specify a port between <code>1024</code> and <code>65535</code>).</li><li><strong>Name (optional)</strong>: Enter a label (e.g., <code>Vite dev server</code>).</li><li>Tap <strong>Add</strong>.</li></ol></li><li><strong>Phone Port Rules</strong>: Phone ports must be between <code>1024</code> and <code>65535</code> (ports below 1024 require root). The app prevents selecting ports reserved by the internal bridge or hub.</li><li><strong>Live Forward Status</strong>: Each forward shows a live indicator:<ul><li>🟢 <strong>active</strong>: Tunnel is open and ready.</li><li>🔴 <strong>could not open the phone port</strong>: Port already in use on phone.</li><li>🟡 <strong>waiting for SSH</strong> / <strong>opening…</strong>: Waiting for SSH handshake.</li></ul></li></ul>
+<hr>
+<h2 id="6-security-tokens-proxy-access-headers">🛡️ 6. Security: Tokens &amp; Proxy Access Headers<a class="docs-anchor" href="#6-security-tokens-proxy-access-headers" aria-label="Link to 🛡️ 6. Security: Tokens &amp; Proxy Access Headers">#</a></h2>
+<p>AntiTox Code provides two distinct layers of security to prevent unauthorized access to your server:</p>
+<h3 id="layer-1-security-token-header-obfuscation">Layer 1: Security Token (Header Obfuscation)<a class="docs-anchor" href="#layer-1-security-token-header-obfuscation" aria-label="Link to Layer 1: Security Token (Header Obfuscation)">#</a></h3>
+<ul><li><strong>12-Character Secret Token</strong>: The token input field is labelled <code>&quot;12-Character Secret Token&quot;</code>. It holds a secret key that frames every HTTP request to the bridge with an obfuscated authentication header.</li><li><strong>HTTP Framed Header</strong>: Directly beneath the token input, the screen displays: <code>HTTP Framed Header: &lt;the header&gt;</code></li><li><strong>Token Controls</strong>:<ul><li><strong>Randomize</strong>: Generates a new cryptographically random 12-character token.</li><li><strong>Copy Header</strong>: Copies the framed header string to your clipboard and displays the toast: <code>&quot;Copied &lt;header&gt; to clipboard&quot;</code>.</li></ul></li></ul>
+<h3 id="layer-2-proxy-access-header-second-layer">Layer 2: Proxy Access Header (Second Layer)<a class="docs-anchor" href="#layer-2-proxy-access-header-second-layer" aria-label="Link to Layer 2: Proxy Access Header (Second Layer)">#</a></h3>
+<p><em>Used when running behind a reverse proxy like nginx or Apache in direct Server mode:</em></p>
+<ul><li><strong>Header name</strong>: Custom HTTP header (e.g., <code>X-Intelli-Secret</code>).</li><li><strong>Header value (secret)</strong>: Secret value required by the reverse proxy.</li><li><strong>&quot;Generate&quot; Button</strong>: Generates a random secure secret.</li><li><strong>&quot;Copy nginx rule&quot; Button</strong>: Copies a ready-to-paste nginx configuration snippet:</li></ul>
+<div class="docs-code-block"><div class="docs-code-head"><span>nginx</span><button type="button" class="docs-copy-code">Copy</button></div><pre><code>  map $http_x_intelli_secret $intelli_key_ok { default 0; &quot;your-secret&quot; 1; }
+  if ($intelli_key_ok = 0) { return 444; }</code></pre></div>
+<p>This causes your reverse proxy to silently drop requests from strangers before they even reach the bridge or hub.</p>
+<h3 id="the-phones-tools-on-the-server-gatewayports">The phone&#x27;s tools on the server (<code>GatewayPorts</code>)<a class="docs-anchor" href="#the-phones-tools-on-the-server-gatewayports" aria-label="Link to The phone&#x27;s tools on the server (GatewayPorts)">#</a></h3>
+<p>AntiTox Code opens <code>127.0.0.1:8767</code> on the server so the agents there can use this phone&#x27;s tools (browser, Android, notes…). It asks sshd for the server&#x27;s loopback only, but with <code>GatewayPorts yes</code> in <code>/etc/ssh/sshd_config</code> sshd opens it on every network interface, and anyone who can reach the server can try it (only the phone tools key stays in the way). Keep <code>GatewayPorts no</code> (the default) or <code>clientspecified</code>. When sshd opens it to the network anyway, the forwards list shows a warning.</p>
+<hr>
+<h2 id="7-live-server-control-logs">🕹️ 7. Live Server Control &amp; Logs<a class="docs-anchor" href="#7-live-server-control-logs" aria-label="Link to 🕹️ 7. Live Server Control &amp; Logs">#</a></h2>
+<p>When Remote Server mode is active, the <strong>&quot;Server control&quot;</strong> card appears:</p>
+<ul><li><strong>Status Indicator</strong>:<ul><li>🟢 <strong>Bridge running on the server</strong></li><li>🟡 <strong>Starting…</strong> / <strong>Stopping…</strong></li><li>⚪ <strong>Bridge stopped</strong> / <strong>Not started</strong></li><li>🔴 <strong>Error message</strong></li></ul></li><li><strong>Action Buttons</strong>:<ul><li><strong>Start</strong>: Launches the bridge on the remote server via SSH.</li><li><strong>Restart</strong>: Gracefully restarts the remote processes.</li><li><strong>Stop</strong>: Terminates the bridge process on the server.</li><li><strong>&quot;Server log&quot; Button</strong>: Opens the <strong>Server log</strong> dialog displaying live console logs streaming from the server bridge. Tap <strong>Refresh</strong> to reload.</li></ul></li></ul>
+<hr>
+<h2 id="8-saving-changes-reopening-antitox-code">💾 8. Saving Changes &amp; Reopening AntiTox Code<a class="docs-anchor" href="#8-saving-changes-reopening-antitox-code" aria-label="Link to 💾 8. Saving Changes &amp; Reopening AntiTox Code">#</a></h2>
+<p>Whenever you change server settings:</p>
+<ol><li>Tap <strong>&quot;Save Server &amp; Security Settings&quot;</strong> at the bottom of the screen.</li><li>If any required fields are missing or invalid, a red feedback banner explains the exact issue.</li><li>Once valid, a confirmation dialog titled <strong>&quot;Reopen AntiTox Code?&quot;</strong> will appear (<em>&quot;The app has to restart to connect to the new server settings&quot;</em>).</li><li>Tap <strong>&quot;Reopen Now&quot;</strong> to immediately reconnect with the new settings, or <strong>&quot;Later&quot;</strong> to finish editing.</li></ol>
+<hr>
+<h2 id="troubleshooting-server-remote-connection-issues">🛠️ Troubleshooting Server &amp; Remote Connection Issues<a class="docs-anchor" href="#troubleshooting-server-remote-connection-issues" aria-label="Link to 🛠️ Troubleshooting Server &amp; Remote Connection Issues">#</a></h2>
+<h3 id="symptom-in-ssh-tunnel-mode-both-addresses-are-127001-with-the-port">❌ Symptom: &quot;In SSH tunnel mode both addresses are 127.0.0.1 with the port...&quot;.<a class="docs-anchor" href="#symptom-in-ssh-tunnel-mode-both-addresses-are-127001-with-the-port" aria-label="Link to ❌ Symptom: &quot;In SSH tunnel mode both addresses are 127.0.0.1 with the port...&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check the addresses entered in <strong>IDE Bridge address</strong> and <strong>AGY Hub address</strong>.</li><li><strong>How to fix</strong>: In SSH tunnel mode, do not enter external domains or public IPs. Set the Bridge address to <code>http://127.0.0.1:8080</code> and the Hub address to <code>http://127.0.0.1:50051</code>. The SSH tunnel handles the encryption and network routing automatically.</li></ul>
+<h3 id="symptom-a-remote-server-needs-its-address-not-127001-or-an-ssh-host">❌ Symptom: &quot;A remote server needs its address (not 127.0.0.1) or an SSH host&quot;.<a class="docs-anchor" href="#symptom-a-remote-server-needs-its-address-not-127001-or-an-ssh-host" aria-label="Link to ❌ Symptom: &quot;A remote server needs its address (not 127.0.0.1) or an SSH host&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check your connection mode.</li><li><strong>How to fix</strong>: If you selected <strong>Server</strong> mode (without tunnel), you cannot use <code>127.0.0.1</code> because the phone would attempt to connect to itself. Enter the real IP or domain name of your computer, or switch to <strong>SSH tunnel</strong> mode.</li></ul>
+<h3 id="symptom-the-servers-host-key-does-not-match-the-pinned-key-or-ssh-connection-fails-after-reinstalling-server-os">❌ Symptom: &quot;The server&#x27;s host key does not match the pinned key&quot; or SSH connection fails after reinstalling server OS.<a class="docs-anchor" href="#symptom-the-servers-host-key-does-not-match-the-pinned-key-or-ssh-connection-fails-after-reinstalling-server-os" aria-label="Link to ❌ Symptom: &quot;The server&#x27;s host key does not match the pinned key&quot; or SSH connection fails after reinstalling server OS.">#</a></h3>
+<ul><li><strong>What to check</strong>: AntiTox Code security pins your server&#x27;s SSH key on first connection to protect against spoofing.</li><li><strong>How to fix</strong>: Go to <strong>Settings → Servers &amp; Connectivity → SSH access</strong> and tap <strong>&quot;Forget host key&quot;</strong>. Then tap <strong>Test SSH</strong> to accept and pin the server&#x27;s new key.</li></ul>
+<h3 id="symptom-that-file-is-not-a-private-key-expected-begin-private-key-">❌ Symptom: &quot;That file is not a private key (expected -----BEGIN … PRIVATE KEY-----)&quot;.<a class="docs-anchor" href="#symptom-that-file-is-not-a-private-key-expected-begin-private-key-" aria-label="Link to ❌ Symptom: &quot;That file is not a private key (expected -----BEGIN … PRIVATE KEY-----)&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Verify the format of your SSH key file.</li><li><strong>How to fix</strong>: Ensure you picked a private key file (not a <code>.pub</code> public key). The file content must start with <code>-----BEGIN ... PRIVATE KEY-----</code>.</li></ul>
+<h3 id="symptom-port-forward-shows-could-not-open-the-phone-port">❌ Symptom: Port forward shows &quot;could not open the phone port&quot;.<a class="docs-anchor" href="#symptom-port-forward-shows-could-not-open-the-phone-port" aria-label="Link to ❌ Symptom: Port forward shows &quot;could not open the phone port&quot;.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check the phone port number chosen in the forward card.</li><li><strong>How to fix</strong>: Ensure the phone port is between <code>1024</code> and <code>65535</code> and not already used by another running app on your phone. Change the phone port to another number (e.g. <code>15173</code>) and tap Add again.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../reverse-engineering-rea/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Reverse Engineering with REA</span></a><a class="docs-pager-card next" href="../edith/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Edith Voice Assistant (Full Guide)</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#1-where-the-server-runs-the-three-modes">🎛️ 1. Where the Server Runs: The Three Modes</a></li><li><a href="#2-saved-server-profiles">💾 2. Saved Server Profiles</a></li><li><a href="#3-server-addresses-ports">🌐 3. Server Addresses &amp; Ports</a></li><li><a href="#4-ssh-access-authentication">🔑 4. SSH Access &amp; Authentication</a></li><li><a href="#5-port-forwards-server-this-phone">🔀 5. Port Forwards (Server → This Phone)</a></li><li><a href="#6-security-tokens-proxy-access-headers">🛡️ 6. Security: Tokens &amp; Proxy Access Headers</a></li><li><a href="#7-live-server-control-logs">🕹️ 7. Live Server Control &amp; Logs</a></li><li><a href="#8-saving-changes-reopening-antitox-code">💾 8. Saving Changes &amp; Reopening AntiTox Code</a></li><li><a href="#troubleshooting-server-remote-connection-issues">🛠️ Troubleshooting Server &amp; Remote Connection Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

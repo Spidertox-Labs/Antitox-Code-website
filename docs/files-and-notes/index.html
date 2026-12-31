@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Files &amp; Notes — AntiTox Code Docs</title>
+  <meta name="description" content="Browse and manage phone project files and keep markdown notes and to-do lists synced with your AI coding agents.">
+  <meta name="keywords" content="Android file explorer coding, markdown notes Android, agent notes MCP">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/files-and-notes/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/files-and-notes/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="Files &amp; Notes — AntiTox Code Docs">
+  <meta property="og:description" content="Browse and manage phone project files and keep markdown notes and to-do lists synced with your AI coding agents.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Files &amp; Notes — AntiTox Code Docs">
+  <meta name="twitter:description" content="Browse and manage phone project files and keep markdown notes and to-do lists synced with your AI coding agents.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Files & Notes",
+      "name": "Files & Notes — AntiTox Code Docs",
+      "description": "Browse and manage phone project files and keep markdown notes and to-do lists synced with your AI coding agents.",
+      "url": "https://antitox-code.pages.dev/docs/files-and-notes/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/files-and-notes/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Files & Notes",
+          "item": "https://antitox-code.pages.dev/docs/files-and-notes/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="../" class="docs-brand">
+        <img src="../../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">Files &amp; Notes</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="../">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="../getting-started/">Getting Started &amp; First Launch</a></li><li><a href="../chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="../agents-and-models/">AI Agents &amp; Models</a></li><li><a href="../faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="../projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="../terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="../browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="../files-and-notes/" class="active">Files &amp; Notes</a></li><li><a href="../github-integration/">GitHub Integration</a></li><li><a href="../android-development/">Building Android Apps on the Phone</a></li><li><a href="../mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="../mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="../plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="../edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="../reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="../edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="../chroot/">Ubuntu Chroot Environment</a></li><li><a href="../remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="../connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="../settings-reference/">Complete Settings Reference</a></li><li><a href="../troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="../feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../">Docs</a> <span aria-hidden="true">/</span> <span>Files &amp; Notes</span>
+      </nav>
+      <div class="docs-section-kicker">Workspace &amp; Coding</div>
+      <article class="docs-article">
+        
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/user_docs/07-files-and-notes.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#part-1-the-file-explorer">📁 Part 1: The File Explorer</a></li><li><a href="#part-2-notes-to-do-lists">📝 Part 2: Notes &amp; To-Do Lists</a></li><li><a href="#troubleshooting-files-notes-issues">🛠️ Troubleshooting Files &amp; Notes Issues</a></li></ul></details><h1 id="07-files-notes">07 — Files &amp; Notes</h1>
+<p>AntiTox Code comes equipped with two persistent productivity tools designed to make mobile work seamless: a full <strong>File Explorer</strong> and a dedicated <strong>Notes &amp; To-Do</strong> pad.</p>
+<hr>
+<h2 id="part-1-the-file-explorer">📁 Part 1: The File Explorer<a class="docs-anchor" href="#part-1-the-file-explorer" aria-label="Link to 📁 Part 1: The File Explorer">#</a></h2>
+<p>The <strong>Files Screen</strong> lets you manage, organize, and inspect files in your AntiTox Code workspace and phone storage without relying on external file manager apps.</p>
+<h3 id="1-opening-the-file-explorer">1. Opening the File Explorer<a class="docs-anchor" href="#1-opening-the-file-explorer" aria-label="Link to 1. Opening the File Explorer">#</a></h3>
+<ul><li>Tap the <strong>Files</strong> icon on the floating app switcher.</li></ul>
+<h3 id="2-navigating-and-organizing-your-files">2. Navigating and Organizing Your Files<a class="docs-anchor" href="#2-navigating-and-organizing-your-files" aria-label="Link to 2. Navigating and Organizing Your Files">#</a></h3>
+<ul><li><strong>Navigation Controls</strong>:<ul><li><strong>Back</strong>: Navigate up to the parent directory or exit search.</li><li><strong>Breadcrumb Navigation</strong>: Tap any folder name in the top path strip to jump directly to that directory.</li><li><strong>Search</strong>: Tap the search icon (<code>contentDescription=&quot;Search&quot;</code>) to open the search bar. Tap <strong>Close search</strong> to exit search mode.</li><li><strong>View Layout Toggle</strong>: Tap the layout icon (<code>contentDescription=&quot;List view&quot;</code> or <code>contentDescription=&quot;Grid view&quot;</code>) to toggle between structured list rows and visual grid tiles.</li><li><strong>More</strong>: Tap the top-right overflow menu icon (<code>contentDescription=&quot;More&quot;</code>) to access folder actions:<ul><li><strong>New file</strong>: Prompts for a new file name (e.g. <code>main.py</code>).</li><li><strong>New folder</strong>: Creates a new subfolder in the current directory.</li><li><strong>Select all</strong>: Selects all items in the folder for bulk operations.</li><li><strong>Show hidden files</strong>: Toggles dotfiles (such as <code>.git</code> or <code>.env</code>).</li><li><strong>Sort &amp; view…</strong>: Opens the Sort &amp; View dialog.</li><li><strong>Open this folder in IDE</strong>: Sets the current folder as the active project workspace.</li><li><strong>Copy folder path</strong>: Copies the folder&#x27;s absolute path to the Android clipboard.</li><li><strong>Folder details</strong>: Shows folder size, total item count, and storage usage.</li><li><strong>Refresh</strong>: Reloads directory contents from disk.</li></ul></li></ul></li><li><strong>Create Button</strong>: Floating Action Button in the bottom corner (<code>contentDescription=&quot;Create&quot;</code>) provides quick 1-tap creation of a <strong>New file</strong>, <strong>New folder</strong>, or <strong>New project</strong>.</li></ul>
+<h3 id="3-file-operations-selection-dialogs">3. File Operations, Selection &amp; Dialogs<a class="docs-anchor" href="#3-file-operations-selection-dialogs" aria-label="Link to 3. File Operations, Selection &amp; Dialogs">#</a></h3>
+<p>Long-press any item to activate <strong>Multi-Selection Mode</strong>:</p>
+<ul><li><strong>Selection Action Bar</strong>:<ul><li><strong>Clear selection</strong>: Deselects all highlighted items and exits selection mode.</li><li><strong>Select all</strong>: Selects or deselects all visible items.</li><li><strong>Copy</strong>: Copies selected files to the AntiTox Code clipboard.</li><li><strong>Cut</strong>: Prepares selected files to be moved.</li><li><strong>Delete</strong>: Prompts for bulk deletion.</li><li><strong>More</strong>: Additional batch actions (<strong>Compress to ZIP</strong>, <strong>Copy paths</strong>).</li></ul></li><li><strong>Clipboard Bar</strong>: When items are copied or cut, a floating bar appears showing the item count:<ul><li>Tap <strong>Paste</strong> to place items into the current directory.</li><li>Tap <strong>Cancel</strong> (X) to clear the clipboard.</li></ul></li></ul>
+<h4 id="item-action-sheet-single-item-taplong-press">Item Action Sheet (Single Item Tap/Long-Press):<a class="docs-anchor" href="#item-action-sheet-single-item-taplong-press" aria-label="Link to Item Action Sheet (Single Item Tap/Long-Press):">#</a></h4>
+<ul><li><strong>Open</strong>: Opens the file with its default viewer or enters the folder.</li><li><strong>Open with…</strong>: Opens the chooser sheet titled <em>&quot;Open with&quot;</em> (<em>&quot;Choose the editor or another app&quot;</em>):<ul><li>Choose between <strong>Code editor</strong>, <strong>Markdown preview</strong>, or external Android apps.</li><li>Check <strong>Always open .$ext files this way</strong> to remember your preference.</li></ul></li><li><strong>Open in code editor</strong>: Directly opens editable text files in the IDE.</li><li><strong>Copy</strong>: Adds item to clipboard (<em>&quot;Copied. Open a folder and tap Paste.&quot;</em>).</li><li><strong>Cut</strong>: Prepares item to move (<em>&quot;Cut. Open a folder and tap Paste.&quot;</em>).</li><li><strong>Copy to…</strong> / <strong>Move to…</strong>: Opens a directory picker to choose the destination directly.</li><li><strong>Compress to ZIP</strong>: Archives selected files into a <code>.zip</code> archive.</li><li><strong>Extract here</strong> / <strong>Extract to…</strong>: Extracts zip archives.</li><li><strong>Rename</strong>: Prompts with a dialog to change the file or folder name.</li><li><strong>Delete</strong>: Opens the permanent deletion confirmation dialog:<ul><li>Shows warning: <em>&quot;This is permanent. Deleted files cannot be recovered.&quot;</em></li><li>Optional checkbox: <strong>I understand, delete permanently</strong>.</li><li>Tap <strong>Delete</strong> to confirm, or <strong>Cancel</strong> to abort.</li></ul></li><li><strong>Details</strong>: Displays exact file size, modification date, storage permissions, and executable toggle (<em>&quot;Executable: Lets scripts and programs run (chmod +x)&quot;</em>).</li><li><strong>Copy path</strong>: Copies the absolute path to your phone clipboard.</li></ul>
+<h4 id="specialized-explorer-dialogs">Specialized Explorer Dialogs:<a class="docs-anchor" href="#specialized-explorer-dialogs" aria-label="Link to Specialized Explorer Dialogs:">#</a></h4>
+<ul><li><strong>Sort &amp; view dialog</strong>:<ul><li><strong>Sort by</strong>: Filter chips for <strong>Name</strong>, <strong>Date</strong>, <strong>Size</strong>, or <strong>Type</strong>.</li><li><strong>Order</strong>: Segmented buttons for <strong>Ascending</strong> or <strong>Descending</strong>.</li><li><strong>Layout</strong>: Segmented buttons for <strong>List</strong> or <strong>Grid</strong>.</li><li><strong>Forget choices</strong>: Button to <strong>Forget &quot;always open with&quot; choices ([count])</strong> to reset file associations.</li></ul></li><li><strong>Conflict Dialog</strong>: When pasting an existing file name, prompts <em>&quot;What should happen to the moved/copied items with the same name?&quot;</em> with options to <strong>Replace</strong>, <strong>Keep both</strong>, or <strong>Skip</strong>.</li><li><strong>Not a text file warning</strong>: If opening a binary or non-text file in the editor, displays buttons: <strong>Open anyway</strong>, <strong>Other app</strong>, or <strong>Cancel</strong>.</li><li><strong>ZIP Viewer</strong>: Allows inspecting archive contents before extraction, offering <strong>Extract here</strong> and <strong>Extract to…</strong>.</li></ul>
+<hr>
+<h2 id="part-2-notes-to-do-lists">📝 Part 2: Notes &amp; To-Do Lists<a class="docs-anchor" href="#part-2-notes-to-do-lists" aria-label="Link to 📝 Part 2: Notes &amp; To-Do Lists">#</a></h2>
+<p>The <strong>Notes Screen</strong> is a lightweight, distraction-free notepad built right into the app. It survives switching screens and restarting the app, and synchronizes live with AI agents via the Notes MCP server.</p>
+<h3 id="1-accessing-notes">1. Accessing Notes<a class="docs-anchor" href="#1-accessing-notes" aria-label="Link to 1. Accessing Notes">#</a></h3>
+<ul><li>Tap the <strong>Notes</strong> icon on the floating app switcher.</li></ul>
+<h3 id="2-creating-searching-and-managing-notes">2. Creating, Searching and Managing Notes<a class="docs-anchor" href="#2-creating-searching-and-managing-notes" aria-label="Link to 2. Creating, Searching and Managing Notes">#</a></h3>
+<ul><li><strong>Top Bar Controls</strong>:<ul><li><strong>Back</strong>: Returns to the previous view.</li><li><strong>Search</strong>: Tap <code>contentDescription=&quot;Search&quot;</code> to open the note search bar.</li><li><strong>Clear search</strong>: When search text is present, tap <code>contentDescription=&quot;Clear search&quot;</code> (X) to reset the filter.</li><li><strong>Filter Chips</strong>: Filter displayed notes by <strong>All</strong>, <strong>Notes</strong>, or <strong>To-dos</strong>.</li></ul></li><li><strong>Creating a Note</strong>:<ul><li>Tap the floating <strong>+</strong> button (<code>contentDescription=&quot;New&quot;</code>) to choose:<ul><li><strong>Note</strong>: A freeform scratchpad for prompts, code snippets, and general documentation.</li><li><strong>To-do list</strong>: An interactive checklist with checkable items.</li></ul></li></ul></li><li><strong>Pinning</strong>: Tap the pin button (<code>contentDescription=&quot;Pin&quot;</code> / <code>contentDescription=&quot;Unpin&quot;</code>) to keep important notes pinned under the <strong>PINNED</strong> section at the top.</li></ul>
+<h3 id="3-note-editor-to-do-controls">3. Note Editor &amp; To-Do Controls<a class="docs-anchor" href="#3-note-editor-to-do-controls" aria-label="Link to 3. Note Editor &amp; To-Do Controls">#</a></h3>
+<p>When inside a note or checklist:</p>
+<ul><li><strong>Back</strong>: Exits the editor and saves changes automatically.</li><li><strong>Pin / Unpin</strong>: Toggles pinned status for this note.</li><li><strong>More Menu</strong>: Tap <code>contentDescription=&quot;More&quot;</code> to reveal note management options:<ul><li><strong>Turn into note</strong> / <strong>Turn into to-do list</strong>: Converts note formats while preserving all lines and checked statuses.</li><li><strong>Check all</strong>: Marks every item on the checklist as completed.</li><li><strong>Uncheck all</strong>: Unchecks all items.</li><li><strong>Clear completed</strong>: Removes all checked tasks from the checklist.</li><li><strong>Delete</strong>: Permanently removes the note, with an immediate <strong>Undo</strong> snackbar if tapped by accident.</li></ul></li><li><strong>To-Do Items</strong>:<ul><li>Checkboxes to toggle completion.</li><li>Drag handle to reorder items.</li><li><strong>Remove item</strong>: Tap the cross icon (<code>contentDescription=&quot;Remove item&quot;</code>) on any task row to delete that item.</li></ul></li></ul>
+<hr>
+<h2 id="troubleshooting-files-notes-issues">🛠️ Troubleshooting Files &amp; Notes Issues<a class="docs-anchor" href="#troubleshooting-files-notes-issues" aria-label="Link to 🛠️ Troubleshooting Files &amp; Notes Issues">#</a></h2>
+<h3 id="symptom-the-file-explorer-cannot-see-files-on-my-phones-sd-card-or-downloads-folder">❌ Symptom: The File Explorer cannot see files on my phone&#x27;s SD card or Downloads folder.<a class="docs-anchor" href="#symptom-the-file-explorer-cannot-see-files-on-my-phones-sd-card-or-downloads-folder" aria-label="Link to ❌ Symptom: The File Explorer cannot see files on my phone&#x27;s SD card or Downloads folder.">#</a></h3>
+<ul><li><strong>What to check</strong>: Check whether storage permission was granted to Termux/Intelli.</li><li><strong>How to fix</strong>:<ol><li>Open the Terminal and run <code>termux-setup-storage</code>.</li><li>Android will prompt you to grant storage access. Tap <strong>Allow</strong>.</li><li>A new folder named <code>storage/shared</code> will appear in your home directory, linking directly to your phone&#x27;s internal storage and Downloads folder.</li></ol></li></ul>
+<h3 id="symptom-i-accidentally-deleted-a-file-in-the-file-explorer-can-i-get-it-back">❌ Symptom: I accidentally deleted a file in the File Explorer. Can I get it back?<a class="docs-anchor" href="#symptom-i-accidentally-deleted-a-file-in-the-file-explorer-can-i-get-it-back" aria-label="Link to ❌ Symptom: I accidentally deleted a file in the File Explorer. Can I get it back?">#</a></h3>
+<ul><li><strong>What to check</strong>: Check if your project is managed with Git.</li><li><strong>How to fix</strong>: If your project is using Git (see <a href="../projects-and-ide/">Projects &amp; IDE Guide</a>), go to the <strong>Git</strong> tab in the IDE or run <code>git checkout -- &lt;filename&gt;</code> in the Terminal to restore your deleted file to its last saved state.</li></ul>
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><a class="docs-pager-card" href="../browser-and-web-preview/"><span class="docs-pager-kicker">&larr; Previous</span><span class="docs-pager-title">Built-in Browser &amp; Web Preview</span></a><a class="docs-pager-card next" href="../github-integration/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">GitHub Integration</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#part-1-the-file-explorer">📁 Part 1: The File Explorer</a></li><li><a href="#part-2-notes-to-do-lists">📝 Part 2: Notes &amp; To-Do Lists</a></li><li><a href="#troubleshooting-files-notes-issues">🛠️ Troubleshooting Files &amp; Notes Issues</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../../">Home</a> &middot; <a href="../../promo.html">Promo</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="../docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-docs-base=".">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AntiTox Code Documentation — Guides, Agents, Terminal &amp; MCP</title>
+  <meta name="description" content="Complete documentation for AntiTox Code (formerly Intelli AI): setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.">
+  <meta name="keywords" content="AntiTox Code docs, Android AI IDE documentation, Claude Code Android guide, Termux Linux guide, MCP servers Android, Edith voice assistant">
+  <meta name="author" content="KRISHNA (spidertox)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="canonical" href="https://antitox-code.pages.dev/docs/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antitox-code.pages.dev/docs/">
+  <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
+  <meta property="og:title" content="AntiTox Code Documentation — Guides, Agents, Terminal &amp; MCP">
+  <meta property="og:description" content="Complete documentation for AntiTox Code (formerly Intelli AI): setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.">
+  <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AntiTox Code Documentation — Guides, Agents, Terminal &amp; MCP">
+  <meta name="twitter:description" content="Complete documentation for AntiTox Code (formerly Intelli AI): setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.">
+  <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
+  <meta name="twitter:image:alt" content="AntiTox Code Documentation — Android AI Coding IDE">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "headline": "AntiTox Code Documentation",
+      "name": "AntiTox Code Documentation — Guides, Agents, Terminal & MCP",
+      "description": "Complete documentation for AntiTox Code (formerly Intelli AI): setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.",
+      "url": "https://antitox-code.pages.dev/docs/",
+      "mainEntityOfPage": "https://antitox-code.pages.dev/docs/",
+      "inLanguage": "en",
+      "dateModified": "2026-12-30",
+      "image": "https://antitox-code.pages.dev/readme/og-image.png",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AntiTox Code",
+        "url": "https://antitox-code.pages.dev/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpiderTox Labs",
+        "url": "https://spidertox-labs.pages.dev/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://antitox-code.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Docs",
+          "item": "https://antitox-code.pages.dev/docs/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./docs.css">
+</head>
+<body class="docs-body">
+  <div class="docs-ambient" aria-hidden="true"></div>
+
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="./" class="docs-brand">
+        <img src="../readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <span>AntiTox Code</span>
+        <span class="docs-badge">Docs</span>
+      </a>
+
+      <div class="docs-header-actions">
+        <button type="button" class="docs-search-trigger" data-open-docs-search aria-label="Search documentation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="docs-search-label">Search docs</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="docs-icon-btn" id="docsThemeBtn" aria-label="Toggle Paper or Midnight theme" title="Toggle theme">
+          <svg id="docsIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="docsIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/Spidertox-Labs/Antitox-Code" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="../" class="docs-home-link">Main Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-mobile-subbar">
+    <button type="button" class="docs-menu-btn" id="docsMenuBtn" aria-controls="docsSidebar" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+      <span>Menu</span>
+    </button>
+    <span class="docs-mobile-current">AntiTox Code Documentation</span>
+  </div>
+
+  <div class="docs-backdrop" id="docsBackdrop"></div>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation navigation">
+      <div class="docs-sidebar-head"><span>Documentation</span><button type="button" class="docs-icon-btn" id="docsSidebarClose" aria-label="Close docs menu">&times;</button></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Start</div><ul class="docs-nav-list"><li><a href="./" class="active">Overview &amp; Search</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Getting Started</div><ul class="docs-nav-list"><li><a href="./getting-started/">Getting Started &amp; First Launch</a></li><li><a href="./chat-and-conversations/">Chat &amp; AI Conversations</a></li><li><a href="./agents-and-models/">AI Agents &amp; Models</a></li><li><a href="./faq-and-glossary/">FAQ &amp; Glossary</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Workspace &amp; Coding</div><ul class="docs-nav-list"><li><a href="./projects-and-ide/">Projects &amp; Code Editor (IDE)</a></li><li><a href="./terminal-and-shell/">Terminal &amp; Linux Shell</a></li><li><a href="./browser-and-web-preview/">Built-in Browser &amp; Web Preview</a></li><li><a href="./files-and-notes/">Files &amp; Notes</a></li><li><a href="./github-integration/">GitHub Integration</a></li><li><a href="./android-development/">Building Android Apps on the Phone</a></li><li><a href="./mini-apps/">Mini Apps</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Automation &amp; Tools</div><ul class="docs-nav-list"><li><a href="./mcp-servers-and-tools/">MCP Servers &amp; Tools</a></li><li><a href="./plugins-and-skills/">Skills, Plugins &amp; Slash Commands</a></li><li><a href="./edith-voice-assistant/">Edith Voice Assistant (Overview)</a></li><li><a href="./reverse-engineering-rea/">Reverse Engineering with REA</a></li><li><a href="./server-mode-and-remote-access/">Server Mode &amp; Remote Access</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Deep Technical Guides</div><ul class="docs-nav-list"><li><a href="./edith/">Edith Voice Assistant (Full Guide)</a></li><li><a href="./chroot/">Ubuntu Chroot Environment</a></li><li><a href="./remote-server/">Running AntiTox Code on a Server (VPS)</a></li><li><a href="./connect-to-pc-protocol/">Connect to PC Pairing Protocol</a></li></ul></div>
+<div class="docs-nav-group"><div class="docs-nav-label">Reference</div><ul class="docs-nav-list"><li><a href="./settings-reference/">Complete Settings Reference</a></li><li><a href="./troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></li><li><a href="./feature-coverage/">Feature Coverage Matrix</a></li></ul></div>
+    </aside>
+
+    <main class="docs-main">
+      <nav class="docs-breadcrumb" aria-label="Breadcrumb">
+        <a href="../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="./">Docs</a>
+      </nav>
+      <div class="docs-section-kicker">Documentation Hub</div>
+      <article class="docs-article">
+        <h1>AntiTox Code Documentation</h1>
+<p>Official user guides and technical specs for <strong>AntiTox Code</strong> (formerly Intelli AI, package <code>ai.intelli</code>): run Antigravity (<code>agy</code>), Claude Code, OpenCode, Codex, DeepSeek Harness (<code>dsh</code>), and ACP agents with a native-speed Linux shell, multi-tab code editor, and 10 built-in MCP servers on Android.</p>
+<button type="button" class="docs-hub-search" data-open-docs-search><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Search all 23 guides &amp; technical specs&hellip; (or press <code>/</code>)</span></button>
+<div class="table-wrap"><table><thead><tr><th>I want to&hellip;</th><th>Open guide</th></tr></thead><tbody><tr><td>Set up AntiTox Code for the first time</td><td><a href="getting-started/">Getting Started &amp; First Launch</a></td></tr><tr><td>Configure Claude Code, Codex, OpenCode, agy or DeepSeek Harness</td><td><a href="agents-and-models/">AI Agents &amp; Models</a></td></tr><tr><td>Use the Linux terminal (<code>pkg</code>/<code>apt</code>, no root)</td><td><a href="terminal-and-shell/">Terminal &amp; Linux Shell</a></td></tr><tr><td>Enable Browser, Terminal, Android or REA MCP servers</td><td><a href="mcp-servers-and-tools/">MCP Servers &amp; Tools</a></td></tr><tr><td>Set up Edith hands-free voice assistant</td><td><a href="edith/">Edith Voice Assistant (Full Guide)</a></td></tr><tr><td>Run real Ubuntu on a rooted phone</td><td><a href="chroot/">Ubuntu Chroot Environment</a></td></tr><tr><td>Host agents on a VPS or connect to VS Code</td><td><a href="remote-server/">Server Mode (VPS)</a> &middot; <a href="connect-to-pc-protocol/">Connect to PC</a></td></tr><tr><td>Fix a broken setup or read diagnostics</td><td><a href="troubleshooting-and-diagnostics/">Troubleshooting &amp; Diagnostics</a></td></tr></tbody></table></div>
+<h2 id="getting-started">Getting Started</h2><div class="docs-hub-grid"><a class="docs-hub-card" href="getting-started/"><strong>Getting Started &amp; First Launch</strong><span>Install AntiTox Code on Android, grant permissions, pick AI coding agents, set up the native Linux environment, and start coding without root.</span></a><a class="docs-hub-card" href="chat-and-conversations/"><strong>Chat &amp; AI Conversations</strong><span>Use native AI chat in AntiTox Code: history drawer, attachments, voice input, tool approval cards, diffs, and slash commands.</span></a><a class="docs-hub-card" href="agents-and-models/"><strong>AI Agents &amp; Models</strong><span>Configure Antigravity (agy), Claude Code, OpenCode, Codex, DeepSeek Harness (dsh), and ACP agents with custom providers and live plan quotas.</span></a><a class="docs-hub-card" href="faq-and-glossary/"><strong>FAQ &amp; Glossary</strong><span>Answers to common questions about AntiTox Code, package ai.intelli, root access, privacy, and plain-English definitions of IDE and MCP terms.</span></a></div>
+<h2 id="workspace-coding">Workspace &amp; Coding</h2><div class="docs-hub-grid"><a class="docs-hub-card" href="projects-and-ide/"><strong>Projects &amp; Code Editor (IDE)</strong><span>Edit code in multi-tab syntax-highlighted buffers, browse project files, inspect Git diffs, run builds, and read Go bridge daemon logs on Android.</span></a><a class="docs-hub-card" href="terminal-and-shell/"><strong>Terminal &amp; Linux Shell</strong><span>Run a full native-speed Linux shell on Android with pkg, apt, tmux sessions, virtual extra keys, pinch zoom, and Termux compatibility — no proot or root.</span></a><a class="docs-hub-card" href="browser-and-web-preview/"><strong>Built-in Browser &amp; Web Preview</strong><span>Preview localhost apps inside AntiTox Code with DevTools, desktop mode, tabs, CDP automation, and AI-controlled Browser MCP.</span></a><a class="docs-hub-card" href="files-and-notes/"><strong>Files &amp; Notes</strong><span>Browse and manage phone project files and keep markdown notes and to-do lists synced with your AI coding agents.</span></a><a class="docs-hub-card" href="github-integration/"><strong>GitHub Integration</strong><span>Sign in with GitHub device flow, configure Git commit identity, clone repositories, publish projects, and manage branches directly on Android.</span></a><a class="docs-hub-card" href="android-development/"><strong>Building Android Apps on the Phone</strong><span>Install Kotlin/Jetpack Compose, Flutter, and React Native toolchains in Ubuntu chroot and build APKs directly on ARM64 Android devices.</span></a><a class="docs-hub-card" href="mini-apps/"><strong>Mini Apps</strong><span>Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.</span></a></div>
+<h2 id="automation-tools">Automation &amp; Tools</h2><div class="docs-hub-grid"><a class="docs-hub-card" href="mcp-servers-and-tools/"><strong>MCP Servers &amp; Tools</strong><span>Enable 10 built-in MCP servers (Browser, Terminal, Android Automation, Edith, Notes, REA, Stitch, Themes) and install custom MCP servers.</span></a><a class="docs-hub-card" href="plugins-and-skills/"><strong>Skills, Plugins &amp; Slash Commands</strong><span>Extend AI coding agents with reusable skills, official plugins, custom AntiTox Code JS plugins, and custom slash commands.</span></a><a class="docs-hub-card" href="edith-voice-assistant/"><strong>Edith Voice Assistant (Overview)</strong><span>Overview of Edith hands-free voice assistant, floating orb, background tasks, and all 10 Edith settings pages in AntiTox Code.</span></a><a class="docs-hub-card" href="reverse-engineering-rea/"><strong>Reverse Engineering with REA</strong><span>Set up REA in Ubuntu chroot to inspect APKs, Flutter, React Native, and native binaries with AI agents and tool-group controls.</span></a><a class="docs-hub-card" href="server-mode-and-remote-access/"><strong>Server Mode &amp; Remote Access</strong><span>Run agy_ide_bridge and heavy builds on a VPS or home Linux box with SSH tunnels, saved profiles, port forwards, and token security.</span></a></div>
+<h2 id="deep-technical-guides">Deep Technical Guides</h2><div class="docs-hub-grid"><a class="docs-hub-card" href="edith/"><strong>Edith Voice Assistant (Full Guide)</strong><span>Deep dive into Edith wake phrases, background task delegation, spoken tool-approval policies, TTS/STT setup, and privacy notes.</span></a><a class="docs-hub-card" href="chroot/"><strong>Ubuntu Chroot Environment</strong><span>Run real Ubuntu 22.04/24.04/26.04 with glibc and apt on rooted Android phones using Magisk, KernelSU, or APatch alongside built-in Linux.</span></a><a class="docs-hub-card" href="remote-server/"><strong>Running AntiTox Code on a Server (VPS)</strong><span>Complete guide and security checklist for deploying AntiTox Code&#x27;s Go bridge on a remote Linux server or VPS over SSH.</span></a><a class="docs-hub-card" href="connect-to-pc-protocol/"><strong>Connect to PC Pairing Protocol</strong><span>Technical spec for mDNS discovery, 6-digit SPAKE2 zero-knowledge pairing, and scoped SSH keys linking AntiTox Code Android and VS Code.</span></a></div>
+<h2 id="reference">Reference</h2><div class="docs-hub-grid"><a class="docs-hub-card" href="settings-reference/"><strong>Complete Settings Reference</strong><span>Every settings screen and option in AntiTox Code documented in order: Themes, Agents, MCP, Terminal, Edith, ADB Connect, X11, and REA.</span></a><a class="docs-hub-card" href="troubleshooting-and-diagnostics/"><strong>Troubleshooting &amp; Diagnostics</strong><span>Fix connection, agent generation, terminal, Edith voice, and APK update issues using AntiTox Code&#x27;s built-in diagnostics.</span></a><a class="docs-hub-card" href="feature-coverage/"><strong>Feature Coverage Matrix</strong><span>Mapping of AntiTox Code user documentation chapters to real Kotlin UI screens, Settings sections, and Edith configuration pages.</span></a></div>
+        
+      </article>
+      <nav class="docs-pager" aria-label="Documentation pagination"><div></div><a class="docs-pager-card next" href="./getting-started/"><span class="docs-pager-kicker">Next &rarr;</span><span class="docs-pager-title">Getting Started &amp; First Launch</span></a></nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page"><div class="docs-toc-label">On this page</div><ul id="docsTocList"><li><a href="#getting-started">Getting Started</a></li><li><a href="#workspace-coding">Workspace &amp; Coding</a></li><li><a href="#automation-tools">Automation &amp; Tools</a></li><li><a href="#deep-technical-guides">Deep Technical Guides</a></li><li><a href="#reference">Reference</a></li></ul></aside>
+  </div>
+
+  <footer class="docs-footer">
+    <div class="docs-footer-inner">
+      <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
+      <span><a href="../">Home</a> &middot; <a href="../promo.html">Promo</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="https://github.com/Spidertox-Labs/Antitox-Code/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+    </div>
+  </footer>
+
+  <div class="docs-search-modal" id="docsSearchModal" role="dialog" aria-modal="true" aria-label="Search documentation" hidden>
+    <div class="docs-search-dialog">
+      <div class="docs-search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="docsSearchInput" placeholder="Search guides, agents, MCP, terminal, Edith…" autocomplete="off">
+        <button type="button" class="docs-icon-btn" id="docsSearchClose" aria-label="Close search">&times;</button>
+      </div>
+      <div class="docs-search-results" id="docsSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="./docs.js"></script>
+</body>
+</html>
