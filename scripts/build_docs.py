@@ -17,8 +17,8 @@ from typing import Dict, List, Tuple
 SITE_URL = "https://antitox-code.pages.dev"
 REPO_WEB = "https://github.com/Spidertox-Labs/Antitox-Code-website"
 REPO_APP = "https://github.com/Spidertox-Labs/Antitox-Code"
-TODAY = "2026-12-30"
-CHECKED_VERSION = "v2.0.17"
+TODAY = "2026-12-31"
+CHECKED_VERSION = "v2.0.18"
 
 WEB_ROOT = Path(__file__).resolve().parent.parent
 APP_DOCS = WEB_ROOT.parent / "Antitox-Code" / "user_docs"

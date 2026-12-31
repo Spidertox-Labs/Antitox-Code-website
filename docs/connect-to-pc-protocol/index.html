@@ -42,7 +42,7 @@
       "mainEntityOfPage": "https://antitox-code.pages.dev/docs/connect-to-pc-protocol/",
       "inLanguage": "en",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "image": "https://antitox-code.pages.dev/readme/og-image.png",
       "isPartOf": {
         "@type": "WebSite",
@@ -170,7 +170,7 @@
       <div class="docs-section-kicker">Deep Technical Guides</div>
       <article class="docs-article">
         
-        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.17</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/connect-to-pc-protocol.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#overview">Overview</a></li><li><a href="#mdns-announcement">mDNS announcement</a></li><li><a href="#crypto-spake2-finite-field">Crypto (SPAKE2, finite field)</a></li><li><a href="#http-api-pairing-port-json">HTTP API (pairing port, JSON)</a></li><li><a href="#the-phones-key-on-the-pc">The phone&#x27;s key on the PC</a></li><li><a href="#the-token">The token</a></li><li><a href="#claude-subagents">Claude subagents</a></li><li><a href="#agy">AGY</a></li><li><a href="#test-mock">Test mock</a></li></ul></details><h1 id="connect-to-pc-pairing-protocol">Connect to PC: pairing protocol</h1>
+        <div class="docs-meta-row"><span>Checked with AntiTox Code v2.0.18</span><span aria-hidden="true">&middot;</span><span>6 min read</span><span aria-hidden="true">&middot;</span><a href="https://github.com/Spidertox-Labs/Antitox-Code-website/blob/main/connect-to-pc-protocol.md" target="_blank" rel="noopener noreferrer">View Markdown source &nearr;</a></div><details class="docs-toc-mobile"><summary>On this page</summary><ul><li><a href="#overview">Overview</a></li><li><a href="#mdns-announcement">mDNS announcement</a></li><li><a href="#crypto-spake2-finite-field">Crypto (SPAKE2, finite field)</a></li><li><a href="#http-api-pairing-port-json">HTTP API (pairing port, JSON)</a></li><li><a href="#the-phones-key-on-the-pc">The phone&#x27;s key on the PC</a></li><li><a href="#the-token">The token</a></li><li><a href="#claude-subagents">Claude subagents</a></li><li><a href="#agy">AGY</a></li><li><a href="#test-mock">Test mock</a></li></ul></details><h1 id="connect-to-pc-pairing-protocol">Connect to PC: pairing protocol</h1>
 <p>This describes how the AntiTox Code app (phone) pairs with AntiTox Code in VS Code (PC). After pairing, the phone uses the agents of the bridge VS Code runs on the PC, through an SSH tunnel.</p>
 <ul><li>Phone side, already built: <code>app/.../data/pc/PcConnect.kt</code> and <code>PcPairingCrypto.kt</code>.</li><li>PC side: the VS Code extension, still to be built. It must match this document byte for byte.</li><li>Test implementation of the PC side, used to test the phone: <code>docs/connect-to-pc-mock-server.mjs</code>.</li></ul>
 <h2 id="overview">Overview<a class="docs-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>

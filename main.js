@@ -614,8 +614,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ==================== 11. Release Variant Picker, Magnetic Slide-to-Download & Live version.json ==================== */
-  let currentReleaseVersion = '2.0.17';
-  let currentApkPrefix = 'Intelli-v';
+  let currentReleaseVersion = '2.0.18';
+  let currentApkPrefix = 'Antitox-Code-v';
   let currentVariant = 'standard';
 
   const VARIANT_META = {
@@ -819,7 +819,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Sync version number & changelog directly from Spidertox-Labs/Antitox-Code main/version.json,
-  // then prefer Antitox-Code-v* assets once the live GitHub release publishes them (no 404 on v2.0.17).
+  // then prefer Antitox-Code-v* assets (falling back to Intelli-v* only if an older release lacks them).
   function detectApkPrefixForVersion(ver) {
     return fetch(`https://api.github.com/repos/Spidertox-Labs/Antitox-Code/releases/tags/v${encodeURIComponent(ver)}`)
       .then((res) => (res && res.ok ? res.json() : null))
