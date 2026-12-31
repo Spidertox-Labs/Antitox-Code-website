@@ -119,7 +119,7 @@ DOC_GROUPS: List[Tuple[str, List[Tuple[str, str, str, str, str, str]]]] = [
                 "mini-apps",
                 "app",
                 "18-mini-apps.md",
-                "Mini Apps",
+                "Mini Apps (.agapp) Builder",
                 "Build, run, sign, install, and share sandboxed Mini Apps (.agapp) inside AntiTox Code with AI agents, permission prompts, and developer key backups.",
                 "AntiTox Code Mini Apps, agapp, build phone mini apps AI",
             ),
@@ -557,6 +557,32 @@ def build_sidebar_html(active_slug: str, depth_prefix: str) -> str:
     return "\n".join(parts)
 
 
+DATE_PUBLISHED = "2026-12-28"
+NOINDEX_SLUGS = {"feature-coverage"}
+CROSSLINK_CALLOUTS: Dict[str, str] = {
+    "edith-voice-assistant": (
+        '<blockquote class="docs-crosslink"><p><strong>Guide scope:</strong> This page is the <em>Settings &amp; UI Overview</em> '
+        'for Edith (all 10 configuration screens). For wake phrases, spoken approvals, background delegation, TTS/STT setup, and privacy details, '
+        'read the <a href="../edith/">Edith Voice Assistant (Full Guide) &rarr;</a>.</p></blockquote>'
+    ),
+    "edith": (
+        '<blockquote class="docs-crosslink"><p><strong>Guide scope:</strong> This is the <em>Full Deep-Dive Guide</em> for Edith. '
+        'For a quick map of every toggle and configuration screen in the app, see the '
+        '<a href="../edith-voice-assistant/">Edith Voice Assistant (Settings &amp; UI Overview) &rarr;</a>.</p></blockquote>'
+    ),
+    "server-mode-and-remote-access": (
+        '<blockquote class="docs-crosslink"><p><strong>Guide scope:</strong> This page is the <em>App Settings Overview</em> '
+        'for switching between phone, server, and SSH tunnel modes. For step-by-step VPS provisioning, reverse proxy setup, and the security checklist, '
+        'read <a href="../remote-server/">Running AntiTox Code on a Server (VPS Guide) &rarr;</a>.</p></blockquote>'
+    ),
+    "remote-server": (
+        '<blockquote class="docs-crosslink"><p><strong>Guide scope:</strong> This is the complete <em>VPS Setup &amp; Security Guide</em> '
+        'for hosting <code>agy_ide_bridge</code> on a remote Linux server. For a concise tour of the in-app connection settings, see '
+        '<a href="../server-mode-and-remote-access/">Server Mode &amp; Remote Access (App Settings Overview) &rarr;</a>.</p></blockquote>'
+    ),
+}
+
+
 def render_page(
     *,
     slug: str,
@@ -577,6 +603,11 @@ def render_page(
     docs_href_prefix = "./" if is_hub else "../"
     canonical = f"{SITE_URL}/docs/" if is_hub else f"{SITE_URL}/docs/{slug}/"
     page_title = "AntiTox Code Documentation — Guides, Agents, Terminal & MCP" if is_hub else f"{title} — AntiTox Code Docs"
+    robots_content = (
+        "noindex, follow"
+        if slug in NOINDEX_SLUGS
+        else "index, follow, max-image-preview:large, max-snippet:-1"
+    )
 
     breadcrumb_items = [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
@@ -585,23 +616,44 @@ def render_page(
     if not is_hub:
         breadcrumb_items.append({"@type": "ListItem", "position": 3, "name": title, "item": canonical})
 
+    main_entity: Dict[str, object] = {
+        "@type": "CollectionPage" if is_hub else "TechArticle",
+        "headline": title,
+        "name": page_title,
+        "description": description,
+        "url": canonical,
+        "mainEntityOfPage": canonical,
+        "inLanguage": "en",
+        "datePublished": DATE_PUBLISHED,
+        "dateModified": TODAY,
+        "image": f"{SITE_URL}/readme/og-image.png",
+        "isPartOf": {"@type": "WebSite", "name": "AntiTox Code", "url": f"{SITE_URL}/"},
+        "author": {"@type": "Organization", "name": "SpiderTox Labs", "url": "https://spidertox-labs.pages.dev/"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "SpiderTox Labs",
+            "url": "https://spidertox-labs.pages.dev/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": f"{SITE_URL}/readme/icon-512.png",
+            },
+        },
+    }
+    if is_hub:
+        main_entity["hasPart"] = [
+            {
+                "@type": "TechArticle",
+                "name": p["title"],
+                "url": f"{SITE_URL}/docs/{p['slug']}/",
+            }
+            for p in ALL_PAGES
+            if p["slug"] not in NOINDEX_SLUGS
+        ]
+
     json_ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "CollectionPage" if is_hub else "TechArticle",
-                "headline": title,
-                "name": page_title,
-                "description": description,
-                "url": canonical,
-                "mainEntityOfPage": canonical,
-                "inLanguage": "en",
-                "dateModified": TODAY,
-                "image": f"{SITE_URL}/readme/og-image.png",
-                "isPartOf": {"@type": "WebSite", "name": "AntiTox Code", "url": f"{SITE_URL}/"},
-                "author": {"@type": "Organization", "name": "SpiderTox Labs", "url": "https://spidertox-labs.pages.dev/"},
-                "publisher": {"@type": "Organization", "name": "SpiderTox Labs", "url": "https://spidertox-labs.pages.dev/"},
-            },
+            main_entity,
             {
                 "@type": "BreadcrumbList",
                 "itemListElement": breadcrumb_items,
@@ -660,7 +712,7 @@ def render_page(
   <meta name="description" content="{esc(description)}">
   <meta name="keywords" content="{esc(keywords)}">
   <meta name="author" content="KRISHNA (spidertox)">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="robots" content="{robots_content}">
   <meta name="theme-color" content="#FEF1CF">
   <link rel="canonical" href="{esc(canonical)}">
 
@@ -689,6 +741,7 @@ def render_page(
   <link rel="icon" href="{root_rel}/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{root_rel}/readme/icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="{root_rel}/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -711,7 +764,7 @@ def render_page(
   <header class="docs-header">
     <div class="docs-header-inner">
       <a href="{docs_href_prefix}" class="docs-brand">
-        <img src="{root_rel}/readme/icon.png" alt="AntiTox Code logo" width="28" height="28">
+        <img src="{root_rel}/readme/icon.svg" alt="AntiTox Code logo" width="28" height="28" decoding="async">
         <span>AntiTox Code</span>
         <span class="docs-badge">Docs</span>
       </a>
@@ -729,7 +782,7 @@ def render_page(
         <a href="{REPO_APP}" target="_blank" rel="noopener noreferrer" class="docs-icon-btn" aria-label="AntiTox Code on GitHub" title="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
         </a>
-        <a href="{root_rel}/" class="docs-home-link">Main Site</a>
+        <a href="/" class="docs-home-link">Main Site</a>
       </div>
     </div>
   </header>
@@ -751,14 +804,14 @@ def render_page(
 
     <main class="docs-main">
       <nav class="docs-breadcrumb" aria-label="Breadcrumb">
-        <a href="{root_rel}/">Home</a>
+        <a href="/">Home</a>
         <span aria-hidden="true">/</span>
         <a href="{docs_href_prefix}">Docs</a>{crumb_tail}
       </nav>
       <div class="docs-section-kicker">{esc(doc_section)}</div>
       <article class="docs-article">
         {article_html if is_hub else ""}
-        {"" if is_hub else meta_row + mobile_toc_html + article_html}
+        {"" if is_hub else meta_row + CROSSLINK_CALLOUTS.get(slug, "") + mobile_toc_html + article_html}
       </article>
       {pager_html}
     </main>
@@ -769,7 +822,7 @@ def render_page(
   <footer class="docs-footer">
     <div class="docs-footer-inner">
       <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Package <code>ai.intelli</code> &middot; GNU GPLv3</span>
-      <span><a href="{root_rel}/">Home</a> &middot; <a href="{root_rel}/promo.html">Promo</a> &middot; <a href="{root_rel}/privacy.html">Privacy</a> &middot; <a href="{REPO_APP}/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
+      <span><a href="/">Home</a> &middot; <a href="/promo">Promo</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="{REPO_APP}/releases" target="_blank" rel="noopener noreferrer">Releases</a></span>
     </div>
   </footer>
 
@@ -784,7 +837,7 @@ def render_page(
     </div>
   </div>
 
-  <script src="{docs_rel}/docs.js"></script>
+  <script src="{docs_rel}/docs.js" defer></script>
 </body>
 </html>
 """
@@ -828,6 +881,8 @@ def write_sitemap(pages: List[Dict[str, str]]) -> None:
         (f"{SITE_URL}/docs/", TODAY, "weekly", "0.9"),
     ]
     for p in pages:
+        if p["slug"] in NOINDEX_SLUGS:
+            continue
         prio = "0.8" if p["section"] in ("Getting Started", "Workspace & Coding", "Deep Technical Guides") else "0.7"
         urls.append((f"{SITE_URL}/docs/{p['slug']}/", TODAY, "monthly", prio))
     urls.extend(
@@ -843,6 +898,7 @@ def write_sitemap(pages: List[Dict[str, str]]) -> None:
     )
     xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n'
     (WEB_ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+    return len(urls)
 
 
 def main() -> None:
@@ -855,7 +911,7 @@ def main() -> None:
         slug="",
         title="AntiTox Code Documentation",
         doc_section="Documentation Hub",
-        description="Complete documentation for AntiTox Code (formerly Intelli AI): setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice assistant, Ubuntu chroot, VPS Server Mode, and VS Code pairing.",
+        description="Official AntiTox Code docs: setup guides for Android AI coding agents, native Linux terminal, Browser MCP, Edith voice, Ubuntu chroot, and VPS setups.",
         keywords="AntiTox Code docs, Android AI IDE documentation, Claude Code Android guide, Termux Linux guide, MCP servers Android, Edith voice assistant",
         article_html=build_hub_article(),
         toc=hub_toc,
@@ -919,8 +975,8 @@ def main() -> None:
         json.dumps(search_index, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    write_sitemap(ALL_PAGES)
-    print(f"Generated docs hub + {len(ALL_PAGES)} static doc pages, search-index.json, and sitemap.xml ({len(ALL_PAGES) + 4} URLs).")
+    sitemap_count = write_sitemap(ALL_PAGES)
+    print(f"Generated docs hub + {len(ALL_PAGES)} static doc pages, search-index.json, and sitemap.xml ({sitemap_count} URLs).")
 
 
 if __name__ == "__main__":

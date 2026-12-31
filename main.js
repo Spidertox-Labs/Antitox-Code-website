@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ==================== 6. Interactive Hero Live Workspace Stage ==================== */
   const STAGE_VIEWS = {
     workspace: {
-      img: 'readme/screens/workspace-preview.svg',
+      img: 'readme/screens/workspace-preview.jpg',
       alt: 'AntiTox Code workspace showing code editor, browser preview, Claude Code chat, fastfetch terminal, and model picker',
       note: 'Five surfaces inside one standalone workspace'
     },
@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
       note: 'Structured tool approval & streaming reasoning blocks'
     },
     terminal: {
-      img: 'readme/screens/terminal-fastfetch-intelli.svg',
+      img: 'readme/screens/terminal-fastfetch-intelli.jpg',
       alt: 'Native-speed Linux terminal running fastfetch inside AntiTox Code',
       note: 'Native Termux & Ubuntu bash without proot overhead'
     },
@@ -553,7 +553,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const cards = visibleCards();
     lightboxItems = cards.map((card) => ({
       src: card.querySelector('img')?.src || '',
-      title: card.querySelector('h4')?.textContent || ''
+      title: card.querySelector('h3, h4')?.textContent || ''
     }));
     lightboxIndex = Math.max(0, cards.indexOf(startCard));
     updateLightboxFrame();
@@ -821,8 +821,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // Sync version number & changelog directly from Spidertox-Labs/Antitox-Code main/version.json,
   // then prefer Antitox-Code-v* assets once the live GitHub release publishes them (no 404 on v2.0.17).
   function detectApkPrefixForVersion(ver) {
-    return fetch(`https://api.github.com/repos/Spidertox-Labs/Antitox-Code/releases/tags/v${encodeURIComponent(ver)}`, { cache: 'no-store' })
-      .then((res) => (res.ok ? res.json() : null))
+    return fetch(`https://api.github.com/repos/Spidertox-Labs/Antitox-Code/releases/tags/v${encodeURIComponent(ver)}`)
+      .then((res) => (res && res.ok ? res.json() : null))
       .then((rel) => {
         const expected = `Antitox-Code-v${ver}.apk`;
         if (rel && Array.isArray(rel.assets) && rel.assets.some((a) => a && a.name === expected)) {
@@ -835,8 +835,8 @@ document.addEventListener('DOMContentLoaded', () => {
       .catch(() => { /* keep Intelli-v fallback on API errors / rate limits */ });
   }
 
-  fetch('https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/version.json', { cache: 'no-store' })
-    .then((res) => (res.ok ? res.json() : null))
+  fetch('https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code/main/version.json')
+    .then((res) => (res && res.ok ? res.json() : null))
     .then((data) => {
       if (!data || typeof data.version_name !== 'string') return;
       currentReleaseVersion = data.version_name.trim() || currentReleaseVersion;

@@ -1,0 +1,46 @@
+# AntiTox Code
+
+> Free, open-source (GNU GPLv3) Android AI coding IDE and code editor by SpiderTox Labs (formerly Intelli AI, Android package ID `ai.intelli`). Runs Antigravity (`agy`), Claude Code, OpenCode, Codex, DeepSeek Harness (`dsh`), and ACP agents with a native-speed Linux terminal (no proot, no root required) and 10 built-in MCP servers on Android 7.0+.
+
+- Homepage: https://antitox-code.pages.dev/
+- Documentation Hub: https://antitox-code.pages.dev/docs/
+- Interactive Promo Reel: https://antitox-code.pages.dev/promo
+- Privacy Policy: https://antitox-code.pages.dev/privacy
+- GitHub Repository: https://github.com/Spidertox-Labs/Antitox-Code
+- APK Releases (ARM64, ARMv7, x86_64, Chroot): https://github.com/Spidertox-Labs/Antitox-Code/releases
+- VS Code Extension: https://marketplace.visualstudio.com/items?itemName=spidertox.antitox-vscode-extension
+- SpiderTox Labs: https://spidertox-labs.pages.dev/
+- SOCA (Companion Project): https://www.reddit.com/user/spidertox/comments/1yx9rse/
+
+## Key Capabilities
+
+- Structured native chat UI for Antigravity (`agy`), Claude Code, OpenCode, Codex, DeepSeek Harness (`dsh`), and ACP agents with live reasoning, diffs, tool approvals, and plan quota gauges.
+- Built-in native Linux terminal (`pkg`/`apt`, Python, Node.js, Go, Git) with zero proot overhead and no root required.
+- Execution modes: Built-in Linux, Ubuntu Chroot (rooted phones), Server Mode (remote VPS over SSH), and Connect to PC (SPAKE2-paired VS Code extension).
+- 10 built-in MCP servers: Browser, Terminal, Android Automation, Edith, Notes & To-dos, Custom Plugins, Plugin Developer, Themes, Google Stitch, and REA (APK/binary analysis).
+- Multi-tab syntax-highlighted code editor, Git diff & GitHub device-flow integration, Private Space vault (AES-256-GCM + Argon2id + biometrics), Edith voice assistant, and on-device Kotlin/Flutter/React Native builds.
+
+## Documentation
+
+- [Getting Started & First Launch](https://antitox-code.pages.dev/docs/getting-started/)
+- [Chat & AI Conversations](https://antitox-code.pages.dev/docs/chat-and-conversations/)
+- [AI Agents & Models](https://antitox-code.pages.dev/docs/agents-and-models/)
+- [Projects & Code Editor (IDE)](https://antitox-code.pages.dev/docs/projects-and-ide/)
+- [Terminal & Linux Shell](https://antitox-code.pages.dev/docs/terminal-and-shell/)
+- [Built-in Browser & Web Preview](https://antitox-code.pages.dev/docs/browser-and-web-preview/)
+- [Files & Notes](https://antitox-code.pages.dev/docs/files-and-notes/)
+- [GitHub Integration](https://antitox-code.pages.dev/docs/github-integration/)
+- [Building Android Apps on the Phone](https://antitox-code.pages.dev/docs/android-development/)
+- [Mini Apps (.agapp) Builder](https://antitox-code.pages.dev/docs/mini-apps/)
+- [MCP Servers & Tools](https://antitox-code.pages.dev/docs/mcp-servers-and-tools/)
+- [Skills, Plugins & Slash Commands](https://antitox-code.pages.dev/docs/plugins-and-skills/)
+- [Edith Voice Assistant (Overview)](https://antitox-code.pages.dev/docs/edith-voice-assistant/)
+- [Edith Voice Assistant (Full Guide)](https://antitox-code.pages.dev/docs/edith/)
+- [Reverse Engineering with REA](https://antitox-code.pages.dev/docs/reverse-engineering-rea/)
+- [Server Mode & Remote Access](https://antitox-code.pages.dev/docs/server-mode-and-remote-access/)
+- [Running AntiTox Code on a Server (VPS)](https://antitox-code.pages.dev/docs/remote-server/)
+- [Ubuntu Chroot Environment](https://antitox-code.pages.dev/docs/chroot/)
+- [Connect to PC Pairing Protocol](https://antitox-code.pages.dev/docs/connect-to-pc-protocol/)
+- [Complete Settings Reference](https://antitox-code.pages.dev/docs/settings-reference/)
+- [Troubleshooting & Diagnostics](https://antitox-code.pages.dev/docs/troubleshooting-and-diagnostics/)
+- [FAQ & Glossary](https://antitox-code.pages.dev/docs/faq-and-glossary/)

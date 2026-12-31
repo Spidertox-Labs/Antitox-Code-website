@@ -1,0 +1,5 @@
+Contact: https://github.com/Spidertox-Labs/Antitox-Code/security/advisories/new
+Contact: https://github.com/Spidertox-Labs/Antitox-Code/issues
+Expires: 2027-12-31T00:00:00Z
+Canonical: https://antitox-code.pages.dev/.well-known/security.txt
+Preferred-Languages: en, hi

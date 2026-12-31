@@ -1,31 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — AntiTox Code Android IDE (formerly Intelli AI)</title>
-  <meta name="description" content="Privacy Policy for AntiTox Code (ai.intelli): local-first Android coding workspace, device permissions, opt-out anonymous telemetry and crash diagnostics, Private Space encryption, and user-initiated OAuth/API connections.">
+  <title>Privacy Policy — AntiTox Code Android IDE</title>
+  <meta name="description" content="Privacy Policy for AntiTox Code (ai.intelli): local-first Android coding workspace, Private Space encryption, opt-out telemetry, and device permissions.">
   <meta name="keywords" content="AntiTox Code, ai.intelli, privacy policy, Android IDE privacy, Private Space AES-256-GCM">
   <link rel="canonical" href="https://antitox-code.pages.dev/privacy">
   <meta name="author" content="KRISHNA (spidertox)">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0a0d14">
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="readme/icon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#FEF1CF">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/readme/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://antitox-code.pages.dev/privacy">
   <meta property="og:site_name" content="AntiTox Code by SpiderTox Labs">
-  <meta property="og:title" content="Privacy Policy — AntiTox Code">
-  <meta property="og:description" content="How AntiTox Code (ai.intelli) handles local data, permissions, Private Space encryption, opt-out anonymous PostHog telemetry and crash diagnostics, and third-party AI/OAuth connections.">
+  <meta property="og:title" content="Privacy Policy — AntiTox Code Android IDE">
+  <meta property="og:description" content="Privacy Policy for AntiTox Code (ai.intelli): local-first Android coding workspace, Private Space encryption, opt-out telemetry, and device permissions.">
   <meta property="og:image" content="https://antitox-code.pages.dev/readme/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:alt" content="AntiTox Code Privacy Policy">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Privacy Policy — AntiTox Code">
-  <meta name="twitter:description" content="Local-first data handling, Private Space AES-256-GCM vault, opt-out telemetry, and permissions for AntiTox Code (ai.intelli).">
+  <meta name="twitter:title" content="Privacy Policy — AntiTox Code Android IDE">
+  <meta name="twitter:description" content="Privacy Policy for AntiTox Code (ai.intelli): local-first Android coding workspace, Private Space encryption, opt-out telemetry, and device permissions.">
   <meta name="twitter:image" content="https://antitox-code.pages.dev/readme/og-image.png">
   <meta name="twitter:image:alt" content="AntiTox Code Privacy Policy">
   <script type="application/ld+json">
@@ -51,31 +52,35 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     (function () {
-      var saved = localStorage.getItem('intelli-theme');
-      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      try {
+        var saved = localStorage.getItem('intelli-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
   <nav class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="readme/icon.png" alt="AntiTox Code logo" class="brand-logo" width="30" height="30">
+      <a href="/" class="nav-brand">
+        <img src="/readme/icon.svg" alt="AntiTox Code logo" class="brand-logo" width="30" height="30" decoding="async">
         <span>AntiTox Code</span>
         <span class="version-pill">Privacy</span>
       </a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#agents">Agents</a></li>
-        <li><a href="index.html#architecture">Runtimes</a></li>
-        <li><a href="docs/">Docs</a></li>
-        <li><a href="index.html#download">Download</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#agents">Agents</a></li>
+        <li><a href="/#architecture">Runtimes</a></li>
+        <li><a href="/docs/">Docs</a></li>
+        <li><a href="/#download">Download</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -113,8 +118,8 @@
       <div class="guide-nav-group">
         <div class="guide-nav-label">Related</div>
         <ul class="guide-nav-list">
-          <li><a href="docs/edith/">Edith Privacy Notes</a></li>
-          <li><a href="docs/connect-to-pc-protocol/">Connect to PC Security</a></li>
+          <li><a href="/docs/edith/">Edith Privacy Notes</a></li>
+          <li><a href="/docs/connect-to-pc-protocol/">Connect to PC Security</a></li>
           <li><a href="https://github.com/Spidertox-Labs/Antitox-Code/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU GPLv3 License</a></li>
         </ul>
       </div>
@@ -251,7 +256,7 @@
     <div class="container">
       <div class="footer-bottom" style="margin-top:0; border-top:none;">
         <span>&copy; 2026–2027 AntiTox Code (formerly Intelli AI) &middot; Maintained by KRISHNA (spidertox). Licensed under GNU GPLv3.</span>
-        <span><a href="index.html">&larr; Back to AntiTox Code</a></span>
+        <span><a href="/">&larr; Back to AntiTox Code</a></span>
       </div>
     </div>
   </footer>
@@ -262,18 +267,21 @@
       const themeBtn = document.getElementById('themeToggleBtn');
       const sun = document.getElementById('themeIconSun');
       const moon = document.getElementById('themeIconMoon');
+      const themeColorMeta = document.querySelector('meta[name="theme-color"]');
       function syncTheme() {
-        const light = root.getAttribute('data-theme') === 'light';
+        const isLight = root.getAttribute('data-theme') !== 'dark';
         if (sun && moon) {
-          sun.style.display = light ? 'block' : 'none';
-          moon.style.display = light ? 'none' : 'block';
+          sun.style.display = isLight ? 'none' : 'block';
+          moon.style.display = isLight ? 'block' : 'none';
+        }
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute('content', isLight ? '#FEF1CF' : '#061238');
         }
       }
       syncTheme();
       themeBtn?.addEventListener('click', () => {
-        const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        if (next === 'light') root.setAttribute('data-theme', 'light');
-        else root.removeAttribute('data-theme');
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
         try { localStorage.setItem('intelli-theme', next); } catch (_) {}
         syncTheme();
       });
